@@ -1,0 +1,47 @@
+{
+  "id": 17,
+  "slug": "17-Orbit-Labs",
+  "name": "Orbit Labs",
+  "sector": "Software studio/Studio logiciel/استوديو برمجيات",
+  "title": "Signal from noise./Du bruit au signal./الإشارة وسط الضجيج.",
+  "list": "Products/Produits/المنتجات",
+  "mode": "tech",
+  "bg": "#100f20",
+  "ink": "#f2eeff",
+  "accent": "#b9a7ff",
+  "font": 2,
+  "layout": 0,
+  "style": 2,
+  "items": [
+    {
+      "name": "Pulse · Analytics/Pulse · Analyse/بالس · تحليل",
+      "price": 25
+    },
+    {
+      "name": "Relay · Mobile/Relay · Mobile/ريلاي · جوال",
+      "price": 49
+    },
+    {
+      "name": "Core · Automation/Core · Automatisation/كور · أتمتة",
+      "price": 99
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

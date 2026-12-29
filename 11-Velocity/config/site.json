@@ -1,0 +1,47 @@
+{
+  "id": 11,
+  "slug": "11-Velocity",
+  "name": "Velocity",
+  "sector": "Performance cars/Automobiles sportives/سيارات رياضية",
+  "title": "Pure motion./Le mouvement pur./حركة خالصة.",
+  "list": "Models/Modèles/الطرازات",
+  "mode": "car",
+  "bg": "#101117",
+  "ink": "#f6f7ff",
+  "accent": "#b9caff",
+  "font": 2,
+  "layout": 5,
+  "style": 2,
+  "items": [
+    {
+      "name": "Apex GT",
+      "price": 94000
+    },
+    {
+      "name": "Vector S",
+      "price": 78500
+    },
+    {
+      "name": "Touring RS",
+      "price": 68000
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

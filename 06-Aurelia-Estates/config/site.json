@@ -1,0 +1,47 @@
+{
+  "id": 6,
+  "slug": "06-Aurelia-Estates",
+  "name": "Aurelia Estates",
+  "sector": "Real estate/Immobilier/عقارات",
+  "title": "Space to put down roots./Un lieu où prendre racine./مساحة تنتمي إليها.",
+  "list": "Homes/Biens/المنازل",
+  "mode": "home",
+  "bg": "#f7f6ef",
+  "ink": "#233c34",
+  "accent": "#215949",
+  "font": 4,
+  "layout": 6,
+  "style": 1,
+  "items": [
+    {
+      "name": "Bay House · 4 rooms/Maison de la baie · 4 pièces/بيت الخليج · ٤ غرف",
+      "price": 560000
+    },
+    {
+      "name": "Loft 18 · 2 rooms/Loft 18 · 2 pièces/لوفت 18 · غرفتان",
+      "price": 310000
+    },
+    {
+      "name": "Park Villa · 5 rooms/Villa du parc · 5 pièces/فيلا الحديقة · ٥ غرف",
+      "price": 760000
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

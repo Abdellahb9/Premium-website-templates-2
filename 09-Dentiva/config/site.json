@@ -1,0 +1,47 @@
+{
+  "id": 9,
+  "slug": "09-Dentiva",
+  "name": "Dentiva",
+  "sector": "Dental studio/Cabinet dentaire/عيادة الأسنان",
+  "title": "At ease in the chair./Des soins en douceur./راحة في كل زيارة.",
+  "list": "Treatments/Soins/العلاجات",
+  "mode": "visit",
+  "bg": "#f2f6ff",
+  "ink": "#1b2854",
+  "accent": "#3456c5",
+  "font": 7,
+  "layout": 8,
+  "style": 0,
+  "items": [
+    {
+      "name": "First visit/Première visite/الزيارة الأولى",
+      "price": 45
+    },
+    {
+      "name": "Cleaning/Détartrage/تنظيف",
+      "price": 65
+    },
+    {
+      "name": "Smile consultation/Conseil esthétique/استشارة تجميلية",
+      "price": 55
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

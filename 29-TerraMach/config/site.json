@@ -1,0 +1,47 @@
+{
+  "id": 29,
+  "slug": "29-TerraMach",
+  "name": "TerraMach",
+  "sector": "Agricultural machinery/Machines agricoles/آلات زراعية",
+  "title": "Field tested./À l’épreuve du terrain./في قلب الحقول.",
+  "list": "Machines/Machines/الآلات",
+  "mode": "machine",
+  "bg": "#17271b",
+  "ink": "#f7f4e7",
+  "accent": "#dffd72",
+  "font": 3,
+  "layout": 1,
+  "style": 2,
+  "items": [
+    {
+      "name": "Tractor T60/Tracteur T60/جرار T60",
+      "price": 220
+    },
+    {
+      "name": "Harvester H80/Moissonneuse H80/حصادة H80",
+      "price": 420
+    },
+    {
+      "name": "Sprayer S20/Pulvérisateur S20/مرشة S20",
+      "price": 125
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

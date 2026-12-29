@@ -1,0 +1,9 @@
+---
+import {render,pages,langs,path} from '../render.mjs'
+import config from '../../config/site.json'
+export function getStaticPaths(){
+return [{params:{slug:undefined},props:{l:config.language,p:'home'}},...langs.flatMap(l=>pages(config).map(p=>({params:{slug:path(l,p).replace('.html','')},props:{l,p}})))]
+}
+const {l,p}=Astro.props
+---
+<Fragment set:html={render(config,l,p)} />

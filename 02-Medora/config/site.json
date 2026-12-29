@@ -1,0 +1,47 @@
+{
+  "id": 2,
+  "slug": "02-Medora",
+  "name": "Medora",
+  "sector": "Family clinic/Clinique familiale/عيادة الأسرة",
+  "title": "Care that starts with listening./Vous écouter pour mieux vous soigner./نستمع إليك أولاً.",
+  "list": "Our doctors/Nos médecins/أطباؤنا",
+  "mode": "visit",
+  "bg": "#f0f8f6",
+  "ink": "#103a42",
+  "accent": "#006b65",
+  "font": 0,
+  "layout": 2,
+  "style": 0,
+  "items": [
+    {
+      "name": "Dr. Lina · Family medicine/Dr Lina · Médecine générale/د. لينا · طب الأسرة",
+      "price": 35
+    },
+    {
+      "name": "Dr. Sara · Pediatrics/Dr Sara · Pédiatrie/د. سارة · طب الأطفال",
+      "price": 45
+    },
+    {
+      "name": "Dr. Noor · Diagnostics/Dr Noor · Diagnostic/د. نور · التشخيص",
+      "price": 55
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

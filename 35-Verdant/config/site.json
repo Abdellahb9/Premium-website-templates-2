@@ -1,0 +1,47 @@
+{
+  "id": 35,
+  "slug": "35-Verdant",
+  "name": "Verdant",
+  "sector": "Landscape design/Paysagisme/تنسيق الحدائق",
+  "title": "Gardens in motion./Jardins en mouvement./حدائق تنبض بالحياة.",
+  "list": "Gardens/Jardins/الحدائق",
+  "mode": "tour",
+  "bg": "#eef0de",
+  "ink": "#273e25",
+  "accent": "#35572a",
+  "font": 1,
+  "layout": 9,
+  "style": 1,
+  "items": [
+    {
+      "name": "Lawn/Pelouse/مرج",
+      "price": 0
+    },
+    {
+      "name": "Path/Sentier/ممر",
+      "price": 0
+    },
+    {
+      "name": "Woodland/Sous-bois/غابة",
+      "price": 0
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

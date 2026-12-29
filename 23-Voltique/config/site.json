@@ -1,0 +1,47 @@
+{
+  "id": 23,
+  "slug": "23-Voltique",
+  "name": "Voltique",
+  "sector": "Personal technology/Technologie personnelle/تقنية شخصية",
+  "title": "Hear every detail./Chaque détail compte./اسمع كل تفصيل.",
+  "list": "Devices/Appareils/الأجهزة",
+  "mode": "device",
+  "bg": "#ececf2",
+  "ink": "#1e2032",
+  "accent": "#443da5",
+  "font": 0,
+  "layout": 9,
+  "style": 1,
+  "items": [
+    {
+      "name": "Air Mini",
+      "price": 220
+    },
+    {
+      "name": "Studio 14",
+      "price": 1480
+    },
+    {
+      "name": "Echo Pro",
+      "price": 360
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

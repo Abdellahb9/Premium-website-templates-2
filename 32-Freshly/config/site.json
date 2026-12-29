@@ -1,0 +1,47 @@
+{
+  "id": 32,
+  "slug": "32-Freshly",
+  "name": "Freshly",
+  "sector": "Cleaning services/Services de nettoyage/خدمات التنظيف",
+  "title": "Come home to clean./Retrouvez un intérieur propre./عد إلى منزل نظيف.",
+  "list": "Services/Services/الخدمات",
+  "mode": "area",
+  "bg": "#e7f7fa",
+  "ink": "#103c47",
+  "accent": "#005d78",
+  "font": 7,
+  "layout": 2,
+  "style": 0,
+  "items": [
+    {
+      "name": "Weekly/Hebdomadaire/أسبوعي",
+      "price": 2
+    },
+    {
+      "name": "Deep clean/Grand ménage/تنظيف عميق",
+      "price": 4
+    },
+    {
+      "name": "Move out/Déménagement/انتقال",
+      "price": 6
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

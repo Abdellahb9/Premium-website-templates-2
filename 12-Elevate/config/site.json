@@ -1,0 +1,47 @@
+{
+  "id": 12,
+  "slug": "12-Elevate",
+  "name": "Elevate",
+  "sector": "Training club/Club de sport/نادي رياضي",
+  "title": "Own the next rep./Encore une série./تكرار آخر.",
+  "list": "Classes/Cours/الحصص",
+  "mode": "class",
+  "bg": "#171918",
+  "ink": "#f9faf4",
+  "accent": "#caff32",
+  "font": 3,
+  "layout": 4,
+  "style": 2,
+  "items": [
+    {
+      "name": "Strength · 08:00/Force · 08:00/قوة · 08:00",
+      "price": 65
+    },
+    {
+      "name": "Power · 12:00/Puissance · 12:00/طاقة · 12:00",
+      "price": 75
+    },
+    {
+      "name": "Conditioning · 18:00/Endurance · 18:00/لياقة · 18:00",
+      "price": 85
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 10,
+  "slug": "10-Oak-Form",
+  "name": "Oak & Form",
+  "sector": "Furniture/Mobilier/أثاث",
+  "title": "A quieter home./Un intérieur plus doux./بيت أكثر هدوءاً.",
+  "list": "Collection/Collection/المجموعة",
+  "mode": "shop",
+  "bg": "#f5f0e7",
+  "ink": "#352718",
+  "accent": "#794621",
+  "font": 5,
+  "layout": 9,
+  "style": 1,
+  "items": [
+    {
+      "name": "Sienna sofa/Canapé Sienne/أريكة سيينا",
+      "price": 895
+    },
+    {
+      "name": "Modular lounge/Salon modulable/جلسة مرنة",
+      "price": 1340
+    },
+    {
+      "name": "Curve chair/Chaise Curve/كرسي كيرف",
+      "price": 185
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

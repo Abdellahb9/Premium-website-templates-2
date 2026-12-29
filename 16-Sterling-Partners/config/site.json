@@ -1,0 +1,47 @@
+{
+  "id": 16,
+  "slug": "16-Sterling-Partners",
+  "name": "Sterling Partners",
+  "sector": "Legal practice/Cabinet juridique/مكتب محاماة",
+  "title": "Clarity in complex matters./Éclaircir les dossiers complexes./وضوح في القضايا المعقدة.",
+  "list": "Practice areas/Expertises/المجالات",
+  "mode": "visit",
+  "bg": "#13233b",
+  "ink": "#f5f0e8",
+  "accent": "#d8b67d",
+  "font": 5,
+  "layout": 2,
+  "style": 0,
+  "items": [
+    {
+      "name": "A. Bell · Corporate/A. Bell · Sociétés/بيل · شركات",
+      "price": 0
+    },
+    {
+      "name": "M. Lee · Property/M. Lee · Immobilier/لي · عقارات",
+      "price": 0
+    },
+    {
+      "name": "S. Ford · Disputes/S. Ford · Litiges/فورد · نزاعات",
+      "price": 0
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 40,
+  "slug": "40-MotionLab",
+  "name": "MotionLab",
+  "sector": "Sports equipment/Équipement sportif/معدات رياضية",
+  "title": "Built to move./Fait pour bouger./صُمم للحركة.",
+  "list": "Gear/Matériel/التجهيزات",
+  "mode": "shop",
+  "bg": "#141818",
+  "ink": "#f3faf9",
+  "accent": "#51f5d1",
+  "font": 3,
+  "layout": 7,
+  "style": 2,
+  "items": [
+    {
+      "name": "Running shoes/Chaussures de course/حذاء ركض",
+      "price": 115
+    },
+    {
+      "name": "Tennis kit/Kit de tennis/طقم تنس",
+      "price": 175
+    },
+    {
+      "name": "Training set/Kit de sport/طقم تدريب",
+      "price": 65
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

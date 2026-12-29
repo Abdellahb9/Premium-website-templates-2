@@ -1,0 +1,47 @@
+{
+  "id": 20,
+  "slug": "20-Axis-Freight",
+  "name": "Axis Freight",
+  "sector": "Global logistics/Logistique mondiale/نقل دولي",
+  "title": "Keep goods moving./Vos marchandises en route./شحناتك على الطريق.",
+  "list": "Routes/Routes/المسارات",
+  "mode": "freight",
+  "bg": "#f0f3f7",
+  "ink": "#101e38",
+  "accent": "#1548bf",
+  "font": 3,
+  "layout": 7,
+  "style": 0,
+  "items": [
+    {
+      "name": "Road/Route/بري",
+      "price": 2
+    },
+    {
+      "name": "Ocean/Mer/بحري",
+      "price": 1
+    },
+    {
+      "name": "Express/Express/سريع",
+      "price": 6
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

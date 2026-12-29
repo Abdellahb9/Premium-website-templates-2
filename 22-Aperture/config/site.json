@@ -1,0 +1,47 @@
+{
+  "id": 22,
+  "slug": "22-Aperture",
+  "name": "Aperture",
+  "sector": "Landscape photography/Photographie de paysage/تصوير الطبيعة",
+  "title": "At the edge of light./À la lisière du jour./على حافة الضوء.",
+  "list": "Series/Séries/السلاسل",
+  "mode": "tour",
+  "bg": "#121212",
+  "ink": "#fafafa",
+  "accent": "#e9e5de",
+  "font": 5,
+  "layout": 1,
+  "style": 2,
+  "items": [
+    {
+      "name": "First light/Aube/الفجر",
+      "price": 0
+    },
+    {
+      "name": "White ridge/Crête blanche/قمة بيضاء",
+      "price": 0
+    },
+    {
+      "name": "Waterline/Ligne d’eau/خط الماء",
+      "price": 0
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

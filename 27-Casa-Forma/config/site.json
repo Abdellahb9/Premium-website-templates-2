@@ -1,0 +1,47 @@
+{
+  "id": 27,
+  "slug": "27-Casa-Forma",
+  "name": "Casa Forma",
+  "sector": "Interior design/Design intérieur/تصميم داخلي",
+  "title": "Lived-in spaces./Des espaces à vivre./مساحات للحياة.",
+  "list": "Rooms/Pièces/الغرف",
+  "mode": "before",
+  "bg": "#eae2d5",
+  "ink": "#312b24",
+  "accent": "#604632",
+  "font": 4,
+  "layout": 3,
+  "style": 1,
+  "items": [
+    {
+      "name": "City apartment/Appartement urbain/شقة المدينة",
+      "price": 0
+    },
+    {
+      "name": "Open plan/Espace ouvert/مساحة مفتوحة",
+      "price": 0
+    },
+    {
+      "name": "Warm minimalism/Minimalisme doux/بساطة دافئة",
+      "price": 0
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

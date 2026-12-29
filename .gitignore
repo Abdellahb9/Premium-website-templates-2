@@ -1,0 +1,14 @@
+node_modules/
+.astro/
+.cache/
+.env
+.env.*
+*.log
+*.zip
+*.pem
+*.key
+/qa/working-files/
+/Ready-to-host/
+/stock/
+Thumbs.db
+.DS_Store

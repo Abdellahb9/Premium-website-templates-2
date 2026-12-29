@@ -1,0 +1,47 @@
+{
+  "id": 24,
+  "slug": "24-Keystone-Build",
+  "name": "Keystone Build",
+  "sector": "Construction/Construction/بناء",
+  "title": "From plan to place./Du plan au chantier./من المخطط إلى الواقع.",
+  "list": "Projects/Projets/المشاريع",
+  "mode": "area",
+  "bg": "#202324",
+  "ink": "#f8f6f0",
+  "accent": "#ffaa69",
+  "font": 3,
+  "layout": 3,
+  "style": 0,
+  "items": [
+    {
+      "name": "Foundations/Fondations/أساسات",
+      "price": 80
+    },
+    {
+      "name": "Structures/Structures/هياكل",
+      "price": 180
+    },
+    {
+      "name": "Renovation/Rénovation/ترميم",
+      "price": 120
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

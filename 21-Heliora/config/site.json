@@ -1,0 +1,47 @@
+{
+  "id": 21,
+  "slug": "21-Heliora",
+  "name": "Heliora",
+  "sector": "Solar energy/Énergie solaire/طاقة شمسية",
+  "title": "Put your roof to work./Votre toit produit de l’énergie./سطحك ينتج الطاقة.",
+  "list": "Systems/Systèmes/الأنظمة",
+  "mode": "solar",
+  "bg": "#f4f7ee",
+  "ink": "#16392f",
+  "accent": "#20603b",
+  "font": 0,
+  "layout": 8,
+  "style": 0,
+  "items": [
+    {
+      "name": "Home · 3 kW/Maison · 3 kW/منزل · ٣ كيلوواط",
+      "price": 3600
+    },
+    {
+      "name": "Plus · 6 kW",
+      "price": 6400
+    },
+    {
+      "name": "Pro · 12 kW",
+      "price": 10800
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 15,
+  "slug": "15-Roamora",
+  "name": "Roamora",
+  "sector": "Tailored travel/Voyages sur mesure/رحلات مخصصة",
+  "title": "Take the scenic route./Par les chemins de traverse./اسلك الطريق الأجمل.",
+  "list": "Journeys/Voyages/الرحلات",
+  "mode": "plan",
+  "bg": "#f4f8ed",
+  "ink": "#123936",
+  "accent": "#00645a",
+  "font": 7,
+  "layout": 6,
+  "style": 2,
+  "items": [
+    {
+      "name": "San Francisco",
+      "price": 940
+    },
+    {
+      "name": "Bora Bora",
+      "price": 1850
+    },
+    {
+      "name": "Paris/Paris/باريس",
+      "price": 820
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

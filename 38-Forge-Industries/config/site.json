@@ -1,0 +1,47 @@
+{
+  "id": 38,
+  "slug": "38-Forge-Industries",
+  "name": "Forge Industries",
+  "sector": "Manufacturing/Industrie/تصنيع",
+  "title": "Precision at scale./La précision en série./دقة في الإنتاج.",
+  "list": "Process/Procédé/العملية",
+  "mode": "tour",
+  "bg": "#17191b",
+  "ink": "#f1f1ee",
+  "accent": "#f68e64",
+  "font": 3,
+  "layout": 5,
+  "style": 0,
+  "items": [
+    {
+      "name": "Cutting/Découpe/القطع",
+      "price": 0
+    },
+    {
+      "name": "Assembly/Assemblage/التجميع",
+      "price": 0
+    },
+    {
+      "name": "Inspection/Contrôle/الفحص",
+      "price": 0
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 25,
+  "slug": "25-Pawwell",
+  "name": "Pawwell",
+  "sector": "Veterinary care/Clinique vétérinaire/طب بيطري",
+  "title": "For every little paw./Pour chaque petite patte./لكل صديق صغير.",
+  "list": "Services/Services/خدمات",
+  "mode": "visit",
+  "bg": "#fff5ee",
+  "ink": "#40304b",
+  "accent": "#773368",
+  "font": 7,
+  "layout": 8,
+  "style": 0,
+  "items": [
+    {
+      "name": "Cat visit/Visite chat/رعاية القطط",
+      "price": 35
+    },
+    {
+      "name": "Puppy care/Soins du chiot/رعاية الجراء",
+      "price": 42
+    },
+    {
+      "name": "Annual exam/Bilan annuel/فحص سنوي",
+      "price": 65
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

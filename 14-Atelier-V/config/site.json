@@ -1,0 +1,47 @@
+{
+  "id": 14,
+  "slug": "14-Atelier-V",
+  "name": "Atelier V",
+  "sector": "Independent fashion/Mode indépendante/أزياء مستقلة",
+  "title": "The everyday edit./Vestiaire quotidien./إطلالة كل يوم.",
+  "list": "Lookbook/Lookbook/الإطلالات",
+  "mode": "shop",
+  "bg": "#fbf6f5",
+  "ink": "#241b1d",
+  "accent": "#762435",
+  "font": 6,
+  "layout": 7,
+  "style": 1,
+  "items": [
+    {
+      "name": "Linen layer/Veste en lin/سترة كتان",
+      "price": 95
+    },
+    {
+      "name": "Studio silk/Soie studio/حرير",
+      "price": 145
+    },
+    {
+      "name": "Cotton set/Ensemble coton/طقم قطني",
+      "price": 120
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 37,
+  "slug": "37-Homely",
+  "name": "Homely",
+  "sector": "Home appliances/Électroménager/أجهزة منزلية",
+  "title": "Small daily comforts./Le confort au quotidien./راحة كل يوم.",
+  "list": "Appliances/Appareils/الأجهزة",
+  "mode": "device",
+  "bg": "#f3f5f3",
+  "ink": "#213234",
+  "accent": "#216167",
+  "font": 0,
+  "layout": 2,
+  "style": 0,
+  "items": [
+    {
+      "name": "Cool fridge/Réfrigérateur/ثلاجة",
+      "price": 690
+    },
+    {
+      "name": "Wash 8",
+      "price": 490
+    },
+    {
+      "name": "Clean Mini",
+      "price": 145
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

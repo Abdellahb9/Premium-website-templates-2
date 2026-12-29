@@ -1,0 +1,47 @@
+{
+  "id": 13,
+  "slug": "13-Ember-Coffee",
+  "name": "Ember Coffee",
+  "sector": "Coffee roasters/Torréfaction/محمصة قهوة",
+  "title": "Slow mornings./Matins tranquilles./صباح على مهل.",
+  "list": "Coffee/Cafés/القهوة",
+  "mode": "shop",
+  "bg": "#321d13",
+  "ink": "#fff2dd",
+  "accent": "#f2b87c",
+  "font": 5,
+  "layout": 8,
+  "style": 1,
+  "items": [
+    {
+      "name": "House beans/Grains maison/حبوب الدار",
+      "price": 18
+    },
+    {
+      "name": "Flat white/Café au lait/فلات وايت",
+      "price": 5
+    },
+    {
+      "name": "Dark roast/Torréfaction intense/تحميص داكن",
+      "price": 21
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

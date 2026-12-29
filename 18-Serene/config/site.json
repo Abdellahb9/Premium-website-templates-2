@@ -1,0 +1,47 @@
+{
+  "id": 18,
+  "slug": "18-Serene",
+  "name": "Serene",
+  "sector": "Spa & wellness/Spa et bien-être/منتجع صحي",
+  "title": "A pause of your own./Une pause à soi./لحظة لك.",
+  "list": "Rituals/Rituels/الجلسات",
+  "mode": "visit",
+  "bg": "#f5ece5",
+  "ink": "#50372e",
+  "accent": "#854936",
+  "font": 1,
+  "layout": 6,
+  "style": 1,
+  "items": [
+    {
+      "name": "Botanical facial/Soin botanique/عناية نباتية",
+      "price": 65
+    },
+    {
+      "name": "Relaxation · 45 min/Détente · 45 min/استرخاء · ٤٥ دقيقة",
+      "price": 75
+    },
+    {
+      "name": "Quiet hour/Heure calme/ساعة هادئة",
+      "price": 95
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

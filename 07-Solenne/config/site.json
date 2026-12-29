@@ -1,0 +1,47 @@
+{
+  "id": 7,
+  "slug": "07-Solenne",
+  "name": "Solenne",
+  "sector": "Island resort/Hôtel insulaire/منتجع الجزيرة",
+  "title": "Wake with the tide./Au rythme des marées./استيقظ على صوت البحر.",
+  "list": "Suites/Suites/الأجنحة",
+  "mode": "stay",
+  "bg": "#102e38",
+  "ink": "#fff5de",
+  "accent": "#fbe2ac",
+  "font": 6,
+  "layout": 1,
+  "style": 1,
+  "items": [
+    {
+      "name": "Garden room/Chambre jardin/غرفة الحديقة",
+      "price": 150
+    },
+    {
+      "name": "Pool suite/Suite piscine/جناح المسبح",
+      "price": 265
+    },
+    {
+      "name": "Ocean villa/Villa océan/فيلا المحيط",
+      "price": 475
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "0.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ]
+}

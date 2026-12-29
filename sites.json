@@ -1,0 +1,2277 @@
+[
+  {
+    "id": 0,
+    "slug": "00-Studio-Forma",
+    "name": "Studio Forma",
+    "sector": "Web design studio/Studio de création web/استوديو تصميم المواقع",
+    "title": "Forty ways to tell your story./Quarante façons de raconter votre histoire./أربعون طريقة لسرد قصتك.",
+    "list": "Portfolio/Portfolio/أعمالنا",
+    "mode": "gallery",
+    "bg": "#191a1a",
+    "ink": "#f6f5ee",
+    "accent": "#d5fe64",
+    "font": 2,
+    "layout": 0,
+    "style": 0,
+    "items": [
+      {
+        "name": "Maison Olive",
+        "sector": "Seasonal dining/Cuisine de saison/مطبخ موسمي",
+        "style": 1,
+        "slug": "01-Maison-Olive",
+        "title": "A table for the season./Les saisons à table./مائدة لكل موسم.",
+        "id": 1,
+        "url": "../01-Maison-Olive/"
+      },
+      {
+        "name": "Medora",
+        "sector": "Family clinic/Clinique familiale/عيادة الأسرة",
+        "style": 0,
+        "slug": "02-Medora",
+        "title": "Care that starts with listening./Vous écouter pour mieux vous soigner./نستمع إليك أولاً.",
+        "id": 2,
+        "url": "../02-Medora/"
+      },
+      {
+        "name": "Folio",
+        "sector": "Public library/Bibliothèque municipale/المكتبة العامة",
+        "style": 1,
+        "slug": "03-Folio",
+        "title": "A city of readers./Une ville qui lit./مدينة تقرأ.",
+        "id": 3,
+        "url": "../03-Folio/"
+      },
+      {
+        "name": "TorqueParts",
+        "sector": "Auto parts/Pièces automobiles/قطع غيار السيارات",
+        "style": 0,
+        "slug": "04-TorqueParts",
+        "title": "Find your fit./La bonne pièce./قطعتك المناسبة.",
+        "id": 4,
+        "url": "../04-TorqueParts/"
+      },
+      {
+        "name": "TitanWorks",
+        "sector": "Heavy equipment/Engins de chantier/معدات ثقيلة",
+        "style": 0,
+        "slug": "05-TitanWorks",
+        "title": "Move more earth./Déplacez des montagnes./قوة تحرك الجبال.",
+        "id": 5,
+        "url": "../05-TitanWorks/"
+      },
+      {
+        "name": "Aurelia Estates",
+        "sector": "Real estate/Immobilier/عقارات",
+        "style": 1,
+        "slug": "06-Aurelia-Estates",
+        "title": "Space to put down roots./Un lieu où prendre racine./مساحة تنتمي إليها.",
+        "id": 6,
+        "url": "../06-Aurelia-Estates/"
+      },
+      {
+        "name": "Solenne",
+        "sector": "Island resort/Hôtel insulaire/منتجع الجزيرة",
+        "style": 1,
+        "slug": "07-Solenne",
+        "title": "Wake with the tide./Au rythme des marées./استيقظ على صوت البحر.",
+        "id": 7,
+        "url": "../07-Solenne/"
+      },
+      {
+        "name": "Forma Studio",
+        "sector": "Architecture/Architecture/عمارة",
+        "style": 2,
+        "slug": "08-Forma-Studio",
+        "title": "Light defines form./La lumière dessine la forme./الضوء يرسم الشكل.",
+        "id": 8,
+        "url": "../08-Forma-Studio/"
+      },
+      {
+        "name": "Dentiva",
+        "sector": "Dental studio/Cabinet dentaire/عيادة الأسنان",
+        "style": 0,
+        "slug": "09-Dentiva",
+        "title": "At ease in the chair./Des soins en douceur./راحة في كل زيارة.",
+        "id": 9,
+        "url": "../09-Dentiva/"
+      },
+      {
+        "name": "Oak & Form",
+        "sector": "Furniture/Mobilier/أثاث",
+        "style": 1,
+        "slug": "10-Oak-Form",
+        "title": "A quieter home./Un intérieur plus doux./بيت أكثر هدوءاً.",
+        "id": 10,
+        "url": "../10-Oak-Form/"
+      },
+      {
+        "name": "Velocity",
+        "sector": "Performance cars/Automobiles sportives/سيارات رياضية",
+        "style": 2,
+        "slug": "11-Velocity",
+        "title": "Pure motion./Le mouvement pur./حركة خالصة.",
+        "id": 11,
+        "url": "../11-Velocity/"
+      },
+      {
+        "name": "Elevate",
+        "sector": "Training club/Club de sport/نادي رياضي",
+        "style": 2,
+        "slug": "12-Elevate",
+        "title": "Own the next rep./Encore une série./تكرار آخر.",
+        "id": 12,
+        "url": "../12-Elevate/"
+      },
+      {
+        "name": "Ember Coffee",
+        "sector": "Coffee roasters/Torréfaction/محمصة قهوة",
+        "style": 1,
+        "slug": "13-Ember-Coffee",
+        "title": "Slow mornings./Matins tranquilles./صباح على مهل.",
+        "id": 13,
+        "url": "../13-Ember-Coffee/"
+      },
+      {
+        "name": "Atelier V",
+        "sector": "Independent fashion/Mode indépendante/أزياء مستقلة",
+        "style": 1,
+        "slug": "14-Atelier-V",
+        "title": "The everyday edit./Vestiaire quotidien./إطلالة كل يوم.",
+        "id": 14,
+        "url": "../14-Atelier-V/"
+      },
+      {
+        "name": "Roamora",
+        "sector": "Tailored travel/Voyages sur mesure/رحلات مخصصة",
+        "style": 2,
+        "slug": "15-Roamora",
+        "title": "Take the scenic route./Par les chemins de traverse./اسلك الطريق الأجمل.",
+        "id": 15,
+        "url": "../15-Roamora/"
+      },
+      {
+        "name": "Sterling Partners",
+        "sector": "Legal practice/Cabinet juridique/مكتب محاماة",
+        "style": 0,
+        "slug": "16-Sterling-Partners",
+        "title": "Clarity in complex matters./Éclaircir les dossiers complexes./وضوح في القضايا المعقدة.",
+        "id": 16,
+        "url": "../16-Sterling-Partners/"
+      },
+      {
+        "name": "Orbit Labs",
+        "sector": "Software studio/Studio logiciel/استوديو برمجيات",
+        "style": 2,
+        "slug": "17-Orbit-Labs",
+        "title": "Signal from noise./Du bruit au signal./الإشارة وسط الضجيج.",
+        "id": 17,
+        "url": "../17-Orbit-Labs/"
+      },
+      {
+        "name": "Serene",
+        "sector": "Spa & wellness/Spa et bien-être/منتجع صحي",
+        "style": 1,
+        "slug": "18-Serene",
+        "title": "A pause of your own./Une pause à soi./لحظة لك.",
+        "id": 18,
+        "url": "../18-Serene/"
+      },
+      {
+        "name": "Horizon Academy",
+        "sector": "Independent school/École indépendante/مدرسة مستقلة",
+        "style": 0,
+        "slug": "19-Horizon-Academy",
+        "title": "Room for every question./Chaque question a sa place./مكان لكل سؤال.",
+        "id": 19,
+        "url": "../19-Horizon-Academy/"
+      },
+      {
+        "name": "Axis Freight",
+        "sector": "Global logistics/Logistique mondiale/نقل دولي",
+        "style": 0,
+        "slug": "20-Axis-Freight",
+        "title": "Keep goods moving./Vos marchandises en route./شحناتك على الطريق.",
+        "id": 20,
+        "url": "../20-Axis-Freight/"
+      },
+      {
+        "name": "Heliora",
+        "sector": "Solar energy/Énergie solaire/طاقة شمسية",
+        "style": 0,
+        "slug": "21-Heliora",
+        "title": "Put your roof to work./Votre toit produit de l’énergie./سطحك ينتج الطاقة.",
+        "id": 21,
+        "url": "../21-Heliora/"
+      },
+      {
+        "name": "Aperture",
+        "sector": "Landscape photography/Photographie de paysage/تصوير الطبيعة",
+        "style": 2,
+        "slug": "22-Aperture",
+        "title": "At the edge of light./À la lisière du jour./على حافة الضوء.",
+        "id": 22,
+        "url": "../22-Aperture/"
+      },
+      {
+        "name": "Voltique",
+        "sector": "Personal technology/Technologie personnelle/تقنية شخصية",
+        "style": 1,
+        "slug": "23-Voltique",
+        "title": "Hear every detail./Chaque détail compte./اسمع كل تفصيل.",
+        "id": 23,
+        "url": "../23-Voltique/"
+      },
+      {
+        "name": "Keystone Build",
+        "sector": "Construction/Construction/بناء",
+        "style": 0,
+        "slug": "24-Keystone-Build",
+        "title": "From plan to place./Du plan au chantier./من المخطط إلى الواقع.",
+        "id": 24,
+        "url": "../24-Keystone-Build/"
+      },
+      {
+        "name": "Pawwell",
+        "sector": "Veterinary care/Clinique vétérinaire/طب بيطري",
+        "style": 0,
+        "slug": "25-Pawwell",
+        "title": "For every little paw./Pour chaque petite patte./لكل صديق صغير.",
+        "id": 25,
+        "url": "../25-Pawwell/"
+      },
+      {
+        "name": "Sucré",
+        "sector": "Patisserie/Pâtisserie/حلويات",
+        "style": 1,
+        "slug": "26-Sucre",
+        "title": "Save room for cake./Une place pour le dessert./اترك مكاناً للحلوى.",
+        "id": 26,
+        "url": "../26-Sucre/"
+      },
+      {
+        "name": "Casa Forma",
+        "sector": "Interior design/Design intérieur/تصميم داخلي",
+        "style": 1,
+        "slug": "27-Casa-Forma",
+        "title": "Lived-in spaces./Des espaces à vivre./مساحات للحياة.",
+        "id": 27,
+        "url": "../27-Casa-Forma/"
+      },
+      {
+        "name": "Driveon",
+        "sector": "Car rental/Location automobile/تأجير السيارات",
+        "style": 2,
+        "slug": "28-Driveon",
+        "title": "Where to next?/Prochaine étape ?/ما وجهتك؟",
+        "id": 28,
+        "url": "../28-Driveon/"
+      },
+      {
+        "name": "TerraMach",
+        "sector": "Agricultural machinery/Machines agricoles/آلات زراعية",
+        "style": 2,
+        "slug": "29-TerraMach",
+        "title": "Field tested./À l’épreuve du terrain./في قلب الحقول.",
+        "id": 29,
+        "url": "../29-TerraMach/"
+      },
+      {
+        "name": "Evermore",
+        "sector": "Wedding planning/Organisation de mariages/تنظيم الأعراس",
+        "style": 1,
+        "slug": "30-Evermore",
+        "title": "Your day, beautifully yours./Un jour à votre image./يوم يشبهكما.",
+        "id": 30,
+        "url": "../30-Evermore/"
+      },
+      {
+        "name": "Aureline",
+        "sector": "Fine jewelry/Joaillerie/مجوهرات",
+        "style": 1,
+        "slug": "31-Aureline",
+        "title": "Light you can wear./La lumière à porter./ضوء ترتديه.",
+        "id": 31,
+        "url": "../31-Aureline/"
+      },
+      {
+        "name": "Freshly",
+        "sector": "Cleaning services/Services de nettoyage/خدمات التنظيف",
+        "style": 0,
+        "slug": "32-Freshly",
+        "title": "Come home to clean./Retrouvez un intérieur propre./عد إلى منزل نظيف.",
+        "id": 32,
+        "url": "../32-Freshly/"
+      },
+      {
+        "name": "Learnova",
+        "sector": "Online school/École en ligne/تعلم إلكتروني",
+        "style": 0,
+        "slug": "33-Learnova",
+        "title": "Learn at your pace./Apprenez à votre rythme./تعلّم بوتيرتك.",
+        "id": 33,
+        "url": "../33-Learnova/"
+      },
+      {
+        "name": "Printora",
+        "sector": "Print studio/Imprimerie/مطبعة",
+        "style": 0,
+        "slug": "34-Printora",
+        "title": "Make it tangible./Donnez forme à vos idées./فكرتك على الورق.",
+        "id": 34,
+        "url": "../34-Printora/"
+      },
+      {
+        "name": "Verdant",
+        "sector": "Landscape design/Paysagisme/تنسيق الحدائق",
+        "style": 1,
+        "slug": "35-Verdant",
+        "title": "Gardens in motion./Jardins en mouvement./حدائق تنبض بالحياة.",
+        "id": 35,
+        "url": "../35-Verdant/"
+      },
+      {
+        "name": "Common Ground",
+        "sector": "Coworking/Coworking/عمل مشترك",
+        "style": 2,
+        "slug": "36-Common-Ground",
+        "title": "Work in good company./Bien entouré au travail./اعمل بصحبة ملهمة.",
+        "id": 36,
+        "url": "../36-Common-Ground/"
+      },
+      {
+        "name": "Homely",
+        "sector": "Home appliances/Électroménager/أجهزة منزلية",
+        "style": 0,
+        "slug": "37-Homely",
+        "title": "Small daily comforts./Le confort au quotidien./راحة كل يوم.",
+        "id": 37,
+        "url": "../37-Homely/"
+      },
+      {
+        "name": "Forge Industries",
+        "sector": "Manufacturing/Industrie/تصنيع",
+        "style": 0,
+        "slug": "38-Forge-Industries",
+        "title": "Precision at scale./La précision en série./دقة في الإنتاج.",
+        "id": 38,
+        "url": "../38-Forge-Industries/"
+      },
+      {
+        "name": "Floréa",
+        "sector": "Flower studio/Atelier floral/تنسيق الزهور",
+        "style": 1,
+        "slug": "39-Florea",
+        "title": "Say it with stems./Dites-le en fleurs./قلها بالزهور.",
+        "id": 39,
+        "url": "../39-Florea/"
+      },
+      {
+        "name": "MotionLab",
+        "sector": "Sports equipment/Équipement sportif/معدات رياضية",
+        "style": 2,
+        "slug": "40-MotionLab",
+        "title": "Built to move./Fait pour bouger./صُمم للحركة.",
+        "id": 40,
+        "url": "../40-MotionLab/"
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 1,
+    "slug": "01-Maison-Olive",
+    "name": "Maison Olive",
+    "sector": "Seasonal dining/Cuisine de saison/مطبخ موسمي",
+    "title": "A table for the season./Les saisons à table./مائدة لكل موسم.",
+    "list": "Menu/Carte/قائمة الطعام",
+    "mode": "table",
+    "bg": "#1e251c",
+    "ink": "#f8f1e4",
+    "accent": "#e7c598",
+    "font": 1,
+    "layout": 1,
+    "style": 1,
+    "items": [
+      {
+        "name": "Garden lunch/Déjeuner au jardin/غداء الحديقة",
+        "price": 38
+      },
+      {
+        "name": "Citrus & fennel/Agrumes et fenouil/حمضيات وشمر",
+        "price": 16
+      },
+      {
+        "name": "Ember roast/Rôti à la braise/مشاوي على الجمر",
+        "price": 44
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "02-Medora",
+    "name": "Medora",
+    "sector": "Family clinic/Clinique familiale/عيادة الأسرة",
+    "title": "Care that starts with listening./Vous écouter pour mieux vous soigner./نستمع إليك أولاً.",
+    "list": "Our doctors/Nos médecins/أطباؤنا",
+    "mode": "visit",
+    "bg": "#f0f8f6",
+    "ink": "#103a42",
+    "accent": "#006b65",
+    "font": 0,
+    "layout": 2,
+    "style": 0,
+    "items": [
+      {
+        "name": "Dr. Lina · Family medicine/Dr Lina · Médecine générale/د. لينا · طب الأسرة",
+        "price": 35
+      },
+      {
+        "name": "Dr. Sara · Pediatrics/Dr Sara · Pédiatrie/د. سارة · طب الأطفال",
+        "price": 45
+      },
+      {
+        "name": "Dr. Noor · Diagnostics/Dr Noor · Diagnostic/د. نور · التشخيص",
+        "price": 55
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "03-Folio",
+    "name": "Folio",
+    "sector": "Public library/Bibliothèque municipale/المكتبة العامة",
+    "title": "A city of readers./Une ville qui lit./مدينة تقرأ.",
+    "list": "Catalog/Catalogue/الفهرس",
+    "mode": "read",
+    "bg": "#f3ead9",
+    "ink": "#42231d",
+    "accent": "#932e19",
+    "font": 5,
+    "layout": 3,
+    "style": 1,
+    "items": [
+      {
+        "name": "The Paper Garden · Fiction/Le jardin de papier · Roman/حديقة الورق · رواية",
+        "price": 0
+      },
+      {
+        "name": "Atlas of Light · Arts/Atlas de la lumière · Arts/أطلس الضوء · فنون",
+        "price": 0
+      },
+      {
+        "name": "The Long River · History/Le grand fleuve · Histoire/النهر الطويل · تاريخ",
+        "price": 0
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "04-TorqueParts",
+    "name": "TorqueParts",
+    "sector": "Auto parts/Pièces automobiles/قطع غيار السيارات",
+    "title": "Find your fit./La bonne pièce./قطعتك المناسبة.",
+    "list": "Parts/Pièces/القطع",
+    "mode": "parts",
+    "bg": "#121518",
+    "ink": "#f6f6f4",
+    "accent": "#ffb21a",
+    "font": 3,
+    "layout": 4,
+    "style": 0,
+    "items": [
+      {
+        "name": "All-season tire/Pneu toutes saisons/إطار لكل الفصول",
+        "price": 115
+      },
+      {
+        "name": "Brake kit/Kit de freinage/طقم مكابح",
+        "price": 82
+      },
+      {
+        "name": "Oil filter/Filtre à huile/فلتر زيت",
+        "price": 19
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "05-TitanWorks",
+    "name": "TitanWorks",
+    "sector": "Heavy equipment/Engins de chantier/معدات ثقيلة",
+    "title": "Move more earth./Déplacez des montagnes./قوة تحرك الجبال.",
+    "list": "Fleet/Parc/المعدات",
+    "mode": "machine",
+    "bg": "#161713",
+    "ink": "#fffbee",
+    "accent": "#ffbd20",
+    "font": 3,
+    "layout": 5,
+    "style": 0,
+    "items": [
+      {
+        "name": "Loader L40/Chargeuse L40/لودر L40",
+        "price": 350
+      },
+      {
+        "name": "Excavator E75/Pelle E75/حفارة E75",
+        "price": 480
+      },
+      {
+        "name": "Hauler H90/Tombereau H90/شاحنة H90",
+        "price": 620
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "06-Aurelia-Estates",
+    "name": "Aurelia Estates",
+    "sector": "Real estate/Immobilier/عقارات",
+    "title": "Space to put down roots./Un lieu où prendre racine./مساحة تنتمي إليها.",
+    "list": "Homes/Biens/المنازل",
+    "mode": "home",
+    "bg": "#f7f6ef",
+    "ink": "#233c34",
+    "accent": "#215949",
+    "font": 4,
+    "layout": 6,
+    "style": 1,
+    "items": [
+      {
+        "name": "Bay House · 4 rooms/Maison de la baie · 4 pièces/بيت الخليج · ٤ غرف",
+        "price": 560000
+      },
+      {
+        "name": "Loft 18 · 2 rooms/Loft 18 · 2 pièces/لوفت 18 · غرفتان",
+        "price": 310000
+      },
+      {
+        "name": "Park Villa · 5 rooms/Villa du parc · 5 pièces/فيلا الحديقة · ٥ غرف",
+        "price": 760000
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "07-Solenne",
+    "name": "Solenne",
+    "sector": "Island resort/Hôtel insulaire/منتجع الجزيرة",
+    "title": "Wake with the tide./Au rythme des marées./استيقظ على صوت البحر.",
+    "list": "Suites/Suites/الأجنحة",
+    "mode": "stay",
+    "bg": "#102e38",
+    "ink": "#fff5de",
+    "accent": "#fbe2ac",
+    "font": 6,
+    "layout": 1,
+    "style": 1,
+    "items": [
+      {
+        "name": "Garden room/Chambre jardin/غرفة الحديقة",
+        "price": 150
+      },
+      {
+        "name": "Pool suite/Suite piscine/جناح المسبح",
+        "price": 265
+      },
+      {
+        "name": "Ocean villa/Villa océan/فيلا المحيط",
+        "price": 475
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "08-Forma-Studio",
+    "name": "Forma Studio",
+    "sector": "Architecture/Architecture/عمارة",
+    "title": "Light defines form./La lumière dessine la forme./الضوء يرسم الشكل.",
+    "list": "Projects/Projets/المشاريع",
+    "mode": "tour",
+    "bg": "#ebeae6",
+    "ink": "#1b1c1d",
+    "accent": "#3a4534",
+    "font": 2,
+    "layout": 7,
+    "style": 2,
+    "items": [
+      {
+        "name": "Arc · Civic/Arc · Public/قوس · مدني",
+        "price": 0
+      },
+      {
+        "name": "Court · Residential/Cour · Résidentiel/فناء · سكني",
+        "price": 0
+      },
+      {
+        "name": "Room · Interior/Pièce · Intérieur/غرفة · داخلي",
+        "price": 0
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "09-Dentiva",
+    "name": "Dentiva",
+    "sector": "Dental studio/Cabinet dentaire/عيادة الأسنان",
+    "title": "At ease in the chair./Des soins en douceur./راحة في كل زيارة.",
+    "list": "Treatments/Soins/العلاجات",
+    "mode": "visit",
+    "bg": "#f2f6ff",
+    "ink": "#1b2854",
+    "accent": "#3456c5",
+    "font": 7,
+    "layout": 8,
+    "style": 0,
+    "items": [
+      {
+        "name": "First visit/Première visite/الزيارة الأولى",
+        "price": 45
+      },
+      {
+        "name": "Cleaning/Détartrage/تنظيف",
+        "price": 65
+      },
+      {
+        "name": "Smile consultation/Conseil esthétique/استشارة تجميلية",
+        "price": 55
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "10-Oak-Form",
+    "name": "Oak & Form",
+    "sector": "Furniture/Mobilier/أثاث",
+    "title": "A quieter home./Un intérieur plus doux./بيت أكثر هدوءاً.",
+    "list": "Collection/Collection/المجموعة",
+    "mode": "shop",
+    "bg": "#f5f0e7",
+    "ink": "#352718",
+    "accent": "#794621",
+    "font": 5,
+    "layout": 9,
+    "style": 1,
+    "items": [
+      {
+        "name": "Sienna sofa/Canapé Sienne/أريكة سيينا",
+        "price": 895
+      },
+      {
+        "name": "Modular lounge/Salon modulable/جلسة مرنة",
+        "price": 1340
+      },
+      {
+        "name": "Curve chair/Chaise Curve/كرسي كيرف",
+        "price": 185
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "11-Velocity",
+    "name": "Velocity",
+    "sector": "Performance cars/Automobiles sportives/سيارات رياضية",
+    "title": "Pure motion./Le mouvement pur./حركة خالصة.",
+    "list": "Models/Modèles/الطرازات",
+    "mode": "car",
+    "bg": "#101117",
+    "ink": "#f6f7ff",
+    "accent": "#b9caff",
+    "font": 2,
+    "layout": 5,
+    "style": 2,
+    "items": [
+      {
+        "name": "Apex GT",
+        "price": 94000
+      },
+      {
+        "name": "Vector S",
+        "price": 78500
+      },
+      {
+        "name": "Touring RS",
+        "price": 68000
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "12-Elevate",
+    "name": "Elevate",
+    "sector": "Training club/Club de sport/نادي رياضي",
+    "title": "Own the next rep./Encore une série./تكرار آخر.",
+    "list": "Classes/Cours/الحصص",
+    "mode": "class",
+    "bg": "#171918",
+    "ink": "#f9faf4",
+    "accent": "#caff32",
+    "font": 3,
+    "layout": 4,
+    "style": 2,
+    "items": [
+      {
+        "name": "Strength · 08:00/Force · 08:00/قوة · 08:00",
+        "price": 65
+      },
+      {
+        "name": "Power · 12:00/Puissance · 12:00/طاقة · 12:00",
+        "price": 75
+      },
+      {
+        "name": "Conditioning · 18:00/Endurance · 18:00/لياقة · 18:00",
+        "price": 85
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "13-Ember-Coffee",
+    "name": "Ember Coffee",
+    "sector": "Coffee roasters/Torréfaction/محمصة قهوة",
+    "title": "Slow mornings./Matins tranquilles./صباح على مهل.",
+    "list": "Coffee/Cafés/القهوة",
+    "mode": "shop",
+    "bg": "#321d13",
+    "ink": "#fff2dd",
+    "accent": "#f2b87c",
+    "font": 5,
+    "layout": 8,
+    "style": 1,
+    "items": [
+      {
+        "name": "House beans/Grains maison/حبوب الدار",
+        "price": 18
+      },
+      {
+        "name": "Flat white/Café au lait/فلات وايت",
+        "price": 5
+      },
+      {
+        "name": "Dark roast/Torréfaction intense/تحميص داكن",
+        "price": 21
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "14-Atelier-V",
+    "name": "Atelier V",
+    "sector": "Independent fashion/Mode indépendante/أزياء مستقلة",
+    "title": "The everyday edit./Vestiaire quotidien./إطلالة كل يوم.",
+    "list": "Lookbook/Lookbook/الإطلالات",
+    "mode": "shop",
+    "bg": "#fbf6f5",
+    "ink": "#241b1d",
+    "accent": "#762435",
+    "font": 6,
+    "layout": 7,
+    "style": 1,
+    "items": [
+      {
+        "name": "Linen layer/Veste en lin/سترة كتان",
+        "price": 95
+      },
+      {
+        "name": "Studio silk/Soie studio/حرير",
+        "price": 145
+      },
+      {
+        "name": "Cotton set/Ensemble coton/طقم قطني",
+        "price": 120
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "15-Roamora",
+    "name": "Roamora",
+    "sector": "Tailored travel/Voyages sur mesure/رحلات مخصصة",
+    "title": "Take the scenic route./Par les chemins de traverse./اسلك الطريق الأجمل.",
+    "list": "Journeys/Voyages/الرحلات",
+    "mode": "plan",
+    "bg": "#f4f8ed",
+    "ink": "#123936",
+    "accent": "#00645a",
+    "font": 7,
+    "layout": 6,
+    "style": 2,
+    "items": [
+      {
+        "name": "San Francisco",
+        "price": 940
+      },
+      {
+        "name": "Bora Bora",
+        "price": 1850
+      },
+      {
+        "name": "Paris/Paris/باريس",
+        "price": 820
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "16-Sterling-Partners",
+    "name": "Sterling Partners",
+    "sector": "Legal practice/Cabinet juridique/مكتب محاماة",
+    "title": "Clarity in complex matters./Éclaircir les dossiers complexes./وضوح في القضايا المعقدة.",
+    "list": "Practice areas/Expertises/المجالات",
+    "mode": "visit",
+    "bg": "#13233b",
+    "ink": "#f5f0e8",
+    "accent": "#d8b67d",
+    "font": 5,
+    "layout": 2,
+    "style": 0,
+    "items": [
+      {
+        "name": "A. Bell · Corporate/A. Bell · Sociétés/بيل · شركات",
+        "price": 0
+      },
+      {
+        "name": "M. Lee · Property/M. Lee · Immobilier/لي · عقارات",
+        "price": 0
+      },
+      {
+        "name": "S. Ford · Disputes/S. Ford · Litiges/فورد · نزاعات",
+        "price": 0
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "17-Orbit-Labs",
+    "name": "Orbit Labs",
+    "sector": "Software studio/Studio logiciel/استوديو برمجيات",
+    "title": "Signal from noise./Du bruit au signal./الإشارة وسط الضجيج.",
+    "list": "Products/Produits/المنتجات",
+    "mode": "tech",
+    "bg": "#100f20",
+    "ink": "#f2eeff",
+    "accent": "#b9a7ff",
+    "font": 2,
+    "layout": 0,
+    "style": 2,
+    "items": [
+      {
+        "name": "Pulse · Analytics/Pulse · Analyse/بالس · تحليل",
+        "price": 25
+      },
+      {
+        "name": "Relay · Mobile/Relay · Mobile/ريلاي · جوال",
+        "price": 49
+      },
+      {
+        "name": "Core · Automation/Core · Automatisation/كور · أتمتة",
+        "price": 99
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "18-Serene",
+    "name": "Serene",
+    "sector": "Spa & wellness/Spa et bien-être/منتجع صحي",
+    "title": "A pause of your own./Une pause à soi./لحظة لك.",
+    "list": "Rituals/Rituels/الجلسات",
+    "mode": "visit",
+    "bg": "#f5ece5",
+    "ink": "#50372e",
+    "accent": "#854936",
+    "font": 1,
+    "layout": 6,
+    "style": 1,
+    "items": [
+      {
+        "name": "Botanical facial/Soin botanique/عناية نباتية",
+        "price": 65
+      },
+      {
+        "name": "Relaxation · 45 min/Détente · 45 min/استرخاء · ٤٥ دقيقة",
+        "price": 75
+      },
+      {
+        "name": "Quiet hour/Heure calme/ساعة هادئة",
+        "price": 95
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "19-Horizon-Academy",
+    "name": "Horizon Academy",
+    "sector": "Independent school/École indépendante/مدرسة مستقلة",
+    "title": "Room for every question./Chaque question a sa place./مكان لكل سؤال.",
+    "list": "Programs/Programmes/البرامج",
+    "mode": "visit",
+    "bg": "#fff9e9",
+    "ink": "#193959",
+    "accent": "#234a89",
+    "font": 7,
+    "layout": 2,
+    "style": 0,
+    "items": [
+      {
+        "name": "Primary/Primaire/ابتدائي",
+        "price": 0
+      },
+      {
+        "name": "Middle school/Collège/متوسط",
+        "price": 0
+      },
+      {
+        "name": "Senior school/Lycée/ثانوي",
+        "price": 0
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "20-Axis-Freight",
+    "name": "Axis Freight",
+    "sector": "Global logistics/Logistique mondiale/نقل دولي",
+    "title": "Keep goods moving./Vos marchandises en route./شحناتك على الطريق.",
+    "list": "Routes/Routes/المسارات",
+    "mode": "freight",
+    "bg": "#f0f3f7",
+    "ink": "#101e38",
+    "accent": "#1548bf",
+    "font": 3,
+    "layout": 7,
+    "style": 0,
+    "items": [
+      {
+        "name": "Road/Route/بري",
+        "price": 2
+      },
+      {
+        "name": "Ocean/Mer/بحري",
+        "price": 1
+      },
+      {
+        "name": "Express/Express/سريع",
+        "price": 6
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "21-Heliora",
+    "name": "Heliora",
+    "sector": "Solar energy/Énergie solaire/طاقة شمسية",
+    "title": "Put your roof to work./Votre toit produit de l’énergie./سطحك ينتج الطاقة.",
+    "list": "Systems/Systèmes/الأنظمة",
+    "mode": "solar",
+    "bg": "#f4f7ee",
+    "ink": "#16392f",
+    "accent": "#20603b",
+    "font": 0,
+    "layout": 8,
+    "style": 0,
+    "items": [
+      {
+        "name": "Home · 3 kW/Maison · 3 kW/منزل · ٣ كيلوواط",
+        "price": 3600
+      },
+      {
+        "name": "Plus · 6 kW",
+        "price": 6400
+      },
+      {
+        "name": "Pro · 12 kW",
+        "price": 10800
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "22-Aperture",
+    "name": "Aperture",
+    "sector": "Landscape photography/Photographie de paysage/تصوير الطبيعة",
+    "title": "At the edge of light./À la lisière du jour./على حافة الضوء.",
+    "list": "Series/Séries/السلاسل",
+    "mode": "tour",
+    "bg": "#121212",
+    "ink": "#fafafa",
+    "accent": "#e9e5de",
+    "font": 5,
+    "layout": 1,
+    "style": 2,
+    "items": [
+      {
+        "name": "First light/Aube/الفجر",
+        "price": 0
+      },
+      {
+        "name": "White ridge/Crête blanche/قمة بيضاء",
+        "price": 0
+      },
+      {
+        "name": "Waterline/Ligne d’eau/خط الماء",
+        "price": 0
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "23-Voltique",
+    "name": "Voltique",
+    "sector": "Personal technology/Technologie personnelle/تقنية شخصية",
+    "title": "Hear every detail./Chaque détail compte./اسمع كل تفصيل.",
+    "list": "Devices/Appareils/الأجهزة",
+    "mode": "device",
+    "bg": "#ececf2",
+    "ink": "#1e2032",
+    "accent": "#443da5",
+    "font": 0,
+    "layout": 9,
+    "style": 1,
+    "items": [
+      {
+        "name": "Air Mini",
+        "price": 220
+      },
+      {
+        "name": "Studio 14",
+        "price": 1480
+      },
+      {
+        "name": "Echo Pro",
+        "price": 360
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "24-Keystone-Build",
+    "name": "Keystone Build",
+    "sector": "Construction/Construction/بناء",
+    "title": "From plan to place./Du plan au chantier./من المخطط إلى الواقع.",
+    "list": "Projects/Projets/المشاريع",
+    "mode": "area",
+    "bg": "#202324",
+    "ink": "#f8f6f0",
+    "accent": "#ffaa69",
+    "font": 3,
+    "layout": 3,
+    "style": 0,
+    "items": [
+      {
+        "name": "Foundations/Fondations/أساسات",
+        "price": 80
+      },
+      {
+        "name": "Structures/Structures/هياكل",
+        "price": 180
+      },
+      {
+        "name": "Renovation/Rénovation/ترميم",
+        "price": 120
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "25-Pawwell",
+    "name": "Pawwell",
+    "sector": "Veterinary care/Clinique vétérinaire/طب بيطري",
+    "title": "For every little paw./Pour chaque petite patte./لكل صديق صغير.",
+    "list": "Services/Services/خدمات",
+    "mode": "visit",
+    "bg": "#fff5ee",
+    "ink": "#40304b",
+    "accent": "#773368",
+    "font": 7,
+    "layout": 8,
+    "style": 0,
+    "items": [
+      {
+        "name": "Cat visit/Visite chat/رعاية القطط",
+        "price": 35
+      },
+      {
+        "name": "Puppy care/Soins du chiot/رعاية الجراء",
+        "price": 42
+      },
+      {
+        "name": "Annual exam/Bilan annuel/فحص سنوي",
+        "price": 65
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "26-Sucre",
+    "name": "Sucré",
+    "sector": "Patisserie/Pâtisserie/حلويات",
+    "title": "Save room for cake./Une place pour le dessert./اترك مكاناً للحلوى.",
+    "list": "Cakes/Gâteaux/الكعك",
+    "mode": "cake",
+    "bg": "#fff1ec",
+    "ink": "#642939",
+    "accent": "#982644",
+    "font": 1,
+    "layout": 2,
+    "style": 1,
+    "items": [
+      {
+        "name": "Dark chocolate/Chocolat noir/شوكولاتة داكنة",
+        "price": 6
+      },
+      {
+        "name": "Berry cream/Crème aux fruits/كريمة التوت",
+        "price": 5
+      },
+      {
+        "name": "Vanilla/Vanille/فانيليا",
+        "price": 4
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "27-Casa-Forma",
+    "name": "Casa Forma",
+    "sector": "Interior design/Design intérieur/تصميم داخلي",
+    "title": "Lived-in spaces./Des espaces à vivre./مساحات للحياة.",
+    "list": "Rooms/Pièces/الغرف",
+    "mode": "before",
+    "bg": "#eae2d5",
+    "ink": "#312b24",
+    "accent": "#604632",
+    "font": 4,
+    "layout": 3,
+    "style": 1,
+    "items": [
+      {
+        "name": "City apartment/Appartement urbain/شقة المدينة",
+        "price": 0
+      },
+      {
+        "name": "Open plan/Espace ouvert/مساحة مفتوحة",
+        "price": 0
+      },
+      {
+        "name": "Warm minimalism/Minimalisme doux/بساطة دافئة",
+        "price": 0
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "28-Driveon",
+    "name": "Driveon",
+    "sector": "Car rental/Location automobile/تأجير السيارات",
+    "title": "Where to next?/Prochaine étape ?/ما وجهتك؟",
+    "list": "Fleet/Parc/السيارات",
+    "mode": "rental",
+    "bg": "#14151b",
+    "ink": "#f8f9fa",
+    "accent": "#b4ff90",
+    "font": 2,
+    "layout": 4,
+    "style": 2,
+    "items": [
+      {
+        "name": "Explorer SUV",
+        "price": 95
+      },
+      {
+        "name": "Roadster",
+        "price": 180
+      },
+      {
+        "name": "City compact/Citadine/سيارة مدمجة",
+        "price": 48
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "29-TerraMach",
+    "name": "TerraMach",
+    "sector": "Agricultural machinery/Machines agricoles/آلات زراعية",
+    "title": "Field tested./À l’épreuve du terrain./في قلب الحقول.",
+    "list": "Machines/Machines/الآلات",
+    "mode": "machine",
+    "bg": "#17271b",
+    "ink": "#f7f4e7",
+    "accent": "#dffd72",
+    "font": 3,
+    "layout": 1,
+    "style": 2,
+    "items": [
+      {
+        "name": "Tractor T60/Tracteur T60/جرار T60",
+        "price": 220
+      },
+      {
+        "name": "Harvester H80/Moissonneuse H80/حصادة H80",
+        "price": 420
+      },
+      {
+        "name": "Sprayer S20/Pulvérisateur S20/مرشة S20",
+        "price": 125
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "30-Evermore",
+    "name": "Evermore",
+    "sector": "Wedding planning/Organisation de mariages/تنظيم الأعراس",
+    "title": "Your day, beautifully yours./Un jour à votre image./يوم يشبهكما.",
+    "list": "Packages/Formules/الباقات",
+    "mode": "plan",
+    "bg": "#fbf2ed",
+    "ink": "#5b3841",
+    "accent": "#863f50",
+    "font": 6,
+    "layout": 6,
+    "style": 1,
+    "items": [
+      {
+        "name": "Flowers/Fleurs/الزهور",
+        "price": 480
+      },
+      {
+        "name": "Ceremony/Cérémonie/المراسم",
+        "price": 1900
+      },
+      {
+        "name": "Reception/Réception/الاستقبال",
+        "price": 3500
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 31,
+    "slug": "31-Aureline",
+    "name": "Aureline",
+    "sector": "Fine jewelry/Joaillerie/مجوهرات",
+    "title": "Light you can wear./La lumière à porter./ضوء ترتديه.",
+    "list": "Jewels/Bijoux/المجوهرات",
+    "mode": "shop",
+    "bg": "#201d1b",
+    "ink": "#fbf2e6",
+    "accent": "#e4c5a2",
+    "font": 6,
+    "layout": 3,
+    "style": 1,
+    "items": [
+      {
+        "name": "Orbit necklace/Collier orbite/عقد المدار",
+        "price": 690
+      },
+      {
+        "name": "Halo bracelet/Bracelet halo/سوار الهالة",
+        "price": 520
+      },
+      {
+        "name": "Rose ring/Bague rose/خاتم الورد",
+        "price": 890
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "32-Freshly",
+    "name": "Freshly",
+    "sector": "Cleaning services/Services de nettoyage/خدمات التنظيف",
+    "title": "Come home to clean./Retrouvez un intérieur propre./عد إلى منزل نظيف.",
+    "list": "Services/Services/الخدمات",
+    "mode": "area",
+    "bg": "#e7f7fa",
+    "ink": "#103c47",
+    "accent": "#005d78",
+    "font": 7,
+    "layout": 2,
+    "style": 0,
+    "items": [
+      {
+        "name": "Weekly/Hebdomadaire/أسبوعي",
+        "price": 2
+      },
+      {
+        "name": "Deep clean/Grand ménage/تنظيف عميق",
+        "price": 4
+      },
+      {
+        "name": "Move out/Déménagement/انتقال",
+        "price": 6
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 33,
+    "slug": "33-Learnova",
+    "name": "Learnova",
+    "sector": "Online school/École en ligne/تعلم إلكتروني",
+    "title": "Learn at your pace./Apprenez à votre rythme./تعلّم بوتيرتك.",
+    "list": "Courses/Cours/الدورات",
+    "mode": "learn",
+    "bg": "#f4f0ff",
+    "ink": "#302255",
+    "accent": "#5c38ba",
+    "font": 2,
+    "layout": 8,
+    "style": 0,
+    "items": [
+      {
+        "name": "Design/Design/التصميم",
+        "price": 70
+      },
+      {
+        "name": "Writing/Écriture/الكتابة",
+        "price": 45
+      },
+      {
+        "name": "Teamwork/Travail en équipe/العمل الجماعي",
+        "price": 65
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "34-Printora",
+    "name": "Printora",
+    "sector": "Print studio/Imprimerie/مطبعة",
+    "title": "Make it tangible./Donnez forme à vos idées./فكرتك على الورق.",
+    "list": "Prints/Impressions/المطبوعات",
+    "mode": "print",
+    "bg": "#fff8ee",
+    "ink": "#211d37",
+    "accent": "#962154",
+    "font": 2,
+    "layout": 7,
+    "style": 0,
+    "items": [
+      {
+        "name": "Art prints/Affiches/ملصقات",
+        "price": 8
+      },
+      {
+        "name": "Business cards/Cartes de visite/بطاقات عمل",
+        "price": 1
+      },
+      {
+        "name": "Brochures/Brochures/كتيبات",
+        "price": 3
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 35,
+    "slug": "35-Verdant",
+    "name": "Verdant",
+    "sector": "Landscape design/Paysagisme/تنسيق الحدائق",
+    "title": "Gardens in motion./Jardins en mouvement./حدائق تنبض بالحياة.",
+    "list": "Gardens/Jardins/الحدائق",
+    "mode": "tour",
+    "bg": "#eef0de",
+    "ink": "#273e25",
+    "accent": "#35572a",
+    "font": 1,
+    "layout": 9,
+    "style": 1,
+    "items": [
+      {
+        "name": "Lawn/Pelouse/مرج",
+        "price": 0
+      },
+      {
+        "name": "Path/Sentier/ممر",
+        "price": 0
+      },
+      {
+        "name": "Woodland/Sous-bois/غابة",
+        "price": 0
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 36,
+    "slug": "36-Common-Ground",
+    "name": "Common Ground",
+    "sector": "Coworking/Coworking/عمل مشترك",
+    "title": "Work in good company./Bien entouré au travail./اعمل بصحبة ملهمة.",
+    "list": "Spaces/Espaces/المساحات",
+    "mode": "desk",
+    "bg": "#fff4e4",
+    "ink": "#2a231c",
+    "accent": "#b83918",
+    "font": 2,
+    "layout": 0,
+    "style": 2,
+    "items": [
+      {
+        "name": "Shared desk/Bureau partagé/مكتب مشترك",
+        "price": 25
+      },
+      {
+        "name": "Studio",
+        "price": 80
+      },
+      {
+        "name": "Meeting suite/Salle de réunion/قاعة اجتماعات",
+        "price": 120
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 37,
+    "slug": "37-Homely",
+    "name": "Homely",
+    "sector": "Home appliances/Électroménager/أجهزة منزلية",
+    "title": "Small daily comforts./Le confort au quotidien./راحة كل يوم.",
+    "list": "Appliances/Appareils/الأجهزة",
+    "mode": "device",
+    "bg": "#f3f5f3",
+    "ink": "#213234",
+    "accent": "#216167",
+    "font": 0,
+    "layout": 2,
+    "style": 0,
+    "items": [
+      {
+        "name": "Cool fridge/Réfrigérateur/ثلاجة",
+        "price": 690
+      },
+      {
+        "name": "Wash 8",
+        "price": 490
+      },
+      {
+        "name": "Clean Mini",
+        "price": 145
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 38,
+    "slug": "38-Forge-Industries",
+    "name": "Forge Industries",
+    "sector": "Manufacturing/Industrie/تصنيع",
+    "title": "Precision at scale./La précision en série./دقة في الإنتاج.",
+    "list": "Process/Procédé/العملية",
+    "mode": "tour",
+    "bg": "#17191b",
+    "ink": "#f1f1ee",
+    "accent": "#f68e64",
+    "font": 3,
+    "layout": 5,
+    "style": 0,
+    "items": [
+      {
+        "name": "Cutting/Découpe/القطع",
+        "price": 0
+      },
+      {
+        "name": "Assembly/Assemblage/التجميع",
+        "price": 0
+      },
+      {
+        "name": "Inspection/Contrôle/الفحص",
+        "price": 0
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 39,
+    "slug": "39-Florea",
+    "name": "Floréa",
+    "sector": "Flower studio/Atelier floral/تنسيق الزهور",
+    "title": "Say it with stems./Dites-le en fleurs./قلها بالزهور.",
+    "list": "Flowers/Fleurs/الزهور",
+    "mode": "bouquet",
+    "bg": "#fdf0f1",
+    "ink": "#622a48",
+    "accent": "#89315d",
+    "font": 1,
+    "layout": 6,
+    "style": 1,
+    "items": [
+      {
+        "name": "Rose/Rose/ورد",
+        "price": 4
+      },
+      {
+        "name": "Blossom/Fleur de cerisier/زهر الكرز",
+        "price": 5
+      },
+      {
+        "name": "Daisy/Marguerite/أقحوان",
+        "price": 3
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  },
+  {
+    "id": 40,
+    "slug": "40-MotionLab",
+    "name": "MotionLab",
+    "sector": "Sports equipment/Équipement sportif/معدات رياضية",
+    "title": "Built to move./Fait pour bouger./صُمم للحركة.",
+    "list": "Gear/Matériel/التجهيزات",
+    "mode": "shop",
+    "bg": "#141818",
+    "ink": "#f3faf9",
+    "accent": "#51f5d1",
+    "font": 3,
+    "layout": 7,
+    "style": 2,
+    "items": [
+      {
+        "name": "Running shoes/Chaussures de course/حذاء ركض",
+        "price": 115
+      },
+      {
+        "name": "Tennis kit/Kit de tennis/طقم تنس",
+        "price": 175
+      },
+      {
+        "name": "Training set/Kit de sport/طقم تدريب",
+        "price": 65
+      }
+    ],
+    "currency": "USD",
+    "language": "en",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "address": "",
+    "hours": "",
+    "description": "",
+    "logo": "",
+    "scale": 100,
+    "action": "",
+    "url": "",
+    "photos": [
+      "0.webp",
+      "1.webp",
+      "2.webp",
+      "3.webp"
+    ]
+  }
+]
