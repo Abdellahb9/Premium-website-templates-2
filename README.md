@@ -1,3 +1,9 @@
+# Version 2 preview
+
+[Open the Version 2 guide](v2/Guide.md) for current build instructions, the local CMS, backups and release checks. The original project documentation below applies to Version 1 only.
+
+---
+
 # Studio Forma website collection
 
 The 40 numbered business sites and the agency portfolio are static, multilingual demos. All brands, prices, medical profiles, sample compatibility data and availability are illustrative. The collection uses ten core home layouts with variations in type, color, imagery, motion and sector controls. Interior pages use a shared design system. Each project includes an independent copy of its source.
@@ -48,3 +54,4 @@ At the collection root, npm run build copies the shared kit source into each num
 Each site's public/credits.txt lists its Pexels photo URLs and the [Pexels license](https://www.pexels.com/license/). Use the photos in the designed pages. Do not resell original photos as stock. Check any depicted people, brands and properties for the client's particular advertising use. Client-supplied replacement assets need their own permissions and updated credits. Local font files from Fontsource ship with their respective license texts. The portfolio thumbnails are screenshots of the included sites.
 
 The sample product catalog uses three entries per business. Some features are intentionally illustrative. The vehicle configurator uses photographic color effects, the interiors slider compares different concept photos, the lesson previews are short exercises, and the equipment and logistics calculations use sample assumptions. No demo provides live prices, professional advice, real inventory, shipment tracking or appointment availability.
+

@@ -72,3 +72,14 @@ body{--pad:4.7vw;--edge:1px solid var(--line);--g:clamp(18px,2vw,42px)}main{over
 }
 @media(max-width:800px){.mastline h1{white-space:normal;overflow-wrap:anywhere}.mastline .textlink{white-space:nowrap}.statement h1{hyphens:auto}.bookstack .jacket{padding:7% 4%}}
 @media(max-width:420px){.floor{grid-template-columns:repeat(2,1fr)}}
+.new .ref,.new .links span,.jacket small,.new .line small{opacity:1}
+.parts #opening .quick,.parts #opening .quick label,.parts #opening .quick select{background:#ffb321;color:#141414}
+.parts #opening .quick button{background:#141414;color:#fff}
+.blueprint,.comparison>div{display:grid;grid-template-columns:1fr 1fr;gap:2vw;margin-block:25px}
+.blueprint .segments{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:2fr 1fr;border:4px double;padding:10px;background-size:20px 20px;background-image:linear-gradient(to right,#8882 1px, transparent 1px),linear-gradient(to bottom,#8882 1px,transparent 1px)}
+.blueprint img{height:42vh}.lightbox{background:#171717;color:#fff;border:none;width:min(90vw,1280px)}.lightbox::backdrop{background:#111d}.lightbox img{height:65vh;object-fit:contain}.lightbox button{color:inherit}.routemap{display:flex;flex-wrap:wrap;align-items:center;padding-block:3vw}.routemap span{border-bottom:2px dashed currentColor;padding:12px 28px}.routemap span:before{content:'◉';margin-inline-end:9px}
+#extension h2{margin-block:24px}#extension>p{margin-block:16px}.new .navE .tilepic{border-radius:0}
+@media(min-width:801px){.navG .record,.navK .record{grid-template-columns:1.25fr 1fr;align-items:start}.navG .recordCopy{border-block:3px solid;padding:22px 0}.navE .record,.rooms .record,.horizon .record{display:flex;flex-direction:column;align-items:stretch}.navE .record .visual img{height:68vh}.navE .recordCopy{display:grid;grid-template-columns:1fr 1fr}.navE .recordCopy h1{grid-column:1/-1}.navH .visual img{border-radius:28px}.navM .recordCopy{grid-area:1/1}.navM .visual img{border-radius:200px 200px 0 0}.shelf .record{grid-template-columns:2fr 3fr}.estate .visual img,.spaces .visual img{aspect-ratio:1}.devices .visual img,.jewels .visual img{border-radius:50%;aspect-ratio:1}}
+@media(max-width:700px){.blueprint,.comparison>div{grid-template-columns:1fr}.blueprint .segments{min-height:220px}.blueprint img{height:30vh}}
+.agency .film:not([hidden]) img{animation:none}.agency .tiles .tile{content-visibility:auto;contain-intrinsic-size:auto 360px}
+.agency .tiles.rows .tile{contain-intrinsic-size:auto 112px}

@@ -17,7 +17,7 @@ const journal=c.pages.length?`<section class="journal"><h2>${t(id===3?'Events/É
 const navlinks=items.slice(0,3).map((o,i)=>go('item'+i,'<span>'+pad(i+1)+'</span> '+t(o.name)+more,'row')).join('')
 if(home&&a){
 let deck=[11,1,8,14,22].map((n,k)=>{const o=items[n-1];return `<a class="film" href="${link('item'+(n-1))}" ${k?'hidden':''}>${pic('film'+n+'.webp',e(o.name),'',!!k)}<span class="filmcap"><small>${pad(k+1)} / 05 &nbsp; · &nbsp; ${t(o.sector)}</small><b>${e(o.name)} ${more}</b></span></a>`}).join('')
-main=`<section class="mast"><div class="mastline"><h1>${title}</h1><div><b class="aster">✳</b><p>${intro}</p>${go('list',act+arrow,'textlink')}</div></div><div class="films">${deck}<div class="controls"><button data-film="-1" aria-label="${t('Previous/Précédent/السابق')}">${icon('left')}</button><button data-film="1" aria-label="${t('Next/Suivant/التالي')}">${arrow}</button></div></div></section><div class="featureIndex">${items.map((o,i)=>go('item'+i,`<span>${pad(i+1)}</span><b>${e(o.name)}</b><em>${t(o.sector)}</em>${more}`,'indexLink')).filter((_,i)=>[0,1,3,7,10].includes(i)).join('')}</div>`+collection(true)
+main=`<section class="mast"><div class="mastline"><h1>${title}</h1><div><b class="aster">✳</b><p>${intro}</p>${go('list',act+arrow,'textlink')}</div></div><div class="films">${deck}<div class="controls"><button data-film="-1" aria-label="${t('Previous/Précédent/السابق')}">${icon('left')}</button><button data-film="1" aria-label="${t('Next/Suivant/التالي')}">${arrow}</button></div></div></section><div class="featureIndex">${items.map((o,i)=>go('item'+i,`<span>${pad(i+1)}</span><b>${e(o.name)}</b><em>${t(o.sector)}</em>${more}`,'indexLink')).filter((_,i)=>[0,1,3,7,10].includes(i)).join('')}</div>`+collection()
 }else if(home){
 let finder=custom(c,l)
 const b={
@@ -45,3 +45,4 @@ main=`<section class="record"><div class="visual">${media}${(o.images||[]).map(f
 if(p==='demo'&&!a)main+=`<div id="extension"></div>`
 return {main,head}
 }
+

@@ -3,6 +3,7 @@ import path from 'node:path'
 import assert from 'node:assert/strict'
 import {sites,config} from './build.mjs'
 import {pages} from './render.mjs'
+const known=new Set(sites.flatMap(s=>fs.readdirSync('published/'+s.slug).map(f=>path.resolve('published',s.slug,f))))
 let html=0,links=0,records=0,missing=[]
 for(let site of sites){
 const c=config(site.id),d=path.resolve('published',site.slug)
@@ -15,9 +16,10 @@ assert(!s.includes('src="undefined"')&&!s.includes('Test Studio 917')&&!s.includ
 if(file.startsWith('ar-'))assert(s.includes('dir="rtl"'))
 for(let [,u] of s.matchAll(/(?:src|href)="([^"]+)"/g)){
 if(/^(https?:|mailto:|tel:|#)/.test(u))continue
-if(!fs.existsSync(path.resolve(d,u.split('?')[0])))missing.push([site.slug,file,u])
+if(!known.has(path.resolve(d,u.split('?')[0])))missing.push([site.slug,file,u])
 links++
 }
 }}
 console.log({html,links,records,missing:missing.length},missing.slice(0,5))
 assert.equal(missing.length,0)
+

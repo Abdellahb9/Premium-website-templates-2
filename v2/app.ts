@@ -124,3 +124,5 @@ motion(c,p)
 if($('#category'))$('#category').onchange=filter
 import {start} from './interact'
 start(c,p,l)
+import {experiences} from './experiences'
+experiences(c,l,p)
