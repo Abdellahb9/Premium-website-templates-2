@@ -5,10 +5,11 @@ for(const b of document.querySelectorAll<HTMLButtonElement>('[data-film]'))b.onc
 const $=s=>document.querySelector(s)
 const text=s=>s.split('/')[['en','fr','ar'].indexOf(l)]||s.split('/')[0]
 if(p==='list'&&$('#category')){
-const key=c.slug+'-category'
-let index=Number(sessionStorage.getItem(key))||0
-if(index<$('#category').options.length)$('#category').selectedIndex=index
-$('#category').addEventListener('change',()=>sessionStorage.setItem(key,$('#category').selectedIndex))
+const key=(c.siteKey||c.slug)+'-category'
+let index=0
+try{index=Number(sessionStorage.getItem(key))}catch{}
+if(Number.isInteger(index)&&index>=0&&index<$('#category').options.length)$('#category').selectedIndex=index
+$('#category').addEventListener('change',()=>{try{sessionStorage.setItem(key,$('#category').selectedIndex)}catch{}})
 $('#category').dispatchEvent(new Event('change'))
 }
 const root=$('#extension')
@@ -24,7 +25,7 @@ for(let j=0;j<2;j++){
 let column=document.createElement('div'),s=document.createElement('select'),info=document.createElement('p'),image=document.createElement('img')
 s.setAttribute('aria-label',text(c.list)+' '+(j+1));items.forEach((x,k)=>s.add(new Option(text(x.name),String(k))))
 s.selectedIndex=j%items.length
-s.onchange=()=>{let o=items[s.selectedIndex];image.src=o.image;info.textContent=text(o.spec)+' · '+o.price+' '+c.currency}
+s.onchange=()=>{let o=items[s.selectedIndex];image.alt=text(o.name);image.src=o.image;info.textContent=text(o.spec)+' · '+o.price+' '+c.currency}
 column.append(image,s,info);panel.append(column);s.dispatchEvent(new Event('change'))
 }}
 if(id===36){

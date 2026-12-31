@@ -1,4 +1,6 @@
-# Version 2 preview
+# Forma Studio · Version 2
+
+Read the [engineering audit](AUDIT.md) for the tested scope, delivery modes and launch checklist.
 
 [Open the Version 2 guide](v2/Guide.md) for current build instructions, the local CMS, backups and release checks. The original project documentation below applies to Version 1 only.
 

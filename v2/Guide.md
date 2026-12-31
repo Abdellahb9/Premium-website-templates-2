@@ -1,6 +1,6 @@
 # Forma Studio • Version 2
 
-Version 2 is the preview branch. The production branch is main. Keep version-2 separate until the review is complete. Never add your client workspace to the repository.
+Production follows main. Review audit-repairs-v3 on its own preview before promotion. Keep all client workspace data outside the repository.
 
 ## Local use on Windows
 
@@ -15,12 +15,12 @@ On another computer install Node.js 24 and run npm ci in the repository first. R
 3. Use the language selector above the preview to switch text fields. One unseparated value is shared between languages. Translated records use the order English, French and Arabic. Check incomplete translations in **Text**.
 4. In **Catalog**, edit a product, its category and price. Add extra images, append a CSV or change all prices by a percentage. The CSV columns are name, group, price, spec, description. Use the exported CSV as a format reference. A CSV import appends records. It does not replace existing rows.
 5. In **Pages**, create journal entries with their own translated title and body. **Sections** controls the order of supported business homepage sections. **Media** replaces primary images and allows square cropping. Some layouts use only a subset of available sections and images.
-6. In **Contact**, set the actual client details and public URL including its trailing slash. Empty contact details leave the preview message visible. Use the page dropdown to navigate your draft. Links inside the preview can open the original template.
-7. Keep a **Project ZIP** with the editable project data and uploaded files. Restore it via the dashboard on a compatible Version 2 installation. **Export website** produces a static site without the CMS. Upload its extracted files together. Client exports are separate from this repository and its public preview.
+6. In **Contact**, set the actual client details and public URL including its trailing slash. Empty contact details leave the preview message visible. Use the page dropdown to navigate your draft. Internal navigation follows the saved draft. Portfolio links intentionally open the separate business examples.
+7. Keep a **Project ZIP** with the editable project data and uploaded files. Restore it via the dashboard on a compatible Version 2 installation. **Export website** produces a static site without the CMS. Choose **Demo** for simulated interactions. Choose **Client · contact only** for a business handoff. The latter directs actions to contact links, hides demo forms and asks you to confirm editorial review. The editor still previews demo mode. Inspect the extracted site before delivery. The preflight checks basic formatting and translation structure. It cannot verify whether an address works or copy is accurate. Upload its extracted files together. Client exports are separate from this repository and its public preview.
 
 ### Recovery
 
-The default workspace is a folder called Forma Studio Workspace inside the current user's home folder. Clients are keyed by unique IDs. After editing pauses, the studio saves the project and keeps the last 30 automatic snapshots. Snapshot restores and ZIP imports create copies. Manual snapshots use timestamps and remain until manually removed. An edit conflict between tabs stops saving. Return to the latest copy before continuing.
+The default workspace is a folder called Forma Studio Workspace inside the current user's home folder. Clients are keyed by unique IDs. After editing pauses, the studio saves the project and keeps the last 30 automatic snapshots. Snapshot restores and ZIP imports create copies. Manual snapshots use timestamps and remain until manually removed. An edit conflict between tabs stops saving. Choose **Save a separate copy** to preserve the other tab’s work and your draft. Compare the two versions manually. Project ZIPs must be below 65 MB compressed and 100 MB unpacked with individual uploads below 10 MB.
 
 Automatic snapshots reference the original project's media folder. Keep that folder with its project. Use separate Project ZIP backups on another drive for recovery from device loss. Palette presets use the local browser. Only import trusted project archives. This is a single-computer tool. Do not expose the manager to a public network.
 
@@ -28,12 +28,12 @@ Automatic snapshots reference the original project's media folder. Keep that fol
 
 The 41 folders under v2/brands contain the current content, layouts and additional licensed photos. Each art.mjs supplies the opening layout and a style layer for its brand. Common rendering, demo controls, catalog and translation utilities are in v2. The numbered root folders are the preserved Version 1 sources and the base asset libraries. Do not remove those folders. The CMS manages clients independently of these sources.
 
-- Run npm run compile after modifying TypeScript or the React editor. Commit v2/app.js and v2/cms/ui.js with those changes.
+- Run npm run compile after modifying TypeScript or the React editor. Commit v2/app.js, v2/cms/ui.js and v2/bundles.sha256 with those changes. The build checks their source digest.
 - Run npm run build to generate published. The build reads only tracked sources and static files. It uses Node's built-in modules and precompiled browser bundles. Vercel publishes this folder alone.
 - Run node v2/review.mjs for the Chromium screen matrix and screenshots, then node v2/build.mjs 0 to publish new thumbnails in the gallery.
-- Run npm test for reference checks and the local editor round trip, then node v2/journeys.mjs to exercise interactive demos. Install the Playwright chromium browser before testing. Audit scripts use the separate qa dependencies.
+- Run npm test to recompile, build and check references, draft navigation, backup recovery, export and demo journeys. Run npm run test:matrix for responsive browser checks. Install the Playwright chromium browser before testing. Audit scripts use the separate qa dependencies.
 - Run node v2/package.mjs to create Forma-V2-Hosting.zip and 41 individual packages under v2/exports. The agency ZIP needs either sibling demo folders at the supplied paths or updated destinations. The combined hosting ZIP provides all paths.
-- Use the version-2 Vercel branch preview during review. Production stays on the earlier collection until separately approved.
+- Use a Vercel branch preview for review. Publish client sites separately from the template project.
 
 ## Review notes
 

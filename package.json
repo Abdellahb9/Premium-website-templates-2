@@ -6,9 +6,10 @@
   "scripts": {
     "start": "node v2/server.mjs --open",
     "editor": "node v2/server.mjs --edit --open",
-    "build": "node v2/build.mjs",
-    "test": "node v2/check.mjs && node v2/cms-test.mjs",
-    "compile": "esbuild v2/app.ts --bundle --minify --outfile=v2/app.js && esbuild v2/cms/ui.tsx --bundle --minify --outfile=v2/cms/ui.js"
+    "build": "npm run compile && node v2/build.mjs",
+    "test": "npm run build && node v2/check.mjs && node v2/regression.mjs && node v2/cms-test.mjs && node v2/journeys.mjs",
+    "test:matrix": "node v2/matrix.mjs",
+    "compile": "esbuild v2/app.ts --bundle --minify --outfile=v2/app.js && esbuild v2/cms/ui.tsx --bundle --minify --outfile=v2/cms/ui.js && node v2/bundles.mjs"
   },
   "keywords": [],
   "author": "",
@@ -24,7 +25,6 @@
     "@fontsource-variable/playfair-display": "^6.0.1",
     "@fontsource-variable/space-grotesk": "^6.0.1",
     "@fontsource/lora": "^6.0.1",
-    "astro": "^7.5.4",
     "esbuild": "^0.28.2",
     "fflate": "^0.8.4",
     "playwright": "^1.66.1",

@@ -4,7 +4,7 @@ const {id,items}=c,a=!id,caption=t(art.theme.caption),pad=n=>String(n).padStart(
 const nav=art.theme.nav
 if(!a){
 const map={M:['list','about','contact'],G:['list','demo','contact'],H:['list','about','faq'],B:['list','saved','about'],Y:['list','about','contact'],K:['list','demo','about'],E:['list','about']}
-head=head.replace(/<nav id="nav">.*?<\/nav>/,()=>`<nav id="nav">${(map[nav]||map.M).map(k=>go(k)).join('')}</nav>`)
+head=head.replace(/<nav id="nav">.*?<\/nav>/,()=>`<nav id="nav">${(c.delivery?map.M:map[nav]||map.M).map(k=>go(k)).join('')}</nav>`)
 }
 const pic=(src,alt='',cls='',lazy=true)=>`<img src="${e(src)}" class="${cls}" alt="${alt}" ${lazy?'loading="lazy"':'fetchpriority="high"'}>`
 const choice=(o,i)=>`<a class="jacket j${i%6}" href="${link('item'+i)}"><small>${t(o.group)}</small><b>${t(o.name)}</b><span>${t(o.spec)}</span></a>`
@@ -19,7 +19,7 @@ if(home&&a){
 let deck=[11,1,8,14,22].map((n,k)=>{const o=items[n-1];return `<a class="film" href="${link('item'+(n-1))}" ${k?'hidden':''}>${pic('film'+n+'.webp',e(o.name),'',!!k)}<span class="filmcap"><small>${pad(k+1)} / 05 &nbsp; · &nbsp; ${t(o.sector)}</small><b>${e(o.name)} ${more}</b></span></a>`}).join('')
 main=`<section class="mast"><div class="mastline"><h1>${title}</h1><div><b class="aster">✳</b><p>${intro}</p>${go('list',act+arrow,'textlink')}</div></div><div class="films">${deck}<div class="controls"><button data-film="-1" aria-label="${t('Previous/Précédent/السابق')}">${icon('left')}</button><button data-film="1" aria-label="${t('Next/Suivant/التالي')}">${arrow}</button></div></div></section><div class="featureIndex">${items.map((o,i)=>go('item'+i,`<span>${pad(i+1)}</span><b>${e(o.name)}</b><em>${t(o.sector)}</em>${more}`,'indexLink')).filter((_,i)=>[0,1,3,7,10].includes(i)).join('')}</div>`+collection()
 }else if(home){
-let finder=custom(c,l)
+let finder=c.delivery?'':custom(c,l)
 const b={
 P:id===17?'<div class="scene">'+img(0,sector,'fetchpriority="high"')+'</div>':pic(c.photos[0],sector,'mainpic',false),
 W:pic(c.photos[1],sector,'secondary',false),Q:pic(c.photos[2],sector,'mini',false),

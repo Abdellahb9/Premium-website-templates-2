@@ -2,6 +2,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import {pathToFileURL} from 'node:url'
 import {render,langs,pages,path as route} from './render.mjs'
+import {verify} from './bundles.mjs'
+verify()
 export const sites=JSON.parse(fs.readFileSync('sites.json'))
 export const folder=id=>'v2/brands/'+sites[id].slug
 export const config=id=>JSON.parse(fs.readFileSync(folder(id)+'/site.json'))

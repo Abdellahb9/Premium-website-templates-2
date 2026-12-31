@@ -3,7 +3,8 @@ import {build} from 'esbuild'
 import {render,langs,pages,path} from './kit/render.mjs'
 const sites=JSON.parse(fs.readFileSync('sites.json'))
 const copy=fs.copyFileSync,write=fs.writeFileSync
-const deps=JSON.parse(fs.readFileSync('package.json')).devDependencies
+// Astro is optional and installed only inside legacy standalone sites.
+const deps={...JSON.parse(fs.readFileSync('package.json')).devDependencies,astro:'^7.5.4'}
 await build({entryPoints:['kit/app.ts'],bundle:true,minify:true,outfile:'kit/app.js'})
 if(fs.existsSync('kit/editor.tsx'))await build({entryPoints:['kit/editor.tsx'],bundle:true,minify:true,outfile:'kit/editor.js'})
 for(const site of sites){

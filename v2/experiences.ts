@@ -68,6 +68,6 @@ let topics=({
 title(topics[0])
 let choicesList=({1:['Lunch/Déjeuner/غداء','Dinner/Dîner/عشاء','Weekend/Week-end/عطلة'],13:['Espresso','Filter/Filtre/تقطير','Cold brew/Infusion froide/بارد'],19:['Monday/Lundi/الإثنين','Tuesday/Mardi/الثلاثاء','Friday/Vendredi/الجمعة'],33:['Photography/Photographie/التصوير','Writing/Écriture/كتابة','Design/Design/تصميم']})[id]||['01','02','03']
 let output=el('p',root);output.textContent=t(topics[1].split('|')[0])
-choices(root,choicesList,j=>{output.textContent=t(topics[1].split('|')[j]);let field=({25:'#time',32:'#units',26:'#qty',21:'#pick'})[id];if(field){let control=$(field);control.value=String(({25:[0,1,3],32:[25,70,120],26:[8,16,24],21:[0,1,2]})[id][j]);control.dispatchEvent(new Event('input',{bubbles:true}))}})
+choices(root,choicesList,j=>{output.textContent=t(topics[1].split('|')[j]);let field=({25:'#time',32:'#units',26:'#qty',21:'#pick'})[id];if(field){let control=$(field);let value=String(({25:[0,1,3],32:[25,70,120],26:[8,16,24],21:[0,1,2]})[id][j]);if(control instanceof HTMLSelectElement&&!control.options[+value])return;control.value=value;control.dispatchEvent(new Event('input',{bubbles:true}))}})
 }
 }

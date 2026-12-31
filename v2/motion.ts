@@ -2,7 +2,11 @@ export function motion(c,p){
 const q=new URLSearchParams(location.search)
 for(const field of ['time','people','start','end','make','model','year','track']){
 const el=document.getElementById(field) as HTMLInputElement
-if(el&&q.has(field)){el.value=q.get(field)!;el.dispatchEvent(new Event('input',{bubbles:true}))}
+if(el&&q.has(field)){const value=q.get(field)!
+if(el instanceof HTMLSelectElement&&![...el.options].some(o=>o.value===value))continue
+const before=el.value;el.value=value
+if(!el.validity.valid){el.value=before;continue}
+el.dispatchEvent(new Event('input',{bubbles:true}))}
 }
 const search=document.querySelector<HTMLInputElement>('.search input')
 if(search&&q.has('q')){search.value=q.get('q')!;search.dispatchEvent(new Event('input'))}
