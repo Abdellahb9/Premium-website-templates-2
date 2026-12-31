@@ -1,0 +1,177 @@
+{
+  "id": 18,
+  "slug": "18-Serene",
+  "name": "Serene",
+  "sector": "Spa & wellness/Spa et bien-être/منتجع صحي",
+  "title": "A pause of your own./Une pause à soi./لحظة لك.",
+  "list": "Rituals/Rituels/الجلسات",
+  "mode": "visit",
+  "bg": "#f5ece5",
+  "ink": "#50372e",
+  "accent": "#854936",
+  "font": 1,
+  "layout": 6,
+  "style": 1,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Botanical facial · 45 min/Soin botanique · 45 min/عناية نباتية · 45 min",
+      "group": "Botanical facial/Soin botanique/عناية نباتية",
+      "spec": "Alba — 01",
+      "price": 65,
+      "image": "1.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Botanical facial · 75 min/Soin botanique · 75 min/عناية نباتية · 75 min",
+      "group": "Botanical facial/Soin botanique/عناية نباتية",
+      "spec": "Nara — 02",
+      "price": 70,
+      "image": "2.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Massage · 45 min/Massage · 45 min/تدليك · 45 min",
+      "group": "Massage/Massage/تدليك",
+      "spec": "Alto — 03",
+      "price": 77,
+      "image": "3.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 0
+    },
+    {
+      "id": "record-3",
+      "name": "Massage · 75 min/Massage · 75 min/تدليك · 75 min",
+      "group": "Massage/Massage/تدليك",
+      "spec": "Riva — 04",
+      "price": 82,
+      "image": "0.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 1
+    },
+    {
+      "id": "record-4",
+      "name": "Sauna · 45 min/Sauna · 45 min/ساونا · 45 min",
+      "group": "Sauna/Sauna/ساونا",
+      "spec": "Pico — 05",
+      "price": 100,
+      "image": "1.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 0
+    },
+    {
+      "id": "record-5",
+      "name": "Sauna · 75 min/Sauna · 75 min/ساونا · 75 min",
+      "group": "Sauna/Sauna/ساونا",
+      "spec": "Eden — 06",
+      "price": 106,
+      "image": "2.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 1
+    },
+    {
+      "id": "record-6",
+      "name": "Meditation · 45 min/Méditation · 45 min/تأمل · 45 min",
+      "group": "Meditation/Méditation/تأمل",
+      "spec": "Nova — 07",
+      "price": 70,
+      "image": "3.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Meditation · 75 min/Méditation · 75 min/تأمل · 75 min",
+      "group": "Meditation/Méditation/تأمل",
+      "spec": "Core — 08",
+      "price": 74,
+      "image": "0.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Steam bath · 45 min/Hammam · 45 min/حمام · 45 min",
+      "group": "Steam bath/Hammam/حمام",
+      "spec": "Elm — 09",
+      "price": 83,
+      "image": "1.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 0
+    },
+    {
+      "id": "record-9",
+      "name": "Steam bath · 75 min/Hammam · 75 min/حمام · 75 min",
+      "group": "Steam bath/Hammam/حمام",
+      "spec": "Volt — 10",
+      "price": 88,
+      "image": "2.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 1
+    },
+    {
+      "id": "record-10",
+      "name": "Tea ritual · 45 min/Rituel du thé · 45 min/جلسة شاي · 45 min",
+      "group": "Tea ritual/Rituel du thé/جلسة شاي",
+      "spec": "Alba — 11",
+      "price": 107,
+      "image": "3.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 0
+    },
+    {
+      "id": "record-11",
+      "name": "Tea ritual · 75 min/Rituel du thé · 75 min/جلسة شاي · 75 min",
+      "group": "Tea ritual/Rituel du thé/جلسة شاي",
+      "spec": "Nara — 12",
+      "price": 114,
+      "image": "0.webp",
+      "images": [],
+      "description": "A quiet interval between the garden and a private treatment room. Allow ten minutes to settle in./Une pause entre le jardin et une cabine privée. Prévoyez dix minutes pour vous installer./استراحة بين الحديقة وغرفة خاصة. خصص عشر دقائق للاستعداد.",
+      "variant": 1
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Choose a quiet hour or a botanical ritual in a private suite./Choisissez une heure de calme ou un rituel botanique en cabine privée./اختر ساعة هادئة أو جلسة نباتية في جناح خاص.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "2236703.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp"
+  ]
+}

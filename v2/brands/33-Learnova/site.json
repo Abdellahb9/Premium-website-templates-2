@@ -1,0 +1,210 @@
+{
+  "id": 33,
+  "slug": "33-Learnova",
+  "name": "Learnova",
+  "sector": "Online school/École en ligne/تعلم إلكتروني",
+  "title": "Learn at your pace./Apprenez à votre rythme./تعلّم بوتيرتك.",
+  "list": "Courses/Cours/الدورات",
+  "mode": "learn",
+  "bg": "#f4f0ff",
+  "ink": "#302255",
+  "accent": "#5c38ba",
+  "font": 2,
+  "layout": 8,
+  "style": 0,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Drawing · Basics/Dessin · Bases/رسم · أساسيات",
+      "group": "Drawing/Dessin/رسم",
+      "spec": "Alba — 01",
+      "price": 70,
+      "image": "1.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Drawing · Studio/Dessin · Atelier/رسم · ورشة",
+      "group": "Drawing/Dessin/رسم",
+      "spec": "Nara — 02",
+      "price": 75,
+      "image": "2.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Drawing · Masterclass/Dessin · Expert/رسم · متقدم",
+      "group": "Drawing/Dessin/رسم",
+      "spec": "Alto — 03",
+      "price": 80,
+      "image": "3.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "Writing · Basics/Écriture · Bases/كتابة · أساسيات",
+      "group": "Writing/Écriture/كتابة",
+      "spec": "Riva — 04",
+      "price": 46,
+      "image": "0.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 0
+    },
+    {
+      "id": "record-4",
+      "name": "Writing · Studio/Écriture · Atelier/كتابة · ورشة",
+      "group": "Writing/Écriture/كتابة",
+      "spec": "Pico — 05",
+      "price": 49,
+      "image": "1.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 1
+    },
+    {
+      "id": "record-5",
+      "name": "Writing · Masterclass/Écriture · Expert/كتابة · متقدم",
+      "group": "Writing/Écriture/كتابة",
+      "spec": "Eden — 06",
+      "price": 52,
+      "image": "2.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 2
+    },
+    {
+      "id": "record-6",
+      "name": "Design · Basics/Design · Bases/تصميم · أساسيات",
+      "group": "Design/Design/تصميم",
+      "spec": "Nova — 07",
+      "price": 68,
+      "image": "3.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Design · Studio/Design · Atelier/تصميم · ورشة",
+      "group": "Design/Design/تصميم",
+      "spec": "Core — 08",
+      "price": 73,
+      "image": "0.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Design · Masterclass/Design · Expert/تصميم · متقدم",
+      "group": "Design/Design/تصميم",
+      "spec": "Elm — 09",
+      "price": 77,
+      "image": "1.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 2
+    },
+    {
+      "id": "record-9",
+      "name": "Teamwork · Basics/Travail collectif · Bases/تعاون · أساسيات",
+      "group": "Teamwork/Travail collectif/تعاون",
+      "spec": "Volt — 10",
+      "price": 75,
+      "image": "2.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 0
+    },
+    {
+      "id": "record-10",
+      "name": "Teamwork · Studio/Travail collectif · Atelier/تعاون · ورشة",
+      "group": "Teamwork/Travail collectif/تعاون",
+      "spec": "Alba — 11",
+      "price": 80,
+      "image": "3.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 1
+    },
+    {
+      "id": "record-11",
+      "name": "Teamwork · Masterclass/Travail collectif · Expert/تعاون · متقدم",
+      "group": "Teamwork/Travail collectif/تعاون",
+      "spec": "Nara — 12",
+      "price": 85,
+      "image": "0.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 2
+    },
+    {
+      "id": "record-12",
+      "name": "Photography · Basics/Photographie · Bases/تصوير · أساسيات",
+      "group": "Photography/Photographie/تصوير",
+      "spec": "Alto — 13",
+      "price": 50,
+      "image": "1.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 0
+    },
+    {
+      "id": "record-13",
+      "name": "Photography · Studio/Photographie · Atelier/تصوير · ورشة",
+      "group": "Photography/Photographie/تصوير",
+      "spec": "Riva — 14",
+      "price": 53,
+      "image": "2.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 1
+    },
+    {
+      "id": "record-14",
+      "name": "Photography · Masterclass/Photographie · Expert/تصوير · متقدم",
+      "group": "Photography/Photographie/تصوير",
+      "spec": "Pico — 15",
+      "price": 56,
+      "image": "3.webp",
+      "images": [],
+      "description": "Start with a practical exercise and save completion on this device./Commencez par un exercice pratique et enregistrez votre progression sur cet appareil./ابدأ بتمرين عملي واحفظ تقدمك على هذا الجهاز.",
+      "variant": 2
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Try a short lesson and keep track of your progress here./Essayez une leçon courte et suivez votre progression./جرّب درساً قصيراً وتابع تقدمك هنا.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "1595391.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp"
+  ]
+}

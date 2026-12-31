@@ -1,0 +1,2 @@
+export const theme={"theme":"ledger","mark":"TW","caption":"Equipment field guide/Guide des engins/دليل المعدات","nav":"G","css":".mainpic{height:56vh}.statement{border-inline-start:16px solid var(--accent);padding-inline-start:2em}.statement h1{font-size:7vw}"}
+export function opening(b){return `<section id="opening" class=""><div class="spread">${b.T}</div><div class="spread">${b.P}${b.N}</div></section>`}

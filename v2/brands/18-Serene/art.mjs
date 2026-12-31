@@ -1,0 +1,2 @@
+export const theme={"theme":"retreat","mark":"S","caption":"The ritual collection/Les rituels/مجموعة الجلسات","nav":"M","css":".secondary{height:47vh;border-radius:24rem 24rem 0 0}.mainpic{height:60vh}.statement{max-width:65ch;margin:auto;text-align:center;align-items:center}"}
+export function opening(b){return `<section id="opening" class=""><div class="spread">${b.W}${b.P}</div><div class="spread">${b.T}${b.C}</div></section>`}

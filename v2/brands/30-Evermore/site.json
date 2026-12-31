@@ -1,0 +1,177 @@
+{
+  "id": 30,
+  "slug": "30-Evermore",
+  "name": "Evermore",
+  "sector": "Wedding planning/Organisation de mariages/تنظيم الأعراس",
+  "title": "Your day, beautifully yours./Un jour à votre image./يوم يشبهكما.",
+  "list": "Packages/Formules/الباقات",
+  "mode": "plan",
+  "bg": "#fbf2ed",
+  "ink": "#5b3841",
+  "accent": "#863f50",
+  "font": 6,
+  "layout": 6,
+  "style": 1,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Flowers · Intimate/Fleurs · Intime/زهور · خاص",
+      "group": "Flowers/Fleurs/زهور",
+      "spec": "Alba — 01",
+      "price": 480,
+      "image": "1.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Flowers · Grand/Fleurs · Grand/زهور · كبير",
+      "group": "Flowers/Fleurs/زهور",
+      "spec": "Nara — 02",
+      "price": 514,
+      "image": "2.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Ceremony · Intimate/Cérémonie · Intime/مراسم · خاص",
+      "group": "Ceremony/Cérémonie/مراسم",
+      "spec": "Alto — 03",
+      "price": 1947,
+      "image": "3.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 0
+    },
+    {
+      "id": "record-3",
+      "name": "Ceremony · Grand/Cérémonie · Grand/مراسم · كبير",
+      "group": "Ceremony/Cérémonie/مراسم",
+      "spec": "Riva — 04",
+      "price": 2081,
+      "image": "0.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 1
+    },
+    {
+      "id": "record-4",
+      "name": "Reception · Intimate/Réception · Intime/استقبال · خاص",
+      "group": "Reception/Réception/استقبال",
+      "spec": "Pico — 05",
+      "price": 3675,
+      "image": "1.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 0
+    },
+    {
+      "id": "record-5",
+      "name": "Reception · Grand/Réception · Grand/استقبال · كبير",
+      "group": "Reception/Réception/استقبال",
+      "spec": "Eden — 06",
+      "price": 3920,
+      "image": "2.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 1
+    },
+    {
+      "id": "record-6",
+      "name": "Stationery · Intimate/Papeterie · Intime/قرطاسية · خاص",
+      "group": "Stationery/Papeterie/قرطاسية",
+      "spec": "Nova — 07",
+      "price": 516,
+      "image": "3.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Stationery · Grand/Papeterie · Grand/قرطاسية · كبير",
+      "group": "Stationery/Papeterie/قرطاسية",
+      "spec": "Core — 08",
+      "price": 550,
+      "image": "0.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Music · Intimate/Musique · Intime/موسيقى · خاص",
+      "group": "Music/Musique/موسيقى",
+      "spec": "Elm — 09",
+      "price": 2090,
+      "image": "1.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 0
+    },
+    {
+      "id": "record-9",
+      "name": "Music · Grand/Musique · Grand/موسيقى · كبير",
+      "group": "Music/Musique/موسيقى",
+      "spec": "Volt — 10",
+      "price": 2223,
+      "image": "2.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 1
+    },
+    {
+      "id": "record-10",
+      "name": "Lighting · Intimate/Éclairage · Intime/إضاءة · خاص",
+      "group": "Lighting/Éclairage/إضاءة",
+      "spec": "Alba — 11",
+      "price": 3938,
+      "image": "3.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 0
+    },
+    {
+      "id": "record-11",
+      "name": "Lighting · Grand/Éclairage · Grand/إضاءة · كبير",
+      "group": "Lighting/Éclairage/إضاءة",
+      "spec": "Nara — 12",
+      "price": 4183,
+      "image": "0.webp",
+      "images": [],
+      "description": "Select this element for the celebration and track your package budget as you plan./Ajoutez cette prestation à votre fête et suivez le budget au fil des choix./أضف هذه الخدمة إلى الاحتفال وتابع الميزانية مع اختياراتك.",
+      "variant": 1
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Plan the flowers, ceremony and reception in one checklist./Organisez fleurs, cérémonie et réception avec une seule liste./رتب الزهور والمراسم والاستقبال في قائمة واحدة.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "265856.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp"
+  ]
+}

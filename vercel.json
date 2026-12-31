@@ -1,0 +1,8 @@
+{
+  "framework": null,
+  "installCommand": "echo Using precompiled, local browser assets",
+  "buildCommand": "node v2/build.mjs",
+  "outputDirectory": "published",
+  "redirects": [{"source":"/","destination":"/00-Studio-Forma/index.html","permanent":false}],
+  "headers": [{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"}]}]
+}

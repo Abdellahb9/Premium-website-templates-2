@@ -1,0 +1,177 @@
+{
+  "id": 20,
+  "slug": "20-Axis-Freight",
+  "name": "Axis Freight",
+  "sector": "Global logistics/Logistique mondiale/نقل دولي",
+  "title": "Keep goods moving./Vos marchandises en route./شحناتك على الطريق.",
+  "list": "Routes/Routes/المسارات",
+  "mode": "freight",
+  "bg": "#f0f3f7",
+  "ink": "#101e38",
+  "accent": "#1548bf",
+  "font": 3,
+  "layout": 7,
+  "style": 0,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Air freight · Asia/Aérien · Asie/جوي · آسيا",
+      "group": "Air freight/Aérien/جوي",
+      "spec": "Alba — 01",
+      "price": 2,
+      "image": "1.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Air freight · Europe/Aérien · Europe/جوي · أوروبا",
+      "group": "Air freight/Aérien/جوي",
+      "spec": "Nara — 02",
+      "price": 2,
+      "image": "2.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Air freight · Africa/Aérien · Afrique/جوي · أفريقيا",
+      "group": "Air freight/Aérien/جوي",
+      "spec": "Alto — 03",
+      "price": 2,
+      "image": "3.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "Ocean freight · Asia/Maritime · Asie/بحري · آسيا",
+      "group": "Ocean freight/Maritime/بحري",
+      "spec": "Riva — 04",
+      "price": 1,
+      "image": "0.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 0
+    },
+    {
+      "id": "record-4",
+      "name": "Ocean freight · Europe/Maritime · Europe/بحري · أوروبا",
+      "group": "Ocean freight/Maritime/بحري",
+      "spec": "Pico — 05",
+      "price": 1,
+      "image": "1.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 1
+    },
+    {
+      "id": "record-5",
+      "name": "Ocean freight · Africa/Maritime · Afrique/بحري · أفريقيا",
+      "group": "Ocean freight/Maritime/بحري",
+      "spec": "Eden — 06",
+      "price": 1,
+      "image": "2.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 2
+    },
+    {
+      "id": "record-6",
+      "name": "Road freight · Asia/Routier · Asie/بري · آسيا",
+      "group": "Road freight/Routier/بري",
+      "spec": "Nova — 07",
+      "price": 6,
+      "image": "3.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Road freight · Europe/Routier · Europe/بري · أوروبا",
+      "group": "Road freight/Routier/بري",
+      "spec": "Core — 08",
+      "price": 7,
+      "image": "0.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Road freight · Africa/Routier · Afrique/بري · أفريقيا",
+      "group": "Road freight/Routier/بري",
+      "spec": "Elm — 09",
+      "price": 7,
+      "image": "1.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 2
+    },
+    {
+      "id": "record-9",
+      "name": "Express · Asia/Express · Asie/سريع · آسيا",
+      "group": "Express/Express/سريع",
+      "spec": "Volt — 10",
+      "price": 2,
+      "image": "2.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 0
+    },
+    {
+      "id": "record-10",
+      "name": "Express · Europe/Express · Europe/سريع · أوروبا",
+      "group": "Express/Express/سريع",
+      "spec": "Alba — 11",
+      "price": 2,
+      "image": "3.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 1
+    },
+    {
+      "id": "record-11",
+      "name": "Express · Africa/Express · Afrique/سريع · أفريقيا",
+      "group": "Express/Express/سريع",
+      "spec": "Nara — 12",
+      "price": 2,
+      "image": "0.webp",
+      "images": [],
+      "description": "The sample rate is per kilogram. Use AX42 to follow an example shipment./Le tarif indicatif est au kilo. Utilisez AX42 pour suivre un envoi fictif./السعر التوضيحي للكيلوغرام. استخدم AX42 لتتبع شحنة تجريبية.",
+      "variant": 2
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Compare road, ocean and express services and follow a sample shipment./Comparez les modes de transport et suivez un envoi témoin./قارن طرق النقل وتتبع شحنة تجريبية.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "1008155.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": 35,
+  "slug": "35-Verdant",
+  "name": "Verdant",
+  "sector": "Landscape design/Paysagisme/تنسيق الحدائق",
+  "title": "Gardens in motion./Jardins en mouvement./حدائق تنبض بالحياة.",
+  "list": "Gardens/Jardins/الحدائق",
+  "mode": "tour",
+  "bg": "#eef0de",
+  "ink": "#273e25",
+  "accent": "#35572a",
+  "font": 1,
+  "layout": 9,
+  "style": 1,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Courtyard · Urban/Patio · Urbain/فناء · حضري",
+      "group": "Courtyard/Patio/فناء",
+      "spec": "Alba — 01",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Courtyard · Coastal/Patio · Côtier/فناء · ساحلي",
+      "group": "Courtyard/Patio/فناء",
+      "spec": "Nara — 02",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Courtyard · Shade/Patio · Ombre/فناء · ظل",
+      "group": "Courtyard/Patio/فناء",
+      "spec": "Alto — 03",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "Path · Urban/Allée · Urbain/ممر · حضري",
+      "group": "Path/Allée/ممر",
+      "spec": "Riva — 04",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 0
+    },
+    {
+      "id": "record-4",
+      "name": "Path · Coastal/Allée · Côtier/ممر · ساحلي",
+      "group": "Path/Allée/ممر",
+      "spec": "Pico — 05",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 1
+    },
+    {
+      "id": "record-5",
+      "name": "Path · Shade/Allée · Ombre/ممر · ظل",
+      "group": "Path/Allée/ممر",
+      "spec": "Eden — 06",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 2
+    },
+    {
+      "id": "record-6",
+      "name": "Garden · Urban/Jardin · Urbain/حديقة · حضري",
+      "group": "Garden/Jardin/حديقة",
+      "spec": "Nova — 07",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Garden · Coastal/Jardin · Côtier/حديقة · ساحلي",
+      "group": "Garden/Jardin/حديقة",
+      "spec": "Core — 08",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Garden · Shade/Jardin · Ombre/حديقة · ظل",
+      "group": "Garden/Jardin/حديقة",
+      "spec": "Elm — 09",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 2
+    },
+    {
+      "id": "record-9",
+      "name": "Terrace · Urban/Terrasse · Urbain/شرفة · حضري",
+      "group": "Terrace/Terrasse/شرفة",
+      "spec": "Volt — 10",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 0
+    },
+    {
+      "id": "record-10",
+      "name": "Terrace · Coastal/Terrasse · Côtier/شرفة · ساحلي",
+      "group": "Terrace/Terrasse/شرفة",
+      "spec": "Alba — 11",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 1
+    },
+    {
+      "id": "record-11",
+      "name": "Terrace · Shade/Terrasse · Ombre/شرفة · ظل",
+      "group": "Terrace/Terrasse/شرفة",
+      "spec": "Nara — 12",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Low planting lines the path while taller trees frame the view from the terrace./Les plantes basses bordent le chemin et les arbres encadrent la vue de la terrasse./نباتات منخفضة على الممر وأشجار طويلة تؤطر المشهد من الشرفة.",
+      "variant": 2
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Walk through a selection of lawns, planted paths and woodland gardens./Parcourez pelouses, allées et jardins boisés./تجول بين المروج والممرات والحدائق.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "425294.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp"
+  ]
+}

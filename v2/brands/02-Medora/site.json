@@ -1,0 +1,268 @@
+{
+  "id": 2,
+  "slug": "02-Medora",
+  "name": "Medora",
+  "sector": "Family clinic/Clinique familiale/عيادة الأسرة",
+  "title": "Care that starts with listening./Vous écouter pour mieux vous soigner./نستمع إليك أولاً.",
+  "list": "Our doctors/Nos médecins/أطباؤنا",
+  "mode": "visit",
+  "bg": "#f0f8f6",
+  "ink": "#103a42",
+  "accent": "#006b65",
+  "font": 0,
+  "layout": 2,
+  "style": 0,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Dr. Lina Kader",
+      "group": "Family medicine/Médecine générale/طب الأسرة",
+      "spec": "Mon · Wed/Lun · Mer/الإثنين · الأربعاء",
+      "price": 0,
+      "image": "6749777.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Dr. Samir Nouri",
+      "group": "Family medicine/Médecine générale/طب الأسرة",
+      "spec": "Tue · Thu/Mar · Jeu/الثلاثاء · الخميس",
+      "price": 0,
+      "image": "8460094.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Dr. Maya Haddad",
+      "group": "Pediatrics/Pédiatrie/الأطفال",
+      "spec": "Mon · Wed/Lun · Mer/الإثنين · الأربعاء",
+      "price": 0,
+      "image": "5327585.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 0
+    },
+    {
+      "id": "record-3",
+      "name": "Dr. Adam Issa",
+      "group": "Pediatrics/Pédiatrie/الأطفال",
+      "spec": "Tue · Thu/Mar · Jeu/الثلاثاء · الخميس",
+      "price": 0,
+      "image": "5327656.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 1
+    },
+    {
+      "id": "record-4",
+      "name": "Dr. Aya Mansour",
+      "group": "Dermatology/Dermatologie/الجلدية",
+      "spec": "Mon · Wed/Lun · Mer/الإثنين · الأربعاء",
+      "price": 0,
+      "image": "5452201.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 0
+    },
+    {
+      "id": "record-5",
+      "name": "Dr. Nora Sami",
+      "group": "Dermatology/Dermatologie/الجلدية",
+      "spec": "Tue · Thu/Mar · Jeu/الثلاثاء · الخميس",
+      "price": 0,
+      "image": "5452293.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 1
+    },
+    {
+      "id": "record-6",
+      "name": "Dr. Leila Amari",
+      "group": "Cardiology/Cardiologie/القلب",
+      "spec": "Mon · Wed/Lun · Mer/الإثنين · الأربعاء",
+      "price": 0,
+      "image": "5207102.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Dr. Elias Saad",
+      "group": "Cardiology/Cardiologie/القلب",
+      "spec": "Tue · Thu/Mar · Jeu/الثلاثاء · الخميس",
+      "price": 0,
+      "image": "5452268.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Dr. Sara Idris",
+      "group": "Physiotherapy/Kinésithérapie/العلاج الطبيعي",
+      "spec": "Mon · Wed/Lun · Mer/الإثنين · الأربعاء",
+      "price": 0,
+      "image": "8460157.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 0
+    },
+    {
+      "id": "record-9",
+      "name": "Dr. Zane Faris",
+      "group": "Physiotherapy/Kinésithérapie/العلاج الطبيعي",
+      "spec": "Tue · Thu/Mar · Jeu/الثلاثاء · الخميس",
+      "price": 0,
+      "image": "5726708.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 1
+    },
+    {
+      "id": "record-10",
+      "name": "Dr. Noor Aziz",
+      "group": "Radiology/Radiologie/الأشعة",
+      "spec": "Mon · Wed/Lun · Mer/الإثنين · الأربعاء",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 0
+    },
+    {
+      "id": "record-11",
+      "name": "Dr. Rami Adil",
+      "group": "Radiology/Radiologie/الأشعة",
+      "spec": "Tue · Thu/Mar · Jeu/الثلاثاء · الخميس",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Choose an office day and try a sample time. This is a fictional profile. No health information is needed./Choisissez un jour et un horaire fictif. Profil de démonstration sans données de santé./اختر يوماً ووقتاً تجريبياً. هذا ملف افتراضي ولا نحتاج إلى أي معلومات صحية.",
+      "variant": 1
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Meet our family doctors and choose a time that fits your day./Rencontrez nos généralistes et choisissez votre créneau./تعرّف على أطباء الأسرة واختر وقتاً يناسبك.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "5407206.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [
+    {
+      "title": "Family medicine · First visit/Médecine générale · Première visite/طب الأسرة · زيارة أولى",
+      "body": "Office hours · Dr. Lina Kader · Mon · Wed/Horaires · Dr. Lina Kader · Lun · Mer/ساعات العمل · Dr. Lina Kader · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Pediatrics · First visit/Pédiatrie · Première visite/الأطفال · زيارة أولى",
+      "body": "Office hours · Dr. Maya Haddad · Mon · Wed/Horaires · Dr. Maya Haddad · Lun · Mer/ساعات العمل · Dr. Maya Haddad · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Dermatology · First visit/Dermatologie · Première visite/الجلدية · زيارة أولى",
+      "body": "Office hours · Dr. Aya Mansour · Mon · Wed/Horaires · Dr. Aya Mansour · Lun · Mer/ساعات العمل · Dr. Aya Mansour · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Cardiology · First visit/Cardiologie · Première visite/القلب · زيارة أولى",
+      "body": "Office hours · Dr. Leila Amari · Mon · Wed/Horaires · Dr. Leila Amari · Lun · Mer/ساعات العمل · Dr. Leila Amari · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Physiotherapy · First visit/Kinésithérapie · Première visite/العلاج الطبيعي · زيارة أولى",
+      "body": "Office hours · Dr. Sara Idris · Mon · Wed/Horaires · Dr. Sara Idris · Lun · Mer/ساعات العمل · Dr. Sara Idris · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Radiology · First visit/Radiologie · Première visite/الأشعة · زيارة أولى",
+      "body": "Office hours · Dr. Noor Aziz · Mon · Wed/Horaires · Dr. Noor Aziz · Lun · Mer/ساعات العمل · Dr. Noor Aziz · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Family medicine · Follow-up/Médecine générale · Suivi/طب الأسرة · متابعة",
+      "body": "Office hours · Dr. Lina Kader · Mon · Wed/Horaires · Dr. Lina Kader · Lun · Mer/ساعات العمل · Dr. Lina Kader · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Pediatrics · Follow-up/Pédiatrie · Suivi/الأطفال · متابعة",
+      "body": "Office hours · Dr. Maya Haddad · Mon · Wed/Horaires · Dr. Maya Haddad · Lun · Mer/ساعات العمل · Dr. Maya Haddad · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Dermatology · Follow-up/Dermatologie · Suivi/الجلدية · متابعة",
+      "body": "Office hours · Dr. Aya Mansour · Mon · Wed/Horaires · Dr. Aya Mansour · Lun · Mer/ساعات العمل · Dr. Aya Mansour · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Cardiology · Follow-up/Cardiologie · Suivi/القلب · متابعة",
+      "body": "Office hours · Dr. Leila Amari · Mon · Wed/Horaires · Dr. Leila Amari · Lun · Mer/ساعات العمل · Dr. Leila Amari · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Physiotherapy · Follow-up/Kinésithérapie · Suivi/العلاج الطبيعي · متابعة",
+      "body": "Office hours · Dr. Sara Idris · Mon · Wed/Horaires · Dr. Sara Idris · Lun · Mer/ساعات العمل · Dr. Sara Idris · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Radiology · Follow-up/Radiologie · Suivi/الأشعة · متابعة",
+      "body": "Office hours · Dr. Noor Aziz · Mon · Wed/Horaires · Dr. Noor Aziz · Lun · Mer/ساعات العمل · Dr. Noor Aziz · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Family medicine · Remote consultation/Médecine générale · Téléconsultation/طب الأسرة · استشارة عن بعد",
+      "body": "Office hours · Dr. Lina Kader · Mon · Wed/Horaires · Dr. Lina Kader · Lun · Mer/ساعات العمل · Dr. Lina Kader · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Pediatrics · Remote consultation/Pédiatrie · Téléconsultation/الأطفال · استشارة عن بعد",
+      "body": "Office hours · Dr. Maya Haddad · Mon · Wed/Horaires · Dr. Maya Haddad · Lun · Mer/ساعات العمل · Dr. Maya Haddad · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Dermatology · Remote consultation/Dermatologie · Téléconsultation/الجلدية · استشارة عن بعد",
+      "body": "Office hours · Dr. Aya Mansour · Mon · Wed/Horaires · Dr. Aya Mansour · Lun · Mer/ساعات العمل · Dr. Aya Mansour · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Cardiology · Remote consultation/Cardiologie · Téléconsultation/القلب · استشارة عن بعد",
+      "body": "Office hours · Dr. Leila Amari · Mon · Wed/Horaires · Dr. Leila Amari · Lun · Mer/ساعات العمل · Dr. Leila Amari · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Physiotherapy · Remote consultation/Kinésithérapie · Téléconsultation/العلاج الطبيعي · استشارة عن بعد",
+      "body": "Office hours · Dr. Sara Idris · Mon · Wed/Horaires · Dr. Sara Idris · Lun · Mer/ساعات العمل · Dr. Sara Idris · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Radiology · Remote consultation/Radiologie · Téléconsultation/الأشعة · استشارة عن بعد",
+      "body": "Office hours · Dr. Noor Aziz · Mon · Wed/Horaires · Dr. Noor Aziz · Lun · Mer/ساعات العمل · Dr. Noor Aziz · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Family medicine · Family visit/Médecine générale · Visite familiale/طب الأسرة · زيارة عائلية",
+      "body": "Office hours · Dr. Lina Kader · Mon · Wed/Horaires · Dr. Lina Kader · Lun · Mer/ساعات العمل · Dr. Lina Kader · الإثنين · الأربعاء"
+    },
+    {
+      "title": "Pediatrics · Family visit/Pédiatrie · Visite familiale/الأطفال · زيارة عائلية",
+      "body": "Office hours · Dr. Maya Haddad · Mon · Wed/Horaires · Dr. Maya Haddad · Lun · Mer/ساعات العمل · Dr. Maya Haddad · الإثنين · الأربعاء"
+    }
+  ],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp",
+    "6749777.webp",
+    "8460094.webp",
+    "5327585.webp",
+    "5327656.webp",
+    "5452201.webp",
+    "5452293.webp",
+    "5207102.webp",
+    "5452268.webp",
+    "8460157.webp",
+    "5726708.webp"
+  ]
+}

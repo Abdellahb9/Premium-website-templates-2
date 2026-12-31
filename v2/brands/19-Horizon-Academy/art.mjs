@@ -1,0 +1,2 @@
+export const theme={"theme":"campus","mark":"HA","caption":"Explore each stage/Explorer les cycles/استكشف المراحل","nav":"H","css":"#opening{grid-template-columns:1fr .7fr .6fr}.secondary{height:44vh;border-radius:50% 50% 0 0}.mainpic{border-radius:50% 50% 0 0}"}
+export function opening(b){return `<section id="opening" class=""><div class="spread">${b.T}${b.P}${b.W}</div><div class="spread">${b.R}</div></section>`}

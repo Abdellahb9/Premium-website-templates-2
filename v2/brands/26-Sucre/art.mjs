@@ -1,0 +1,2 @@
+export const theme={"theme":"bakery","mark":"S","caption":"From the pastry counter/Derrière la vitrine/من ركن الحلوى","nav":"M","css":".secondary,.mainpic{height:56vh;border-radius:50% 50% 0 0}.statement h1{font-style:italic}.statement{align-items:center;text-align:center}"}
+export function opening(b){return `<section id="opening" class=""><div class="spread">${b.W}${b.T}${b.P}</div><div class="spread">${b.R}</div></section>`}

@@ -1,0 +1,177 @@
+{
+  "id": 36,
+  "slug": "36-Common-Ground",
+  "name": "Common Ground",
+  "sector": "Coworking/Coworking/عمل مشترك",
+  "title": "Work in good company./Bien entouré au travail./اعمل بصحبة ملهمة.",
+  "list": "Spaces/Espaces/المساحات",
+  "mode": "desk",
+  "bg": "#fff4e4",
+  "ink": "#2a231c",
+  "accent": "#b83918",
+  "font": 2,
+  "layout": 0,
+  "style": 2,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Desk · East/Bureau · Est/مكتب · شرق",
+      "group": "Desk/Bureau/مكتب",
+      "spec": "Alba — 01",
+      "price": 25,
+      "image": "1.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Desk · West/Bureau · Ouest/مكتب · غرب",
+      "group": "Desk/Bureau/مكتب",
+      "spec": "Nara — 02",
+      "price": 27,
+      "image": "2.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Desk · Central/Bureau · Centre/مكتب · وسط",
+      "group": "Desk/Bureau/مكتب",
+      "spec": "Alto — 03",
+      "price": 29,
+      "image": "3.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "Studio · East/Studio · Est/استوديو · شرق",
+      "group": "Studio/Studio/استوديو",
+      "spec": "Riva — 04",
+      "price": 82,
+      "image": "0.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 0
+    },
+    {
+      "id": "record-4",
+      "name": "Studio · West/Studio · Ouest/استوديو · غرب",
+      "group": "Studio/Studio/استوديو",
+      "spec": "Pico — 05",
+      "price": 88,
+      "image": "1.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 1
+    },
+    {
+      "id": "record-5",
+      "name": "Studio · Central/Studio · Centre/استوديو · وسط",
+      "group": "Studio/Studio/استوديو",
+      "spec": "Eden — 06",
+      "price": 93,
+      "image": "2.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 2
+    },
+    {
+      "id": "record-6",
+      "name": "Meeting room · East/Salle · Est/قاعة · شرق",
+      "group": "Meeting room/Salle/قاعة",
+      "spec": "Nova — 07",
+      "price": 126,
+      "image": "3.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Meeting room · West/Salle · Ouest/قاعة · غرب",
+      "group": "Meeting room/Salle/قاعة",
+      "spec": "Core — 08",
+      "price": 134,
+      "image": "0.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Meeting room · Central/Salle · Centre/قاعة · وسط",
+      "group": "Meeting room/Salle/قاعة",
+      "spec": "Elm — 09",
+      "price": 143,
+      "image": "1.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 2
+    },
+    {
+      "id": "record-9",
+      "name": "Private office · East/Bureau privé · Est/مكتب خاص · شرق",
+      "group": "Private office/Bureau privé/مكتب خاص",
+      "spec": "Volt — 10",
+      "price": 27,
+      "image": "2.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 0
+    },
+    {
+      "id": "record-10",
+      "name": "Private office · West/Bureau privé · Ouest/مكتب خاص · غرب",
+      "group": "Private office/Bureau privé/مكتب خاص",
+      "spec": "Alba — 11",
+      "price": 29,
+      "image": "3.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 1
+    },
+    {
+      "id": "record-11",
+      "name": "Private office · Central/Bureau privé · Centre/مكتب خاص · وسط",
+      "group": "Private office/Bureau privé/مكتب خاص",
+      "spec": "Nara — 12",
+      "price": 30,
+      "image": "0.webp",
+      "images": [],
+      "description": "Pick a zone on the floor plan. The sample day rate includes access to the shared lounge./Choisissez une zone sur le plan. Le tarif journalier inclut le salon partagé./اختر منطقة على المخطط. يشمل السعر اليومي دخول الصالة المشتركة.",
+      "variant": 2
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Explore the rooms and choose a spot for your next workday./Visitez nos espaces et choisissez votre poste de travail./استكشف الغرف واختر مكانك ليوم العمل.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "3184465.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": 16,
+  "slug": "16-Sterling-Partners",
+  "name": "Sterling Partners",
+  "sector": "Legal practice/Cabinet juridique/مكتب محاماة",
+  "title": "Clarity in complex matters./Éclaircir les dossiers complexes./وضوح في القضايا المعقدة.",
+  "list": "Practice areas/Expertises/المجالات",
+  "mode": "visit",
+  "bg": "#13233b",
+  "ink": "#f5f0e8",
+  "accent": "#d8b67d",
+  "font": 5,
+  "layout": 2,
+  "style": 0,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Lina Kader",
+      "group": "Corporate/Sociétés/شركات",
+      "spec": "Alba — 01",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Samir Nouri",
+      "group": "Corporate/Sociétés/شركات",
+      "spec": "Nara — 02",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Maya Haddad",
+      "group": "Property/Immobilier/عقارات",
+      "spec": "Alto — 03",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 0
+    },
+    {
+      "id": "record-3",
+      "name": "Adam Issa",
+      "group": "Property/Immobilier/عقارات",
+      "spec": "Riva — 04",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 1
+    },
+    {
+      "id": "record-4",
+      "name": "Aya Mansour",
+      "group": "Litigation/Contentieux/نزاعات",
+      "spec": "Pico — 05",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 0
+    },
+    {
+      "id": "record-5",
+      "name": "Nora Sami",
+      "group": "Litigation/Contentieux/نزاعات",
+      "spec": "Eden — 06",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 1
+    },
+    {
+      "id": "record-6",
+      "name": "Leila Amari",
+      "group": "Employment/Travail/عمل",
+      "spec": "Nova — 07",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Elias Saad",
+      "group": "Employment/Travail/عمل",
+      "spec": "Core — 08",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Sara Idris",
+      "group": "Mediation/Médiation/وساطة",
+      "spec": "Elm — 09",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 0
+    },
+    {
+      "id": "record-9",
+      "name": "Zane Faris",
+      "group": "Mediation/Médiation/وساطة",
+      "spec": "Volt — 10",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 1
+    },
+    {
+      "id": "record-10",
+      "name": "Noor Aziz",
+      "group": "Contracts/Contrats/عقود",
+      "spec": "Alba — 11",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 0
+    },
+    {
+      "id": "record-11",
+      "name": "Rami Adil",
+      "group": "Contracts/Contrats/عقود",
+      "spec": "Nara — 12",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Browse the practice team and try an introductory meeting. Profiles and appointments are fictional./Découvrez l’équipe et simulez un premier échange. Profils et rendez-vous fictifs./تصفح فريق العمل وجرّب موعداً أولياً. الأسماء والمواعيد افتراضية.",
+      "variant": 1
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Meet the partners behind our corporate, property and disputes teams./Rencontrez nos associés en droit des sociétés, immobilier et contentieux./تعرّف على شركائنا في الشركات والعقارات والنزاعات.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "3771118.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp"
+  ]
+}

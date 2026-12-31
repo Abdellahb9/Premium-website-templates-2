@@ -4,10 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node kit/serve.mjs --open",
-    "editor": "node kit/serve.mjs --open --edit",
-    "build": "node generate.mjs",
-    "test": "node verify.mjs"
+    "start": "node v2/server.mjs --open",
+    "editor": "node v2/server.mjs --edit --open",
+    "build": "node v2/build.mjs",
+    "test": "node v2/check.mjs && node v2/cms-test.mjs",
+    "compile": "esbuild v2/app.ts --bundle --minify --outfile=v2/app.js && esbuild v2/cms/ui.tsx --bundle --minify --outfile=v2/cms/ui.js"
   },
   "keywords": [],
   "author": "",

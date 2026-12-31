@@ -1,0 +1,2 @@
+export const theme={"theme":"horizon","mark":"Solenne","caption":"An island stay/Séjour insulaire/إقامة على الجزيرة","nav":"M","css":"#opening{min-height:87svh}.statement{text-align:center;align-items:center}.statement h1{font-style:italic}"}
+export function opening(b){return `<section id="opening" class="cinema"><div class="spread">${b.P}${b.T}${b.C}</div><div class="spread">${b.F}</div></section>`}

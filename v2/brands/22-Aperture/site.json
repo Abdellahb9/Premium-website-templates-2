@@ -1,0 +1,212 @@
+{
+  "id": 22,
+  "slug": "22-Aperture",
+  "name": "Aperture",
+  "sector": "Landscape photography/Photographie de paysage/تصوير الطبيعة",
+  "title": "At the edge of light./À la lisière du jour./على حافة الضوء.",
+  "list": "Series/Séries/السلاسل",
+  "mode": "tour",
+  "bg": "#121212",
+  "ink": "#fafafa",
+  "accent": "#e9e5de",
+  "font": 5,
+  "layout": 1,
+  "style": 2,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Alpine · I/Alpes · I/الألب · I",
+      "group": "Alpine/Alpes/الألب",
+      "spec": "Alba — 01",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Alpine · II/Alpes · II/الألب · II",
+      "group": "Alpine/Alpes/الألب",
+      "spec": "Nara — 02",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Alpine · III/Alpes · III/الألب · III",
+      "group": "Alpine/Alpes/الألب",
+      "spec": "Alto — 03",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "Water · I/Eau · I/ماء · I",
+      "group": "Water/Eau/ماء",
+      "spec": "Riva — 04",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 0
+    },
+    {
+      "id": "record-4",
+      "name": "Water · II/Eau · II/ماء · II",
+      "group": "Water/Eau/ماء",
+      "spec": "Pico — 05",
+      "price": 0,
+      "image": "1271619.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 1
+    },
+    {
+      "id": "record-5",
+      "name": "Water · III/Eau · III/ماء · III",
+      "group": "Water/Eau/ماء",
+      "spec": "Eden — 06",
+      "price": 0,
+      "image": "425294.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 2
+    },
+    {
+      "id": "record-6",
+      "name": "Desert · I/Désert · I/صحراء · I",
+      "group": "Desert/Désert/صحراء",
+      "spec": "Nova — 07",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Desert · II/Désert · II/صحراء · II",
+      "group": "Desert/Désert/صحراء",
+      "spec": "Core — 08",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Desert · III/Désert · III/صحراء · III",
+      "group": "Desert/Désert/صحراء",
+      "spec": "Elm — 09",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 2
+    },
+    {
+      "id": "record-9",
+      "name": "Woodland · I/Forêt · I/غابة · I",
+      "group": "Woodland/Forêt/غابة",
+      "spec": "Volt — 10",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 0
+    },
+    {
+      "id": "record-10",
+      "name": "Woodland · II/Forêt · II/غابة · II",
+      "group": "Woodland/Forêt/غابة",
+      "spec": "Alba — 11",
+      "price": 0,
+      "image": "1271619.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 1
+    },
+    {
+      "id": "record-11",
+      "name": "Woodland · III/Forêt · III/غابة · III",
+      "group": "Woodland/Forêt/غابة",
+      "spec": "Nara — 12",
+      "price": 0,
+      "image": "425294.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 2
+    },
+    {
+      "id": "record-12",
+      "name": "Atlantic · I/Atlantique · I/الأطلسي · I",
+      "group": "Atlantic/Atlantique/الأطلسي",
+      "spec": "Alto — 13",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 0
+    },
+    {
+      "id": "record-13",
+      "name": "Atlantic · II/Atlantique · II/الأطلسي · II",
+      "group": "Atlantic/Atlantique/الأطلسي",
+      "spec": "Riva — 14",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 1
+    },
+    {
+      "id": "record-14",
+      "name": "Atlantic · III/Atlantique · III/الأطلسي · III",
+      "group": "Atlantic/Atlantique/الأطلسي",
+      "spec": "Pico — 15",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "A field study of shifting weather. Open the sequence to view the photographs at a larger scale./Une étude du temps changeant. Ouvrez la série pour agrandir les photographies./دراسة لتقلب الطقس. افتح السلسلة لعرض الصور بحجم أكبر.",
+      "variant": 2
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "An archive of mountain mornings, winter ridges and quiet water./Archives de matins en montagne, crêtes enneigées et eaux calmes./أرشيف لصباح الجبال وقمم الشتاء والمياه الهادئة.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "2166553.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp",
+    "1271619.webp",
+    "425294.webp"
+  ]
+}

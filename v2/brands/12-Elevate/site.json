@@ -1,0 +1,211 @@
+{
+  "id": 12,
+  "slug": "12-Elevate",
+  "name": "Elevate",
+  "sector": "Training club/Club de sport/نادي رياضي",
+  "title": "Own the next rep./Encore une série./تكرار آخر.",
+  "list": "Classes/Cours/الحصص",
+  "mode": "class",
+  "bg": "#171918",
+  "ink": "#f9faf4",
+  "accent": "#caff32",
+  "font": 3,
+  "layout": 4,
+  "style": 2,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Strength · 08:00/Force · 08:00/قوة · 08:00",
+      "group": "Strength/Force/قوة",
+      "spec": "Alba — 01",
+      "price": 65,
+      "image": "1.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Strength · 12:30/Force · 12:30/قوة · 12:30",
+      "group": "Strength/Force/قوة",
+      "spec": "Nara — 02",
+      "price": 70,
+      "image": "2.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Strength · 18:00/Force · 18:00/قوة · 18:00",
+      "group": "Strength/Force/قوة",
+      "spec": "Alto — 03",
+      "price": 74,
+      "image": "3.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "Cycling · 08:00/Vélo · 08:00/دراجات · 08:00",
+      "group": "Cycling/Vélo/دراجات",
+      "spec": "Riva — 04",
+      "price": 77,
+      "image": "0.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 0
+    },
+    {
+      "id": "record-4",
+      "name": "Cycling · 12:30/Vélo · 12:30/دراجات · 12:30",
+      "group": "Cycling/Vélo/دراجات",
+      "spec": "Pico — 05",
+      "price": 82,
+      "image": "841130.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 1
+    },
+    {
+      "id": "record-5",
+      "name": "Cycling · 18:00/Vélo · 18:00/دراجات · 18:00",
+      "group": "Cycling/Vélo/دراجات",
+      "spec": "Eden — 06",
+      "price": 87,
+      "image": "1.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 2
+    },
+    {
+      "id": "record-6",
+      "name": "Pilates · 08:00/Pilates · 08:00/بيلاتس · 08:00",
+      "group": "Pilates/Pilates/بيلاتس",
+      "spec": "Nova — 07",
+      "price": 89,
+      "image": "2.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Pilates · 12:30/Pilates · 12:30/بيلاتس · 12:30",
+      "group": "Pilates/Pilates/بيلاتس",
+      "spec": "Core — 08",
+      "price": 95,
+      "image": "3.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Pilates · 18:00/Pilates · 18:00/بيلاتس · 18:00",
+      "group": "Pilates/Pilates/بيلاتس",
+      "spec": "Elm — 09",
+      "price": 101,
+      "image": "0.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 2
+    },
+    {
+      "id": "record-9",
+      "name": "Boxing · 08:00/Boxe · 08:00/ملاكمة · 08:00",
+      "group": "Boxing/Boxe/ملاكمة",
+      "spec": "Volt — 10",
+      "price": 70,
+      "image": "841130.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 0
+    },
+    {
+      "id": "record-10",
+      "name": "Boxing · 12:30/Boxe · 12:30/ملاكمة · 12:30",
+      "group": "Boxing/Boxe/ملاكمة",
+      "spec": "Alba — 11",
+      "price": 74,
+      "image": "1.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 1
+    },
+    {
+      "id": "record-11",
+      "name": "Boxing · 18:00/Boxe · 18:00/ملاكمة · 18:00",
+      "group": "Boxing/Boxe/ملاكمة",
+      "spec": "Nara — 12",
+      "price": 79,
+      "image": "2.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 2
+    },
+    {
+      "id": "record-12",
+      "name": "Mobility · 08:00/Mobilité · 08:00/مرونة · 08:00",
+      "group": "Mobility/Mobilité/مرونة",
+      "spec": "Alto — 13",
+      "price": 83,
+      "image": "3.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 0
+    },
+    {
+      "id": "record-13",
+      "name": "Mobility · 12:30/Mobilité · 12:30/مرونة · 12:30",
+      "group": "Mobility/Mobilité/مرونة",
+      "spec": "Riva — 14",
+      "price": 88,
+      "image": "0.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 1
+    },
+    {
+      "id": "record-14",
+      "name": "Mobility · 18:00/Mobilité · 18:00/مرونة · 18:00",
+      "group": "Mobility/Mobilité/مرونة",
+      "spec": "Pico — 15",
+      "price": 93,
+      "image": "841130.webp",
+      "images": [],
+      "description": "A coached session with a small group. The monthly pass includes this weekly time slot./Une séance encadrée en petit groupe. Le forfait mensuel inclut ce créneau hebdomadaire./حصة مع مدرب ومجموعة صغيرة. يشمل الاشتراك الشهري هذا الموعد الأسبوعي.",
+      "variant": 2
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Small groups. Strength work. A weekly schedule built around you./Petits groupes, musculation et horaires adaptés à votre semaine./مجموعات صغيرة وتمارين قوة وجدول يناسب أسبوعك.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "3639496.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp",
+    "841130.webp"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": 8,
+  "slug": "08-Forma-Studio",
+  "name": "Forma Studio",
+  "sector": "Architecture/Architecture/عمارة",
+  "title": "Light defines form./La lumière dessine la forme./الضوء يرسم الشكل.",
+  "list": "Projects/Projets/المشاريع",
+  "mode": "tour",
+  "bg": "#ebeae6",
+  "ink": "#1b1c1d",
+  "accent": "#3a4534",
+  "font": 2,
+  "layout": 7,
+  "style": 2,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Pavilion · Arc/Pavillon · Arc/جناح · Arc",
+      "group": "Pavilion/Pavillon/جناح",
+      "spec": "200 m² · 2014",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Pavilion · Sol/Pavillon · Sol/جناح · Sol",
+      "group": "Pavilion/Pavillon/جناح",
+      "spec": "355 m² · 2015",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Pavilion · Reed/Pavillon · Reed/جناح · Reed",
+      "group": "Pavilion/Pavillon/جناح",
+      "spec": "510 m² · 2016",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "Museum · Arc/Musée · Arc/متحف · Arc",
+      "group": "Museum/Musée/متحف",
+      "spec": "665 m² · 2017",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 0
+    },
+    {
+      "id": "record-4",
+      "name": "Museum · Sol/Musée · Sol/متحف · Sol",
+      "group": "Museum/Musée/متحف",
+      "spec": "820 m² · 2018",
+      "price": 0,
+      "image": "1530259.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 1
+    },
+    {
+      "id": "record-5",
+      "name": "Museum · Reed/Musée · Reed/متحف · Reed",
+      "group": "Museum/Musée/متحف",
+      "spec": "975 m² · 2019",
+      "price": 0,
+      "image": "2079249.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 2
+    },
+    {
+      "id": "record-6",
+      "name": "Residence · Arc/Résidence · Arc/مسكن · Arc",
+      "group": "Residence/Résidence/مسكن",
+      "spec": "1130 m² · 2020",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Residence · Sol/Résidence · Sol/مسكن · Sol",
+      "group": "Residence/Résidence/مسكن",
+      "spec": "1285 m² · 2021",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Residence · Reed/Résidence · Reed/مسكن · Reed",
+      "group": "Residence/Résidence/مسكن",
+      "spec": "1440 m² · 2022",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 2
+    },
+    {
+      "id": "record-9",
+      "name": "Library · Arc/Bibliothèque · Arc/مكتبة · Arc",
+      "group": "Library/Bibliothèque/مكتبة",
+      "spec": "1595 m² · 2023",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 0
+    },
+    {
+      "id": "record-10",
+      "name": "Library · Sol/Bibliothèque · Sol/مكتبة · Sol",
+      "group": "Library/Bibliothèque/مكتبة",
+      "spec": "1750 m² · 2024",
+      "price": 0,
+      "image": "1530259.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 1
+    },
+    {
+      "id": "record-11",
+      "name": "Library · Reed/Bibliothèque · Reed/مكتبة · Reed",
+      "group": "Library/Bibliothèque/مكتبة",
+      "spec": "1905 m² · 2025",
+      "price": 0,
+      "image": "2079249.webp",
+      "images": [],
+      "description": "A sheltered threshold opens into a double-height volume. The plan follows the changing daylight./Une entrée abritée mène à un espace en double hauteur. Le plan suit la lumière du jour./يفتح مدخل مظلل على مساحة بارتفاع طابقين. يتبع المخطط تغير ضوء النهار.",
+      "variant": 2
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "A selection of civic spaces, private homes and interiors./Une sélection de lieux publics, maisons et intérieurs./مختارات من المباني العامة والمنازل والمساحات الداخلية.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "1458457.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp",
+    "1530259.webp",
+    "2079249.webp"
+  ]
+}

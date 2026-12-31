@@ -12,3 +12,13 @@ node_modules/
 /stock/
 Thumbs.db
 .DS_Store
+/published/
+/v2/contact/
+/v2/contact.jpg
+/v2/assemble.mjs
+/v2/seed.mjs
+/v2/art.mjs
+/v2/finish.mjs
+/v2/studio.png
+/v2/exports/
+/v2/issues.json

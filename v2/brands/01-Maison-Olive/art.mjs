@@ -1,0 +1,2 @@
+export const theme={"theme":"chapters","mark":"Olive","caption":"From our courtyard/Depuis notre cour/من فنائنا","nav":"M","css":"#opening{grid-template-columns:1.2fr 1fr}.mainpic{border-radius:49% 49% 0 0}.statement{font-style:italic}.mini{transform:rotate(-6deg)}"}
+export function opening(b){return `<section id="opening" class=""><div class="spread">${b.F}${b.N}${b.W}</div><div class="spread">${b.T}${b.C}</div></section>`}

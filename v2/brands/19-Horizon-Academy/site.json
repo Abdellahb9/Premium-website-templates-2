@@ -1,0 +1,177 @@
+{
+  "id": 19,
+  "slug": "19-Horizon-Academy",
+  "name": "Horizon Academy",
+  "sector": "Independent school/École indépendante/مدرسة مستقلة",
+  "title": "Room for every question./Chaque question a sa place./مكان لكل سؤال.",
+  "list": "Programs/Programmes/البرامج",
+  "mode": "visit",
+  "bg": "#fff9e9",
+  "ink": "#193959",
+  "accent": "#234a89",
+  "font": 7,
+  "layout": 2,
+  "style": 0,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Primary · Arts/Primaire · Arts/الابتدائي · فنون",
+      "group": "Primary/Primaire/الابتدائي",
+      "spec": "Alba — 01",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Primary · Science/Primaire · Sciences/الابتدائي · علوم",
+      "group": "Primary/Primaire/الابتدائي",
+      "spec": "Nara — 02",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Primary · Languages/Primaire · Langues/الابتدائي · لغات",
+      "group": "Primary/Primaire/الابتدائي",
+      "spec": "Alto — 03",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "Middle school · Arts/Collège · Arts/المتوسط · فنون",
+      "group": "Middle school/Collège/المتوسط",
+      "spec": "Riva — 04",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 0
+    },
+    {
+      "id": "record-4",
+      "name": "Middle school · Science/Collège · Sciences/المتوسط · علوم",
+      "group": "Middle school/Collège/المتوسط",
+      "spec": "Pico — 05",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 1
+    },
+    {
+      "id": "record-5",
+      "name": "Middle school · Languages/Collège · Langues/المتوسط · لغات",
+      "group": "Middle school/Collège/المتوسط",
+      "spec": "Eden — 06",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 2
+    },
+    {
+      "id": "record-6",
+      "name": "High school · Arts/Lycée · Arts/الثانوي · فنون",
+      "group": "High school/Lycée/الثانوي",
+      "spec": "Nova — 07",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "High school · Science/Lycée · Sciences/الثانوي · علوم",
+      "group": "High school/Lycée/الثانوي",
+      "spec": "Core — 08",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "High school · Languages/Lycée · Langues/الثانوي · لغات",
+      "group": "High school/Lycée/الثانوي",
+      "spec": "Elm — 09",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 2
+    },
+    {
+      "id": "record-9",
+      "name": "Summer · Arts/Été · Arts/صيفي · فنون",
+      "group": "Summer/Été/صيفي",
+      "spec": "Volt — 10",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 0
+    },
+    {
+      "id": "record-10",
+      "name": "Summer · Science/Été · Sciences/صيفي · علوم",
+      "group": "Summer/Été/صيفي",
+      "spec": "Alba — 11",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 1
+    },
+    {
+      "id": "record-11",
+      "name": "Summer · Languages/Été · Langues/صيفي · لغات",
+      "group": "Summer/Été/صيفي",
+      "spec": "Nara — 12",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "A weekly workshop, a team project and a presentation for families at the end of term./Un atelier par semaine, un projet collectif et une présentation aux familles en fin de trimestre./ورشة أسبوعية ومشروع جماعي وعرض للعائلات في نهاية الفصل.",
+      "variant": 2
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Explore each stage of school and plan a campus visit./Découvrez nos cycles et préparez une visite du campus./اكتشف المراحل الدراسية وخطط لزيارة المدرسة.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "267885.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp"
+  ]
+}

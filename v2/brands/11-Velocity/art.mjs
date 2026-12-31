@@ -1,0 +1,2 @@
+export const theme={"theme":"speed","mark":"V","caption":"The performance series/La gamme performance/سلسلة الأداء","nav":"K","css":".statement h1{font-style:italic;font-size:9vw}.statement{align-self:end}.mainpic{object-position:center}"}
+export function opening(b){return `<section id="opening" class="cinema"><div class="spread">${b.P}${b.T}${b.N}</div><div class="spread">${b.R}</div></section>`}

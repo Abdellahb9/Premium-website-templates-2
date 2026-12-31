@@ -1,0 +1,40 @@
+1|30|Garden/Jardin/الحديقة;To start/Entrées/مقبلات;Pasta/Pâtes/معكرونة;Fire/Grillades/مشاوي;Sea/Mer/البحر;Sweet/Desserts/حلويات
+2|12|Family medicine/Médecine générale/طب الأسرة;Pediatrics/Pédiatrie/الأطفال;Dermatology/Dermatologie/الجلدية;Cardiology/Cardiologie/القلب;Physiotherapy/Kinésithérapie/العلاج الطبيعي;Radiology/Radiologie/الأشعة
+3|60|Fiction/Romans/روايات;Arts/Arts/فنون;History/Histoire/تاريخ;Poetry/Poésie/شعر;Travel/Voyage/سفر;Nature/Nature/طبيعة
+4|50|Air filter/Filtre à air/فلتر هواء;Ceramic pads/Plaquettes céramique/بطانات خزفية;Oil filter/Filtre à huile/فلتر زيت;Drive belt/Courroie/حزام المحرك;Spark plug/Bougie/شمعة إشعال;Rotor/Disque/قرص;Road tire/Pneu route/إطار;Wheel bearing/Roulement/محمل عجلة;Wiper blade/Essuie-glace/ماسحة;Fuel pump/Pompe à essence/مضخة وقود
+5|20|Wheel loader/Chargeuse/لودر;Excavator/Pelle/حفارة;Dump truck/Tombereau/شاحنة;Grader/Niveleuse/ممسحة طرق;Crawler dozer/Bouteur/جرافة
+6|20|Townhouse/Maison de ville/منزل;Loft/Loft/شقة علوية;Villa/Villa/فيلا;Penthouse/Attique/بنتهاوس;Studio/Studio/استوديو
+7|10|Courtyard suite/Suite patio/جناح الفناء;Pool villa/Villa piscine/فيلا المسبح;Lagoon room/Chambre lagon/غرفة البحيرة;Beach house/Maison de plage/بيت الشاطئ;Ocean loft/Loft océan/جناح المحيط
+8|12|Pavilion/Pavillon/جناح;Museum/Musée/متحف;Residence/Résidence/مسكن;Library/Bibliothèque/مكتبة
+9|12|First visit/Première visite/الزيارة الأولى;Cleaning/Détartrage/تنظيف;Smile design/Esthétique/تجميل;Orthodontics/Orthodontie/تقويم;Follow-up/Suivi/متابعة;Consultation/Consultation/استشارة
+10|35|Sofa/Canapé/أريكة;Bench/Banc/مقعد;Lounge chair/Fauteuil/كرسي مريح;Side table/Guéridon/طاولة جانبية;Stool/Tabouret/مقعد مرتفع;Armchair/Bergère/كرسي;Cabinet/Armoire/خزانة
+11|15|Apex GT;Vector S;Touring RS;Linea EV;Strada X
+12|15|Strength/Force/قوة;Cycling/Vélo/دراجات;Pilates/Pilates/بيلاتس;Boxing/Boxe/ملاكمة;Mobility/Mobilité/مرونة
+13|20|Espresso;Filter/Filtre/تقطير;Cold brew/Infusion froide/قهوة باردة;House blend/Mélange maison/مزيج الدار;Single origin/Pure origine/أصل واحد
+14|40|Linen jacket/Veste en lin/سترة كتان;Silk dress/Robe en soie/فستان حرير;Cotton shirt/Chemise coton/قميص قطني;Wool coat/Manteau/معطف;Pleated skirt/Jupe plissée/تنورة;Denim/Jean/جينز;Knitwear/Maille/حياكة;Scarf/Foulard/وشاح
+15|20|City walks/Balades urbaines/جولات المدينة;Island stays/Îles/الجزر;Food trails/Gastronomie/الطعام;Mountains/Montagnes/الجبال;Heritage/Patrimoine/التراث
+16|12|Corporate/Sociétés/شركات;Property/Immobilier/عقارات;Litigation/Contentieux/نزاعات;Employment/Travail/عمل;Mediation/Médiation/وساطة;Contracts/Contrats/عقود
+17|12|Analytics/Analyse/تحليل;Automation/Automatisation/أتمتة;Collaboration/Collaboration/تعاون;Storage/Stockage/تخزين
+18|12|Botanical facial/Soin botanique/عناية نباتية;Massage/Massage/تدليك;Sauna/Sauna/ساونا;Meditation/Méditation/تأمل;Steam bath/Hammam/حمام;Tea ritual/Rituel du thé/جلسة شاي
+19|12|Primary/Primaire/الابتدائي;Middle school/Collège/المتوسط;High school/Lycée/الثانوي;Summer/Été/صيفي
+20|12|Air freight/Aérien/جوي;Ocean freight/Maritime/بحري;Road freight/Routier/بري;Express/Express/سريع
+21|12|Rooftop/Toiture/سطح;Canopy/Ombrière/مظلة;Garden/Jardin/حديقة;Commercial/Entreprise/تجاري
+22|15|Alpine/Alpes/الألب;Water/Eau/ماء;Desert/Désert/صحراء;Woodland/Forêt/غابة;Atlantic/Atlantique/الأطلسي
+23|40|Earbuds/Écouteurs/سماعات;Laptop/Portable/حاسوب;Headphones/Casque/سماعة رأس;Monitor/Écran/شاشة;Speaker/Enceinte/مكبر;Keyboard/Clavier/لوحة مفاتيح;Phone/Téléphone/هاتف;Tablet/Tablette/جهاز لوحي
+24|12|Foundations/Fondations/أساسات;Structure/Structure/هيكل;Interiors/Intérieurs/داخلي;Renovation/Rénovation/تجديد
+25|12|First visit/Première visite/الزيارة الأولى;Checkup/Bilan/فحص;Grooming/Toilettage/عناية;Follow-up/Suivi/متابعة
+26|20|Chocolate/Chocolat/شوكولاتة;Vanilla/Vanille/فانيليا;Berry/Fruits rouges/توت;Almond/Amande/لوز;Lemon/Citron/ليمون
+27|12|Kitchen/Cuisine/مطبخ;Studio/Studio/استوديو;Living room/Salon/غرفة المعيشة;Bedroom/Chambre/غرفة نوم
+28|20|City/Citadine/مدينة;Roadster;SUV;Electric/Électrique/كهربائية;Estate/Break/عائلية
+29|20|Tractor/Tracteur/جرار;Harvester/Moissonneuse/حصادة;Seeder/Semoir/بذارة;Sprayer/Pulvérisateur/مرشة;Baler/Presse/مكبس
+30|12|Flowers/Fleurs/زهور;Ceremony/Cérémonie/مراسم;Reception/Réception/استقبال;Stationery/Papeterie/قرطاسية;Music/Musique/موسيقى;Lighting/Éclairage/إضاءة
+31|30|Necklace/Collier/قلادة;Bracelet/Bracelet/سوار;Ring/Bague/خاتم;Pendant/Pendentif/تعليقة;Earrings/Boucles/أقراط;Brooch/Broche/بروش
+32|12|Kitchen/Cuisine/مطبخ;Windows/Vitres/نوافذ;Floors/Sols/أرضيات;Bathroom/Salle de bain/حمام;Bedroom/Chambre/غرفة;Office/Bureau/مكتب
+33|15|Drawing/Dessin/رسم;Writing/Écriture/كتابة;Design/Design/تصميم;Teamwork/Travail collectif/تعاون;Photography/Photographie/تصوير
+34|20|Poster/Affiche/ملصق;Business card/Carte de visite/بطاقة;Brochure/Brochure/كتيب;Sticker/Autocollant/ملصق لاصق;Invitation/Invitation/دعوة
+35|12|Courtyard/Patio/فناء;Path/Allée/ممر;Garden/Jardin/حديقة;Terrace/Terrasse/شرفة
+36|12|Desk/Bureau/مكتب;Studio/Studio/استوديو;Meeting room/Salle/قاعة;Private office/Bureau privé/مكتب خاص
+37|30|Fridge/Réfrigérateur/ثلاجة;Washer/Lave-linge/غسالة;Vacuum/Aspirateur/مكنسة;Oven/Four/فرن;Freezer/Congélateur/مجمد;Dryer/Sèche-linge/مجفف
+38|12|Machining/Usinage/تشغيل;Assembly/Assemblage/تجميع;Inspection/Contrôle/فحص;Packaging/Emballage/تغليف
+39|20|Rose/Rose/ورد;Daisy/Marguerite/أقحوان;Tulip/Tulipe/توليب;Peony/Pivoine/فاوانيا;Iris/Iris/سوسن
+40|30|Running shoes/Chaussures de course/حذاء جري;Tennis racket/Raquette/مضرب;Training set/Ensemble/طقم;Swim goggles/Lunettes/نظارات سباحة;Trail shoes/Chaussures de trail/حذاء ميداني;Gym bag/Sac de sport/حقيبة رياضية

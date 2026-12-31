@@ -1,0 +1,177 @@
+{
+  "id": 24,
+  "slug": "24-Keystone-Build",
+  "name": "Keystone Build",
+  "sector": "Construction/Construction/بناء",
+  "title": "From plan to place./Du plan au chantier./من المخطط إلى الواقع.",
+  "list": "Projects/Projets/المشاريع",
+  "mode": "area",
+  "bg": "#202324",
+  "ink": "#f8f6f0",
+  "accent": "#ffaa69",
+  "font": 3,
+  "layout": 3,
+  "style": 0,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Foundations · Home/Fondations · Maison/أساسات · منزل",
+      "group": "Foundations/Fondations/أساسات",
+      "spec": "Alba — 01",
+      "price": 80,
+      "image": "1.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Foundations · Office/Fondations · Bureau/أساسات · مكتب",
+      "group": "Foundations/Fondations/أساسات",
+      "spec": "Nara — 02",
+      "price": 86,
+      "image": "2.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Foundations · Retail/Fondations · Boutique/أساسات · متجر",
+      "group": "Foundations/Fondations/أساسات",
+      "spec": "Alto — 03",
+      "price": 91,
+      "image": "3.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "Structure · Home/Structure · Maison/هيكل · منزل",
+      "group": "Structure/Structure/هيكل",
+      "spec": "Riva — 04",
+      "price": 184,
+      "image": "0.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 0
+    },
+    {
+      "id": "record-4",
+      "name": "Structure · Office/Structure · Bureau/هيكل · مكتب",
+      "group": "Structure/Structure/هيكل",
+      "spec": "Pico — 05",
+      "price": 197,
+      "image": "1.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 1
+    },
+    {
+      "id": "record-5",
+      "name": "Structure · Retail/Structure · Boutique/هيكل · متجر",
+      "group": "Structure/Structure/هيكل",
+      "spec": "Eden — 06",
+      "price": 210,
+      "image": "2.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 2
+    },
+    {
+      "id": "record-6",
+      "name": "Interiors · Home/Intérieurs · Maison/داخلي · منزل",
+      "group": "Interiors/Intérieurs/داخلي",
+      "spec": "Nova — 07",
+      "price": 126,
+      "image": "3.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Interiors · Office/Intérieurs · Bureau/داخلي · مكتب",
+      "group": "Interiors/Intérieurs/داخلي",
+      "spec": "Core — 08",
+      "price": 134,
+      "image": "0.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Interiors · Retail/Intérieurs · Boutique/داخلي · متجر",
+      "group": "Interiors/Intérieurs/داخلي",
+      "spec": "Elm — 09",
+      "price": 143,
+      "image": "1.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 2
+    },
+    {
+      "id": "record-9",
+      "name": "Renovation · Home/Rénovation · Maison/تجديد · منزل",
+      "group": "Renovation/Rénovation/تجديد",
+      "spec": "Volt — 10",
+      "price": 86,
+      "image": "2.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 0
+    },
+    {
+      "id": "record-10",
+      "name": "Renovation · Office/Rénovation · Bureau/تجديد · مكتب",
+      "group": "Renovation/Rénovation/تجديد",
+      "spec": "Alba — 11",
+      "price": 92,
+      "image": "3.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 1
+    },
+    {
+      "id": "record-11",
+      "name": "Renovation · Retail/Rénovation · Boutique/تجديد · متجر",
+      "group": "Renovation/Rénovation/تجديد",
+      "spec": "Nara — 12",
+      "price": 97,
+      "image": "0.webp",
+      "images": [],
+      "description": "The site survey sets the scope. A first estimate uses the total floor area./Le relevé définit le chantier. La première estimation se base sur la surface totale./تحدد المعاينة نطاق المشروع. يعتمد التقدير الأول على المساحة الإجمالية.",
+      "variant": 2
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Explore recent projects and estimate a budget by floor area./Découvrez nos chantiers et estimez le budget selon la surface./استعرض المشاريع وقدّر الميزانية بحسب المساحة.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "2219024.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp"
+  ]
+}

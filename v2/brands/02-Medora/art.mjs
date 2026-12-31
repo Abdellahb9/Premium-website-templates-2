@@ -1,0 +1,2 @@
+export const theme={"theme":"people","mark":"Medora","caption":"Meet your care team/Votre équipe médicale/فريق الرعاية","nav":"H","css":".mainpic{border-radius:50% 50% 6% 50%}.statement h1{font-weight:680}.quick{border-radius:24px;background:#ceeae4}"}
+export function opening(b){return `<section id="opening" class=""><div class="spread">${b.T}${b.P}</div><div class="spread">${b.F}${b.R}</div></section>`}

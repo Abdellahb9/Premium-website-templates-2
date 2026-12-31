@@ -1,0 +1,160 @@
+{
+  "id": 7,
+  "slug": "07-Solenne",
+  "name": "Solenne",
+  "sector": "Island resort/Hôtel insulaire/منتجع الجزيرة",
+  "title": "Wake with the tide./Au rythme des marées./استيقظ على صوت البحر.",
+  "list": "Suites/Suites/الأجنحة",
+  "mode": "stay",
+  "bg": "#102e38",
+  "ink": "#fff5de",
+  "accent": "#fbe2ac",
+  "font": 6,
+  "layout": 1,
+  "style": 1,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Courtyard suite · Dawn/Suite patio · Aube/جناح الفناء · الفجر",
+      "group": "Courtyard suite/Suite patio/جناح الفناء",
+      "spec": "35 m² · 2 pax",
+      "price": 150,
+      "image": "1.webp",
+      "images": [],
+      "description": "Breakfast on the terrace and a late afternoon swim. Rate shown per night with breakfast included./Petit déjeuner en terrasse et baignade en fin de journée. Tarif par nuit avec petit déjeuner./فطور على الشرفة وسباحة بعد الظهر. السعر لليلة مع الفطور.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Courtyard suite · Dusk/Suite patio · Crépuscule/جناح الفناء · الغروب",
+      "group": "Courtyard suite/Suite patio/جناح الفناء",
+      "spec": "42 m² · 3 pax",
+      "price": 161,
+      "image": "2.webp",
+      "images": [],
+      "description": "Breakfast on the terrace and a late afternoon swim. Rate shown per night with breakfast included./Petit déjeuner en terrasse et baignade en fin de journée. Tarif par nuit avec petit déjeuner./فطور على الشرفة وسباحة بعد الظهر. السعر لليلة مع الفطور.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Pool villa · Dawn/Villa piscine · Aube/فيلا المسبح · الفجر",
+      "group": "Pool villa/Villa piscine/فيلا المسبح",
+      "spec": "49 m² · 2 pax",
+      "price": 272,
+      "image": "3.webp",
+      "images": [],
+      "description": "Breakfast on the terrace and a late afternoon swim. Rate shown per night with breakfast included./Petit déjeuner en terrasse et baignade en fin de journée. Tarif par nuit avec petit déjeuner./فطور على الشرفة وسباحة بعد الظهر. السعر لليلة مع الفطور.",
+      "variant": 0
+    },
+    {
+      "id": "record-3",
+      "name": "Pool villa · Dusk/Villa piscine · Crépuscule/فيلا المسبح · الغروب",
+      "group": "Pool villa/Villa piscine/فيلا المسبح",
+      "spec": "56 m² · 3 pax",
+      "price": 290,
+      "image": "0.webp",
+      "images": [],
+      "description": "Breakfast on the terrace and a late afternoon swim. Rate shown per night with breakfast included./Petit déjeuner en terrasse et baignade en fin de journée. Tarif par nuit avec petit déjeuner./فطور على الشرفة وسباحة بعد الظهر. السعر لليلة مع الفطور.",
+      "variant": 1
+    },
+    {
+      "id": "record-4",
+      "name": "Lagoon room · Dawn/Chambre lagon · Aube/غرفة البحيرة · الفجر",
+      "group": "Lagoon room/Chambre lagon/غرفة البحيرة",
+      "spec": "63 m² · 2 pax",
+      "price": 499,
+      "image": "271618.webp",
+      "images": [],
+      "description": "Breakfast on the terrace and a late afternoon swim. Rate shown per night with breakfast included./Petit déjeuner en terrasse et baignade en fin de journée. Tarif par nuit avec petit déjeuner./فطور على الشرفة وسباحة بعد الظهر. السعر لليلة مع الفطور.",
+      "variant": 0
+    },
+    {
+      "id": "record-5",
+      "name": "Lagoon room · Dusk/Chambre lagon · Crépuscule/غرفة البحيرة · الغروب",
+      "group": "Lagoon room/Chambre lagon/غرفة البحيرة",
+      "spec": "70 m² · 3 pax",
+      "price": 532,
+      "image": "271643.webp",
+      "images": [],
+      "description": "Breakfast on the terrace and a late afternoon swim. Rate shown per night with breakfast included./Petit déjeuner en terrasse et baignade en fin de journée. Tarif par nuit avec petit déjeuner./فطور على الشرفة وسباحة بعد الظهر. السعر لليلة مع الفطور.",
+      "variant": 1
+    },
+    {
+      "id": "record-6",
+      "name": "Beach house · Dawn/Maison de plage · Aube/بيت الشاطئ · الفجر",
+      "group": "Beach house/Maison de plage/بيت الشاطئ",
+      "spec": "77 m² · 2 pax",
+      "price": 161,
+      "image": "164595.webp",
+      "images": [],
+      "description": "Breakfast on the terrace and a late afternoon swim. Rate shown per night with breakfast included./Petit déjeuner en terrasse et baignade en fin de journée. Tarif par nuit avec petit déjeuner./فطور على الشرفة وسباحة بعد الظهر. السعر لليلة مع الفطور.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Beach house · Dusk/Maison de plage · Crépuscule/بيت الشاطئ · الغروب",
+      "group": "Beach house/Maison de plage/بيت الشاطئ",
+      "spec": "84 m² · 3 pax",
+      "price": 172,
+      "image": "338504.webp",
+      "images": [],
+      "description": "Breakfast on the terrace and a late afternoon swim. Rate shown per night with breakfast included./Petit déjeuner en terrasse et baignade en fin de journée. Tarif par nuit avec petit déjeuner./فطور على الشرفة وسباحة بعد الظهر. السعر لليلة مع الفطور.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Ocean loft · Dawn/Loft océan · Aube/جناح المحيط · الفجر",
+      "group": "Ocean loft/Loft océan/جناح المحيط",
+      "spec": "91 m² · 2 pax",
+      "price": 292,
+      "image": "1450360.webp",
+      "images": [],
+      "description": "Breakfast on the terrace and a late afternoon swim. Rate shown per night with breakfast included./Petit déjeuner en terrasse et baignade en fin de journée. Tarif par nuit avec petit déjeuner./فطور على الشرفة وسباحة بعد الظهر. السعر لليلة مع الفطور.",
+      "variant": 0
+    },
+    {
+      "id": "record-9",
+      "name": "Ocean loft · Dusk/Loft océan · Crépuscule/جناح المحيط · الغروب",
+      "group": "Ocean loft/Loft océan/جناح المحيط",
+      "spec": "98 m² · 3 pax",
+      "price": 310,
+      "image": "1.webp",
+      "images": [],
+      "description": "Breakfast on the terrace and a late afternoon swim. Rate shown per night with breakfast included./Petit déjeuner en terrasse et baignade en fin de journée. Tarif par nuit avec petit déjeuner./فطور على الشرفة وسباحة بعد الظهر. السعر لليلة مع الفطور.",
+      "variant": 1
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Private terraces, palm shade and breakfast by the sea./Terrasses privées, palmiers et petits déjeuners en bord de mer./شرفات خاصة وظلال النخيل وفطور على البحر.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "3225531.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp",
+    "271618.webp",
+    "271643.webp",
+    "164595.webp",
+    "338504.webp",
+    "1450360.webp"
+  ]
+}

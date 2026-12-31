@@ -1,0 +1,2 @@
+export const theme={"theme":"events","mark":"E","caption":"The celebration journal/Journal de fête/دفتر الاحتفال","nav":"M","css":".mini,.secondary{height:46vh;border-radius:18rem 18rem 0 0}.statement h1{font-style:italic}.mainpic{height:50vh}"}
+export function opening(b){return `<section id="opening" class=""><div class="spread">${b.Q}${b.W}${b.T}</div><div class="spread">${b.P}</div></section>`}

@@ -1,0 +1,2 @@
+export const theme={"theme":"shelf","mark":"Folio","caption":"On the reading table/Sur la table de lecture/على طاولة القراءة","nav":"B","css":"#opening{background:#efd5af;padding:5vw}.bookstack{display:flex;align-items:center}.bookstack a:nth-child(2){transform:translateY(-26px) rotate(6deg)}"}
+export function opening(b){return `<section id="opening" class=""><div class="spread">${b.T}${b.F}</div><div class="spread">${b.B}${b.U}</div></section>`}

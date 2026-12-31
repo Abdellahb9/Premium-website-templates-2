@@ -1,0 +1,2 @@
+export const theme={"theme":"roast","mark":"Ember","caption":"From origin to cup/De la terre à la tasse/من المنشأ إلى الفنجان","nav":"M","css":"#opening{grid-template-columns:1fr 2fr 1fr}.mini,.mainpic{border-radius:15rem 15rem 0 0}.statement{text-align:center;align-items:center}"}
+export function opening(b){return `<section id="opening" class=""><div class="spread">${b.Q}${b.T}${b.P}</div><div class="spread">${b.N}</div></section>`}

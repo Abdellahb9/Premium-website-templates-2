@@ -1,0 +1,2 @@
+export const theme={"theme":"parts","mark":"TP","caption":"Choose your vehicle/Choisissez votre véhicule/اختر سيارتك","nav":"K","css":".mainpic{clip-path:polygon(0 0,100% 0,80% 100%,0 100%)}.statement h1{font-style:italic}.quick{background:#f2af16;color:#111}.quick button{background:#111;color:white}"}
+export function opening(b){return `<section id="opening" class=""><div class="spread">${b.P}${b.T}</div><div class="spread">${b.F}${b.R}</div></section>`}

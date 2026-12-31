@@ -1,0 +1,750 @@
+{
+  "id": 3,
+  "slug": "03-Folio",
+  "name": "Folio",
+  "sector": "Public library/Bibliothèque municipale/المكتبة العامة",
+  "title": "A city of readers./Une ville qui lit./مدينة تقرأ.",
+  "list": "Catalog/Catalogue/الفهرس",
+  "mode": "read",
+  "bg": "#f3ead9",
+  "ink": "#42231d",
+  "accent": "#932e19",
+  "font": 5,
+  "layout": 3,
+  "style": 1,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "The atlas of Winter/Atlas de Hiver/أطلس الشتاء",
+      "group": "Fiction/Romans/روايات",
+      "spec": "Lina Kader · 1957",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "The atlas of Glass/Atlas de Verre/أطلس الزجاج",
+      "group": "Fiction/Romans/روايات",
+      "spec": "Samir Nouri · 1958",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "The atlas of The River/Atlas de La rivière/أطلس النهر",
+      "group": "Fiction/Romans/روايات",
+      "spec": "Maya Haddad · 1959",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "The atlas of Quiet Islands/Atlas de Îles calmes/أطلس الجزر الهادئة",
+      "group": "Fiction/Romans/روايات",
+      "spec": "Adam Issa · 1960",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 3
+    },
+    {
+      "id": "record-4",
+      "name": "The atlas of The North/Atlas de Le Nord/أطلس الشمال",
+      "group": "Fiction/Romans/روايات",
+      "spec": "Aya Mansour · 1961",
+      "price": 0,
+      "image": "1907785.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 4
+    },
+    {
+      "id": "record-5",
+      "name": "The atlas of Home/Atlas de La maison/أطلس البيت",
+      "group": "Fiction/Romans/روايات",
+      "spec": "Nora Sami · 1962",
+      "price": 0,
+      "image": "1029141.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 5
+    },
+    {
+      "id": "record-6",
+      "name": "The atlas of The City/Atlas de La ville/أطلس المدينة",
+      "group": "Fiction/Romans/روايات",
+      "spec": "Leila Amari · 1963",
+      "price": 0,
+      "image": "1370296.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 6
+    },
+    {
+      "id": "record-7",
+      "name": "The atlas of Light/Atlas de Lumière/أطلس الضوء",
+      "group": "Fiction/Romans/روايات",
+      "spec": "Elias Saad · 1964",
+      "price": 0,
+      "image": "256559.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 7
+    },
+    {
+      "id": "record-8",
+      "name": "The atlas of Water/Atlas de Eau/أطلس الماء",
+      "group": "Fiction/Romans/روايات",
+      "spec": "Sara Idris · 1965",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 8
+    },
+    {
+      "id": "record-9",
+      "name": "The atlas of The Forest/Atlas de La forêt/أطلس الغابة",
+      "group": "Fiction/Romans/روايات",
+      "spec": "Zane Faris · 1966",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 9
+    },
+    {
+      "id": "record-10",
+      "name": "Notes on Winter/Notes sur Hiver/مذكرات عن الشتاء",
+      "group": "Arts/Arts/فنون",
+      "spec": "Noor Aziz · 1967",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 0
+    },
+    {
+      "id": "record-11",
+      "name": "Notes on Glass/Notes sur Verre/مذكرات عن الزجاج",
+      "group": "Arts/Arts/فنون",
+      "spec": "Rami Adil · 1968",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 1
+    },
+    {
+      "id": "record-12",
+      "name": "Notes on The River/Notes sur La rivière/مذكرات عن النهر",
+      "group": "Arts/Arts/فنون",
+      "spec": "Lina Kader · 1969",
+      "price": 0,
+      "image": "1907785.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 2
+    },
+    {
+      "id": "record-13",
+      "name": "Notes on Quiet Islands/Notes sur Îles calmes/مذكرات عن الجزر الهادئة",
+      "group": "Arts/Arts/فنون",
+      "spec": "Samir Nouri · 1970",
+      "price": 0,
+      "image": "1029141.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 3
+    },
+    {
+      "id": "record-14",
+      "name": "Notes on The North/Notes sur Le Nord/مذكرات عن الشمال",
+      "group": "Arts/Arts/فنون",
+      "spec": "Maya Haddad · 1971",
+      "price": 0,
+      "image": "1370296.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 4
+    },
+    {
+      "id": "record-15",
+      "name": "Notes on Home/Notes sur La maison/مذكرات عن البيت",
+      "group": "Arts/Arts/فنون",
+      "spec": "Adam Issa · 1972",
+      "price": 0,
+      "image": "256559.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 5
+    },
+    {
+      "id": "record-16",
+      "name": "Notes on The City/Notes sur La ville/مذكرات عن المدينة",
+      "group": "Arts/Arts/فنون",
+      "spec": "Aya Mansour · 1973",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 6
+    },
+    {
+      "id": "record-17",
+      "name": "Notes on Light/Notes sur Lumière/مذكرات عن الضوء",
+      "group": "Arts/Arts/فنون",
+      "spec": "Nora Sami · 1974",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 7
+    },
+    {
+      "id": "record-18",
+      "name": "Notes on Water/Notes sur Eau/مذكرات عن الماء",
+      "group": "Arts/Arts/فنون",
+      "spec": "Leila Amari · 1975",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 8
+    },
+    {
+      "id": "record-19",
+      "name": "Notes on The Forest/Notes sur La forêt/مذكرات عن الغابة",
+      "group": "Arts/Arts/فنون",
+      "spec": "Elias Saad · 1976",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 9
+    },
+    {
+      "id": "record-20",
+      "name": "Voices of Winter/Les voix de Hiver/أصوات الشتاء",
+      "group": "History/Histoire/تاريخ",
+      "spec": "Sara Idris · 1977",
+      "price": 0,
+      "image": "1907785.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 0
+    },
+    {
+      "id": "record-21",
+      "name": "Voices of Glass/Les voix de Verre/أصوات الزجاج",
+      "group": "History/Histoire/تاريخ",
+      "spec": "Zane Faris · 1978",
+      "price": 0,
+      "image": "1029141.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 1
+    },
+    {
+      "id": "record-22",
+      "name": "Voices of The River/Les voix de La rivière/أصوات النهر",
+      "group": "History/Histoire/تاريخ",
+      "spec": "Noor Aziz · 1979",
+      "price": 0,
+      "image": "1370296.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 2
+    },
+    {
+      "id": "record-23",
+      "name": "Voices of Quiet Islands/Les voix de Îles calmes/أصوات الجزر الهادئة",
+      "group": "History/Histoire/تاريخ",
+      "spec": "Rami Adil · 1980",
+      "price": 0,
+      "image": "256559.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 3
+    },
+    {
+      "id": "record-24",
+      "name": "Voices of The North/Les voix de Le Nord/أصوات الشمال",
+      "group": "History/Histoire/تاريخ",
+      "spec": "Lina Kader · 1981",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 4
+    },
+    {
+      "id": "record-25",
+      "name": "Voices of Home/Les voix de La maison/أصوات البيت",
+      "group": "History/Histoire/تاريخ",
+      "spec": "Samir Nouri · 1982",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 5
+    },
+    {
+      "id": "record-26",
+      "name": "Voices of The City/Les voix de La ville/أصوات المدينة",
+      "group": "History/Histoire/تاريخ",
+      "spec": "Maya Haddad · 1983",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 6
+    },
+    {
+      "id": "record-27",
+      "name": "Voices of Light/Les voix de Lumière/أصوات الضوء",
+      "group": "History/Histoire/تاريخ",
+      "spec": "Adam Issa · 1984",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 7
+    },
+    {
+      "id": "record-28",
+      "name": "Voices of Water/Les voix de Eau/أصوات الماء",
+      "group": "History/Histoire/تاريخ",
+      "spec": "Aya Mansour · 1985",
+      "price": 0,
+      "image": "1907785.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 8
+    },
+    {
+      "id": "record-29",
+      "name": "Voices of The Forest/Les voix de La forêt/أصوات الغابة",
+      "group": "History/Histoire/تاريخ",
+      "spec": "Nora Sami · 1986",
+      "price": 0,
+      "image": "1029141.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 9
+    },
+    {
+      "id": "record-30",
+      "name": "Letters from Winter/Lettres de Hiver/رسائل من الشتاء",
+      "group": "Poetry/Poésie/شعر",
+      "spec": "Leila Amari · 1987",
+      "price": 0,
+      "image": "1370296.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 0
+    },
+    {
+      "id": "record-31",
+      "name": "Letters from Glass/Lettres de Verre/رسائل من الزجاج",
+      "group": "Poetry/Poésie/شعر",
+      "spec": "Elias Saad · 1988",
+      "price": 0,
+      "image": "256559.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 1
+    },
+    {
+      "id": "record-32",
+      "name": "Letters from The River/Lettres de La rivière/رسائل من النهر",
+      "group": "Poetry/Poésie/شعر",
+      "spec": "Sara Idris · 1989",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 2
+    },
+    {
+      "id": "record-33",
+      "name": "Letters from Quiet Islands/Lettres de Îles calmes/رسائل من الجزر الهادئة",
+      "group": "Poetry/Poésie/شعر",
+      "spec": "Zane Faris · 1990",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 3
+    },
+    {
+      "id": "record-34",
+      "name": "Letters from The North/Lettres de Le Nord/رسائل من الشمال",
+      "group": "Poetry/Poésie/شعر",
+      "spec": "Noor Aziz · 1991",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 4
+    },
+    {
+      "id": "record-35",
+      "name": "Letters from Home/Lettres de La maison/رسائل من البيت",
+      "group": "Poetry/Poésie/شعر",
+      "spec": "Rami Adil · 1992",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 5
+    },
+    {
+      "id": "record-36",
+      "name": "Letters from The City/Lettres de La ville/رسائل من المدينة",
+      "group": "Poetry/Poésie/شعر",
+      "spec": "Lina Kader · 1993",
+      "price": 0,
+      "image": "1907785.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 6
+    },
+    {
+      "id": "record-37",
+      "name": "Letters from Light/Lettres de Lumière/رسائل من الضوء",
+      "group": "Poetry/Poésie/شعر",
+      "spec": "Samir Nouri · 1994",
+      "price": 0,
+      "image": "1029141.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 7
+    },
+    {
+      "id": "record-38",
+      "name": "Letters from Water/Lettres de Eau/رسائل من الماء",
+      "group": "Poetry/Poésie/شعر",
+      "spec": "Maya Haddad · 1995",
+      "price": 0,
+      "image": "1370296.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 8
+    },
+    {
+      "id": "record-39",
+      "name": "Letters from The Forest/Lettres de La forêt/رسائل من الغابة",
+      "group": "Poetry/Poésie/شعر",
+      "spec": "Adam Issa · 1996",
+      "price": 0,
+      "image": "256559.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 9
+    },
+    {
+      "id": "record-40",
+      "name": "Beyond Winter/Au-delà de Hiver/وراء الشتاء",
+      "group": "Travel/Voyage/سفر",
+      "spec": "Aya Mansour · 1997",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 0
+    },
+    {
+      "id": "record-41",
+      "name": "Beyond Glass/Au-delà de Verre/وراء الزجاج",
+      "group": "Travel/Voyage/سفر",
+      "spec": "Nora Sami · 1998",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 1
+    },
+    {
+      "id": "record-42",
+      "name": "Beyond The River/Au-delà de La rivière/وراء النهر",
+      "group": "Travel/Voyage/سفر",
+      "spec": "Leila Amari · 1999",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 2
+    },
+    {
+      "id": "record-43",
+      "name": "Beyond Quiet Islands/Au-delà de Îles calmes/وراء الجزر الهادئة",
+      "group": "Travel/Voyage/سفر",
+      "spec": "Elias Saad · 2000",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 3
+    },
+    {
+      "id": "record-44",
+      "name": "Beyond The North/Au-delà de Le Nord/وراء الشمال",
+      "group": "Travel/Voyage/سفر",
+      "spec": "Sara Idris · 2001",
+      "price": 0,
+      "image": "1907785.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 4
+    },
+    {
+      "id": "record-45",
+      "name": "Beyond Home/Au-delà de La maison/وراء البيت",
+      "group": "Travel/Voyage/سفر",
+      "spec": "Zane Faris · 2002",
+      "price": 0,
+      "image": "1029141.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 5
+    },
+    {
+      "id": "record-46",
+      "name": "Beyond The City/Au-delà de La ville/وراء المدينة",
+      "group": "Travel/Voyage/سفر",
+      "spec": "Noor Aziz · 2003",
+      "price": 0,
+      "image": "1370296.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 6
+    },
+    {
+      "id": "record-47",
+      "name": "Beyond Light/Au-delà de Lumière/وراء الضوء",
+      "group": "Travel/Voyage/سفر",
+      "spec": "Rami Adil · 2004",
+      "price": 0,
+      "image": "256559.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 7
+    },
+    {
+      "id": "record-48",
+      "name": "Beyond Water/Au-delà de Eau/وراء الماء",
+      "group": "Travel/Voyage/سفر",
+      "spec": "Lina Kader · 2005",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 8
+    },
+    {
+      "id": "record-49",
+      "name": "Beyond The Forest/Au-delà de La forêt/وراء الغابة",
+      "group": "Travel/Voyage/سفر",
+      "spec": "Samir Nouri · 2006",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 9
+    },
+    {
+      "id": "record-50",
+      "name": "The colors of Winter/Les couleurs de Hiver/ألوان الشتاء",
+      "group": "Nature/Nature/طبيعة",
+      "spec": "Maya Haddad · 2007",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 0
+    },
+    {
+      "id": "record-51",
+      "name": "The colors of Glass/Les couleurs de Verre/ألوان الزجاج",
+      "group": "Nature/Nature/طبيعة",
+      "spec": "Adam Issa · 2008",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 1
+    },
+    {
+      "id": "record-52",
+      "name": "The colors of The River/Les couleurs de La rivière/ألوان النهر",
+      "group": "Nature/Nature/طبيعة",
+      "spec": "Aya Mansour · 2009",
+      "price": 0,
+      "image": "1907785.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 2
+    },
+    {
+      "id": "record-53",
+      "name": "The colors of Quiet Islands/Les couleurs de Îles calmes/ألوان الجزر الهادئة",
+      "group": "Nature/Nature/طبيعة",
+      "spec": "Nora Sami · 2010",
+      "price": 0,
+      "image": "1029141.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 3
+    },
+    {
+      "id": "record-54",
+      "name": "The colors of The North/Les couleurs de Le Nord/ألوان الشمال",
+      "group": "Nature/Nature/طبيعة",
+      "spec": "Leila Amari · 2011",
+      "price": 0,
+      "image": "1370296.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 4
+    },
+    {
+      "id": "record-55",
+      "name": "The colors of Home/Les couleurs de La maison/ألوان البيت",
+      "group": "Nature/Nature/طبيعة",
+      "spec": "Elias Saad · 2012",
+      "price": 0,
+      "image": "256559.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 5
+    },
+    {
+      "id": "record-56",
+      "name": "The colors of The City/Les couleurs de La ville/ألوان المدينة",
+      "group": "Nature/Nature/طبيعة",
+      "spec": "Sara Idris · 2013",
+      "price": 0,
+      "image": "1.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 6
+    },
+    {
+      "id": "record-57",
+      "name": "The colors of Light/Les couleurs de Lumière/ألوان الضوء",
+      "group": "Nature/Nature/طبيعة",
+      "spec": "Zane Faris · 2014",
+      "price": 0,
+      "image": "2.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 7
+    },
+    {
+      "id": "record-58",
+      "name": "The colors of Water/Les couleurs de Eau/ألوان الماء",
+      "group": "Nature/Nature/طبيعة",
+      "spec": "Noor Aziz · 2015",
+      "price": 0,
+      "image": "3.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 8
+    },
+    {
+      "id": "record-59",
+      "name": "The colors of The Forest/Les couleurs de La forêt/ألوان الغابة",
+      "group": "Nature/Nature/طبيعة",
+      "spec": "Rami Adil · 2016",
+      "price": 0,
+      "image": "0.webp",
+      "images": [],
+      "description": "Find this title upstairs in the east reading room. Save it to bring your list on your next visit./Retrouvez ce titre à l’étage dans la salle est. Gardez-le dans votre liste de lecture./ستجد هذا العنوان في قاعة القراءة الشرقية بالطابق العلوي. أضفه لقائمة زيارتك القادمة.",
+      "variant": 9
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Browse new titles and build a reading list for your next visit./Découvrez les nouveautés et préparez votre liste de lecture./تصفح العناوين الجديدة وأعد قائمة قراءتك.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "207662.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [
+    {
+      "title": "Reading circle · Winter/Cercle de lecture · Hiver/نادي القراءة · الشتاء",
+      "body": "Saturdays, 11 am · East reading room · The atlas of Winter · Lina Kader/Samedi à 11 h · Salle Est · Atlas de Hiver · Lina Kader/السبت ١١ صباحاً · القاعة الشرقية · أطلس الشتاء · Lina Kader"
+    },
+    {
+      "title": "Reading circle · Glass/Cercle de lecture · Verre/نادي القراءة · الزجاج",
+      "body": "Saturdays, 11 am · East reading room · The atlas of Glass · Samir Nouri/Samedi à 11 h · Salle Est · Atlas de Verre · Samir Nouri/السبت ١١ صباحاً · القاعة الشرقية · أطلس الزجاج · Samir Nouri"
+    },
+    {
+      "title": "Reading circle · The River/Cercle de lecture · La rivière/نادي القراءة · النهر",
+      "body": "Saturdays, 11 am · East reading room · The atlas of The River · Maya Haddad/Samedi à 11 h · Salle Est · Atlas de La rivière · Maya Haddad/السبت ١١ صباحاً · القاعة الشرقية · أطلس النهر · Maya Haddad"
+    },
+    {
+      "title": "Reading circle · Quiet Islands/Cercle de lecture · Îles calmes/نادي القراءة · الجزر الهادئة",
+      "body": "Saturdays, 11 am · East reading room · The atlas of Quiet Islands · Adam Issa/Samedi à 11 h · Salle Est · Atlas de Îles calmes · Adam Issa/السبت ١١ صباحاً · القاعة الشرقية · أطلس الجزر الهادئة · Adam Issa"
+    },
+    {
+      "title": "Reading circle · The North/Cercle de lecture · Le Nord/نادي القراءة · الشمال",
+      "body": "Saturdays, 11 am · East reading room · The atlas of The North · Aya Mansour/Samedi à 11 h · Salle Est · Atlas de Le Nord · Aya Mansour/السبت ١١ صباحاً · القاعة الشرقية · أطلس الشمال · Aya Mansour"
+    },
+    {
+      "title": "Reading circle · Home/Cercle de lecture · La maison/نادي القراءة · البيت",
+      "body": "Saturdays, 11 am · East reading room · The atlas of Home · Nora Sami/Samedi à 11 h · Salle Est · Atlas de La maison · Nora Sami/السبت ١١ صباحاً · القاعة الشرقية · أطلس البيت · Nora Sami"
+    },
+    {
+      "title": "Reading circle · The City/Cercle de lecture · La ville/نادي القراءة · المدينة",
+      "body": "Saturdays, 11 am · East reading room · The atlas of The City · Leila Amari/Samedi à 11 h · Salle Est · Atlas de La ville · Leila Amari/السبت ١١ صباحاً · القاعة الشرقية · أطلس المدينة · Leila Amari"
+    },
+    {
+      "title": "Reading circle · Light/Cercle de lecture · Lumière/نادي القراءة · الضوء",
+      "body": "Saturdays, 11 am · East reading room · The atlas of Light · Elias Saad/Samedi à 11 h · Salle Est · Atlas de Lumière · Elias Saad/السبت ١١ صباحاً · القاعة الشرقية · أطلس الضوء · Elias Saad"
+    },
+    {
+      "title": "Reading circle · Water/Cercle de lecture · Eau/نادي القراءة · الماء",
+      "body": "Saturdays, 11 am · East reading room · The atlas of Water · Sara Idris/Samedi à 11 h · Salle Est · Atlas de Eau · Sara Idris/السبت ١١ صباحاً · القاعة الشرقية · أطلس الماء · Sara Idris"
+    },
+    {
+      "title": "Reading circle · The Forest/Cercle de lecture · La forêt/نادي القراءة · الغابة",
+      "body": "Saturdays, 11 am · East reading room · The atlas of The Forest · Zane Faris/Samedi à 11 h · Salle Est · Atlas de La forêt · Zane Faris/السبت ١١ صباحاً · القاعة الشرقية · أطلس الغابة · Zane Faris"
+    }
+  ],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp",
+    "1907785.webp",
+    "1029141.webp",
+    "1370296.webp",
+    "256559.webp"
+  ]
+}

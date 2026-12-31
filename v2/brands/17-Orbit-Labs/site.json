@@ -1,0 +1,177 @@
+{
+  "id": 17,
+  "slug": "17-Orbit-Labs",
+  "name": "Orbit Labs",
+  "sector": "Software studio/Studio logiciel/استوديو برمجيات",
+  "title": "Signal from noise./Du bruit au signal./الإشارة وسط الضجيج.",
+  "list": "Products/Produits/المنتجات",
+  "mode": "tech",
+  "bg": "#100f20",
+  "ink": "#f2eeff",
+  "accent": "#b9a7ff",
+  "font": 2,
+  "layout": 0,
+  "style": 2,
+  "items": [
+    {
+      "id": "record-0",
+      "name": "Analytics · Solo/Analyse · Solo/تحليل · Solo",
+      "group": "Analytics/Analyse/تحليل",
+      "spec": "Alba — 01",
+      "price": 25,
+      "image": "1.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 0
+    },
+    {
+      "id": "record-1",
+      "name": "Analytics · Team/Analyse · Team/تحليل · Team",
+      "group": "Analytics/Analyse/تحليل",
+      "spec": "Nara — 02",
+      "price": 27,
+      "image": "2.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 1
+    },
+    {
+      "id": "record-2",
+      "name": "Analytics · Enterprise/Analyse · Enterprise/تحليل · Enterprise",
+      "group": "Analytics/Analyse/تحليل",
+      "spec": "Alto — 03",
+      "price": 29,
+      "image": "3.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 2
+    },
+    {
+      "id": "record-3",
+      "name": "Automation · Solo/Automatisation · Solo/أتمتة · Solo",
+      "group": "Automation/Automatisation/أتمتة",
+      "spec": "Riva — 04",
+      "price": 50,
+      "image": "0.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 0
+    },
+    {
+      "id": "record-4",
+      "name": "Automation · Team/Automatisation · Team/أتمتة · Team",
+      "group": "Automation/Automatisation/أتمتة",
+      "spec": "Pico — 05",
+      "price": 54,
+      "image": "1.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 1
+    },
+    {
+      "id": "record-5",
+      "name": "Automation · Enterprise/Automatisation · Enterprise/أتمتة · Enterprise",
+      "group": "Automation/Automatisation/أتمتة",
+      "spec": "Eden — 06",
+      "price": 57,
+      "image": "2.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 2
+    },
+    {
+      "id": "record-6",
+      "name": "Collaboration · Solo/Collaboration · Solo/تعاون · Solo",
+      "group": "Collaboration/Collaboration/تعاون",
+      "spec": "Nova — 07",
+      "price": 104,
+      "image": "3.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 0
+    },
+    {
+      "id": "record-7",
+      "name": "Collaboration · Team/Collaboration · Team/تعاون · Team",
+      "group": "Collaboration/Collaboration/تعاون",
+      "spec": "Core — 08",
+      "price": 111,
+      "image": "0.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 1
+    },
+    {
+      "id": "record-8",
+      "name": "Collaboration · Enterprise/Collaboration · Enterprise/تعاون · Enterprise",
+      "group": "Collaboration/Collaboration/تعاون",
+      "spec": "Elm — 09",
+      "price": 118,
+      "image": "1.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 2
+    },
+    {
+      "id": "record-9",
+      "name": "Storage · Solo/Stockage · Solo/تخزين · Solo",
+      "group": "Storage/Stockage/تخزين",
+      "spec": "Volt — 10",
+      "price": 27,
+      "image": "2.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 0
+    },
+    {
+      "id": "record-10",
+      "name": "Storage · Team/Stockage · Team/تخزين · Team",
+      "group": "Storage/Stockage/تخزين",
+      "spec": "Alba — 11",
+      "price": 29,
+      "image": "3.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 1
+    },
+    {
+      "id": "record-11",
+      "name": "Storage · Enterprise/Stockage · Enterprise/تخزين · Enterprise",
+      "group": "Storage/Stockage/تخزين",
+      "spec": "Nara — 12",
+      "price": 30,
+      "image": "0.webp",
+      "images": [],
+      "description": "Start with a small workspace and estimate the monthly price as your team grows./Commencez avec un espace réduit puis estimez le tarif mensuel selon votre effectif./ابدأ بمساحة صغيرة وقدّر التكلفة الشهرية مع نمو فريقك.",
+      "variant": 2
+    }
+  ],
+  "currency": "USD",
+  "language": "en",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "description": "Model the cost of connecting your team to one software suite./Simulez le coût d’une suite logicielle pour votre équipe./قدّر تكلفة ربط فريقك بباقة برمجية واحدة.",
+  "logo": "",
+  "scale": 100,
+  "action": "",
+  "url": "",
+  "photos": [
+    "2115257.webp",
+    "1.webp",
+    "2.webp",
+    "3.webp"
+  ],
+  "pages": [],
+  "order": [
+    "intro",
+    "finder",
+    "collection",
+    "feature"
+  ],
+  "media": [
+    "0.webp"
+  ]
+}
