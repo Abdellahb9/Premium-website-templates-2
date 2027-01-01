@@ -58,9 +58,10 @@ export function render(c,l,p,art){
  .replace('style="--override:',`style="--gap:${c.gap||84}px;--mobile-gap:${c.mobileGap||48}px;${c.radius!=null?'--radius:'+c.radius+'px;':''}--override:`)
 }
 // Cache the original credited photos at presentation size in the static bundle.
-const photoIds={22:1366919,14:7679720,8:417273,1:566566,11:120049}
+const photoIds={22:2387873,14:7679720,8:417273,1:566566,11:120049}
+const cacheFile=n=>'v3/backgrounds/show'+n+'-'+photoIds[n]+'.webp'
 async function cacheBackground(n){
- const dest='v3/backgrounds/show'+n+'.webp'
+ const dest=cacheFile(n)
  if(!photoIds[n]||fs.existsSync(dest))return
  const id=photoIds[n]
  const url='https://images.pexels.com/photos/'+id+'/pexels-photo-'+id+'.jpeg?auto=compress&cs=tinysrgb&w=2880&quality=89&fm=webp'
@@ -77,8 +78,8 @@ async function cacheBackground(n){
  }
 }
 export function scene(n,small=false){
- if(backgrounds[n]&&!small&&fs.existsSync('v3/backgrounds/show'+n+'.webp'))return 'v3/backgrounds/show'+n+'.webp'
- const src=({22:'2.webp',8:'1.webp',14:'3.webp'})[n]||config(n).photos[0]
+ if(backgrounds[n]&&!small&&fs.existsSync(cacheFile(n)))return cacheFile(n)
+ const src=({22:'3.webp',8:'1.webp',14:'3.webp'})[n]||config(n).photos[0]
  return (fs.existsSync(folder(n)+'/'+src)?folder(n):sites[n].slug+'/public')+'/'+src
 }
 export async function buildSite(c,out,media){

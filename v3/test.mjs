@@ -60,7 +60,7 @@ try{
  const widths=await p.locator('[data-scene] img').evaluateAll(els=>Promise.all(els.map(async el=>{
   const img=new Image();img.src=el.src;await img.decode();return img.naturalWidth
  })))
- assert.deepEqual(widths,[2000,2880,2880,2880,2880])
+ assert.deepEqual(widths,[2880,2880,2880,2880,2880])
  await p.click('[data-position="1"]')
  assert.equal(await p.innerText('#current'),'02')
  await p.click('.pitch a')

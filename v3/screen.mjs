@@ -8,11 +8,11 @@ const mark=[
  '<svg viewBox="0 0 54 36" fill="currentColor" aria-hidden="true"><path d="M0 36 15 0H25L10 36ZM15 36 30 0H40L25 36ZM30 36 45 0H54L39 36Z"/></svg>'
 ]
 const pad=n=>String(n).padStart(2,'0')
-export const backgrounds={22:[950,2000],14:[950,2880],8:[950,2880],1:[1300,2880],11:[1300,2880]}
+export const backgrounds={22:[950,2880],14:[950,2880],8:[950,2880],1:[1300,2880],11:[1300,2880]}
 function sources(n){
  const sizes=backgrounds[n]
  if(!sizes)return ''
- const height=n===22?60:n===11?160:135
+ const height=n===11?160:135
  return `srcset="show${n}-small.webp ${sizes[0]}w, show${n}.webp ${sizes[1]}w" sizes="max(100vw, ${height}svh)"`
 }
 export function screen(x){

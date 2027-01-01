@@ -115,6 +115,7 @@ footer .brand{margin-inline-end:auto}
 .scene3{transition:opacity .95s ease-in-out;pointer-events:none}
 .scene3[aria-hidden=true]{opacity:0}
 .scene3 img{height:100%}
+.scene3 img[src="show22.webp"]{object-position:30% 50%;filter:brightness(.78)}
 .scene3:after{content:'';background:linear-gradient(180deg,#0c14198f,transparent 61%,#0008),linear-gradient(95deg,#06121677,transparent 80%);z-index:1}
 .headline h1{font-weight:550;letter-spacing:-.047em;word-spacing:.035em;font-size:calc(13.65vw*var(--scale));line-height:1;margin-inline-start:-.052em}
 .headline sup{display:inline-block;font-size:.21em;letter-spacing:0;vertical-align:top;margin:.53em 0 0 .14em}
