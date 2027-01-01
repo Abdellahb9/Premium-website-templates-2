@@ -4,6 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "v3:build": "node v3/build.mjs",
+    "v3:studio": "esbuild v3/ui.tsx --bundle --minify --outfile=v3/ui.js && node v3/server.mjs --edit --open",
+    "v3:test": "esbuild v3/ui.tsx --bundle --minify --outfile=v3/ui.js && node v3/build.mjs && node v3/test.mjs && node v3/recovery.mjs && node v3/matrix.mjs",
     "start": "node v2/server.mjs --open",
     "editor": "node v2/server.mjs --edit --open",
     "build": "npm run compile && node v2/build.mjs",

@@ -1,4 +1,8 @@
-# Forma Studio · Version 2
+# Forma Studio · Version 3 preview
+
+[Open the flagship release guide](v3/README.md). On Windows, launch **Studio-V3.cmd** to open the local workspace. This branch deploys only the public static collection.
+
+## Forma Studio · Version 2
 
 Read the [engineering audit](AUDIT.md) for the tested scope, delivery modes and launch checklist.
 

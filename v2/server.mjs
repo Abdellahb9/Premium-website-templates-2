@@ -6,11 +6,14 @@ import {randomUUID} from 'node:crypto'
 import {execFile} from 'node:child_process'
 import {zipSync,unzipSync,strToU8,strFromU8} from 'fflate'
 import sharp from 'sharp'
-import {config,sites,buildSite} from './build.mjs'
-import {langs,render,pages} from './render.mjs'
+import {langs,pages} from './render.mjs'
+const next=process.env.FORMA_VERSION==='3'
+const {config,sites,buildSite,render,prepare,resolveRoute,scene}=next?await import('../v3/build.mjs'):{...await import('./build.mjs'),...await import('./render.mjs')}
+const output=next?'published-v3':'published'
+const studio=next?'v3/':'v2/cms/'
 const maxZip=65_000_000,maxTotal=100_000_000,maxImage=10_000_000
 const requireValue=(ok,message)=>{if(!ok)throw Error(message)}
-const work=path.resolve(process.env.FORMA_WORKSPACE||path.join(os.homedir(),'Forma Studio Workspace'))
+const work=path.resolve(process.env.FORMA_WORKSPACE||path.join(os.homedir(),next?'Forma Studio V3 Workspace':'Forma Studio Workspace'))
 const relative=path.relative(process.cwd(),work)
 if(!relative||(!path.isAbsolute(relative)&&relative!=='..'&&!relative.startsWith('..'+path.sep)))throw Error('Choose a private workspace outside the repository.')
 const port=Number(process.env.PORT||4282),host='127.0.0.1:'+port,origin='http://'+host
@@ -22,6 +25,7 @@ const media=x=>/^upload-[a-f0-9-]{36}\.webp$/.test(x)
 const write=(f,x)=>{let tmp=f+'.'+randomUUID();fs.writeFileSync(tmp,JSON.stringify(x,null,2));fs.renameSync(tmp,f)}
 const ids=()=>has(dir('Clients'))?files(dir('Clients')).filter(k=>uid(k)&&has(dir('Clients',k,'project.json'))):[]
 function validate(c){
+if(next)prepare(c)
 check(c&&typeof c.name==='string'&&Number.isInteger(c.id)&&sites[c.id]?.slug===c.slug&&c.mode===sites[c.id].mode&&uid(c.projectId))
 check(['bg','ink','accent'].every(k=>/^#[0-9a-f]{6}$/i.test(c[k]))&&Number.isFinite(c.scale)&&Number.isInteger(c.font)&&Number.isInteger(c.layout)&&Number.isInteger(c.style)&&(!c.typeface||Number.isInteger(c.typeface)))
 check(typeof c.client==='string'&&(!c.siteKey||uid(c.siteKey))&&Number.isSafeInteger(c.revision)&&c.revision>0)
@@ -75,12 +79,14 @@ check(req.headers.host===host&&(!req.headers.origin||req.headers.origin===origin
 res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('X-Frame-Options','SAMEORIGIN')
 const u=new URL(req.url,origin),[a,b,f]=u.pathname.slice(1).split('/')
 if(a!=='api'){
-if(!a||a==='studio')return sendFile(res,'v2/cms/'+(b==='ui.js'||b==='studio.css'?b:'index.html'))
-if(a==='draft'&&uid(b)&&f){
+if(!a||a==='studio')return sendFile(res,studio+(b==='ui.js'||b==='studio.css'?b:'index.html'))
+if((a==='draft'||next&&a==='delivery')&&uid(b)&&f){
  const c=validate(read(dir('Clients',b,'project.json')))
+ if(next&&!c.id&&/^show\d+\.webp$/.test(f)&&c.featured.includes(+f.slice(4,-5)))return sendFile(res,scene(+f.slice(4,-5)))
  if(media(f)&&attachments(c).includes(f))return sendFile(res,dir('Clients',b,'media',f))
- if(/^[\w-]+\.(js|css|woff2|webp|txt)$/.test(f))return sendFile(res,path.join('published',c.slug,f))
- const route=/^(en|fr|ar)-([a-z0-9]+)\.html$/.exec(f)
+ if(/^[\w-]+\.(js|css|woff2|webp|txt)$/.test(f))return sendFile(res,path.join(output,c.slug,f))
+ const route=/^(en|fr|ar)-([a-zA-Z0-9-]+)\.html$/.exec(f)
+ if(route&&next){route[2]=resolveRoute(c,route[2]);c.delivery=c.id>0&&a==='delivery'}
  if(route&&pages(c).includes(route[2])){
   res.setHeader('Content-Type','text/html; charset=utf-8')
   return res.end(render(c,route[1],route[2],await import('./brands/'+c.slug+'/art.mjs')))
@@ -88,7 +94,7 @@ if(a==='draft'&&uid(b)&&f){
 }
 if(a==='draft'&&sites.some(s=>s.slug===b)){res.writeHead(302,{Location:'/'+b+'/'+(f||'')});return res.end()}
 if(a==='media'&&uid(b)&&media(f))return sendFile(res,dir('Clients',b,'media',f))
-if(sites.some(s=>s.slug===a)&&(!b||/^[\w-]+\.(html|js|css|woff2|webp|txt)$/.test(b)))return sendFile(res,'published/'+a+'/'+(b||'index.html'))
+if(sites.some(s=>s.slug===a)&&(!b||/^[\w-]+\.(html|js|css|woff2|webp|txt)$/.test(b)))return sendFile(res,output+'/'+a+'/'+(b||'index.html'))
 res.writeHead(404);res.end();return
 }
 check(req.method==='POST'&&req.headers['x-forma']==='studio')
@@ -138,8 +144,9 @@ v.siteKey=c.siteKey||randomUUID();v.delivery=false;archive(c,id);v.revision++;v.
 }
 if(b==='preview'){
 let {page,lang}=payload;check(langs.includes(lang)&&pages(c).includes(page))
+if(next)c.delivery=c.id>0&&payload.delivery===true
 let html=render(c,lang,page,await import('./brands/'+c.slug+'/art.mjs'))
-return json(html.replace('<head>','<head><base href="/draft/'+id+'/">'))
+return json(html.replace('<head>','<head><base href="/'+(c.delivery?'delivery':'draft')+'/'+id+'/">'))
 }
 if(b==='export'){
 let pack={},out=dir('Exports',id,Date.now()+'-'+randomUUID())

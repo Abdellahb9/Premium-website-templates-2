@@ -44,7 +44,7 @@ const faq=[
 if(c.delivery)faq.shift()
 const extra=p==='faq'?faq:p==='services'?services:processList
 let main=home||p==='list'||p==='saved'?'':p==='about'?story:p==='contact'?contact:p==='demo'?`<section class="demo"><div>${img(1,sector,'id="product"')}</div><div><div class="kicker">${sector}</div><h1>${act}</h1><p class="notice">${t('Interactive preview · Nothing is sent or charged./Démo interactive · Aucun envoi ni paiement./معاينة تفاعلية · لا إرسال ولا دفع.')}</p><div id="widget"></div></div></section>`:p.startsWith('item')?detail:`<div class="narrow"><h1>${label}</h1>${extra.map(([q,r],i)=>`<details ${i===0?'open':''}><summary>${t(q)}</summary><p>${t(r)}</p></details>`).join('')}${go('contact',t(words.contact)+more,'pill')}</div>`
-const v=screen({art,c,l,p,head,go,link,words,label,sector,brand,name,list,act,title,intro,t,e,icon,arrow,more,fav,cta,home,idx,it,img,money,custom,main,styleNames});head=v.head;main=c.delivery&&p==='demo'?contact:v.main;
+const v=(art.screen||screen)({art,c,l,p,head,go,link,words,label,sector,brand,name,list,act,title,intro,t,e,icon,arrow,more,fav,cta,home,idx,it,img,money,custom,main,styleNames});head=v.head;main=c.delivery&&p==='demo'?contact:v.main;
 const {slug,siteKey,mode,currency,photos,style}=c
 const publicData={id,slug,siteKey,mode,currency,photos,style,name:c.name,list:c.list,
  ids:c.items.map(o=>o.id),

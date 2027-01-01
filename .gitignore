@@ -22,3 +22,5 @@ Thumbs.db
 /v2/studio.png
 /v2/exports/
 /v2/issues.json
+/published-v3/
+/v3/ui.js

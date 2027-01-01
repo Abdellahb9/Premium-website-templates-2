@@ -7,7 +7,7 @@ verify()
 export const sites=JSON.parse(fs.readFileSync('sites.json'))
 export const folder=id=>'v2/brands/'+sites[id].slug
 export const config=id=>JSON.parse(fs.readFileSync(folder(id)+'/site.json'))
-export async function buildSite(c,out,media){
+export async function buildSite(c,out,media,renderer=render){
 const {id,slug}=c,art=await import('./brands/'+slug+'/art.mjs')
 fs.mkdirSync(out,{recursive:true})
 const copy=(f,n)=>fs.copyFileSync(f,path.join(out,n))
@@ -24,7 +24,7 @@ if(fs.existsSync('v2/shots'))for(const f of fs.readdirSync('v2/shots'))if(f.ends
 write('site.css',['kit/site.css','v2/edition.css'].map(f=>fs.readFileSync(f,'utf8')).join('\n'))
 copy('v2/app.js','app.js')
 fs.appendFileSync(path.join(out,'credits.txt'),'\n'+fs.readdirSync(folder(id)).filter(f=>f.endsWith('.webp')).map(f=>f+' https://www.pexels.com/photo/'+f.split('.')[0]+'/').join('\n'))
-for(let l of langs)for(let p of pages(c))write(route(l,p),render(c,l,p,art))
+for(let l of langs)for(let p of pages(c))write(route(l,p),renderer(c,l,p,art))
 copy(path.join(out,route(c.language,'home')),'index.html')
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
