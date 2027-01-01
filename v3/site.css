@@ -19,7 +19,7 @@ h1,h2,blockquote{font-family:var(--override);font-weight:550;line-height:1.03;le
 h1{font-size:calc(clamp(44px,6.3vw,112px)*var(--scale))}
 h2,blockquote{font-size:calc(clamp(32px,4.3vw,78px)*var(--scale))}
 small{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
-header,header nav,.tools,.brand,.actions,.pill,.textlink,.sectionTitle,.filters,.tabs,.search,.line,.step,.price,.timeline,.timeline>div,.row{display:flex;align-items:center}
+header,header nav,.tools,.brand,.actions,.pill,.textlink,.sectionTitle,.filters,.tabs,.search,.line,.price,.timeline,.timeline>div,.row{display:flex;align-items:center}
 header{padding:0 var(--pad);height:94px;justify-content:space-between;position:relative;z-index:5;font-size:14px;font-weight:650;gap:16px}
 header nav{gap:2.6vw}
 .tools{gap:20px}
@@ -78,7 +78,7 @@ input,select:not(#language),.search{border:1px solid var(--line);padding:13px 15
 .tilepic{position:relative;overflow:hidden;border-radius:min(16px,var(--radius))}
 .tilepic img{aspect-ratio:1.32;transition:transform .8s cubic-bezier(.18,.75,.25,1)}
 .tilepic:hover img{transform:scale(1.055)}
-.fav,.step button{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;flex:none;background:white;color:#202020}
+.fav{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;flex:none;background:white;color:#202020}
 .tilepic .fav{position:absolute;inset-block-start:14px;inset-inline-end:14px}
 .fav[aria-pressed=true] svg{fill:#e3412b;color:#e3412b}
 .line{margin-top:16px}
@@ -123,16 +123,12 @@ footer .brand{margin-inline-end:auto}
 .stage .pill{gap:24px}
 .reel{display:flex;align-items:center;gap:32px;border-top:1px solid #ffffff65;padding-top:20px;margin-top:68px}
 .filmNames{margin-inline-end:auto;min-width:0}
-.step{flex:none}
 .filmNames small{display:block;font-size:10px;letter-spacing:.14em;margin-bottom:5px}
 .filmNames strong{font-size:21px;font-weight:600}
 .timeline{gap:14px;font-size:13px;font-variant-numeric:tabular-nums}
 .timeline>div{gap:4px}
 .timeline button{width:3.2vw;height:32px;background:linear-gradient(#fff6,#fff6) center/100% 2px no-repeat}
 .timeline button[aria-pressed=true]{background-image:linear-gradient(white,white)}
-.step{gap:8px}
-.step button{background:transparent;border:1px solid #fff8;color:white;width:50px;height:50px}
-.step button:hover{background:white;color:black}
 @keyframes reveal{from{transform:scale(1.06);opacity:.35}to{transform:none;opacity:1}}
 .s1{--font:Display,Arab,Georgia,serif;--radius:3px}
 .s1 .brand{font:600 clamp(24px,2.4vw,40px) var(--font)}
@@ -201,7 +197,6 @@ footer .brand{margin-inline-end:auto}
  .pitch{gap:24px;margin-top:22px}
  .reel{gap:10px}
  .timeline{display:none}
- .step button{width:42px;height:42px}
  .sectionTitle{align-items:start;gap:8px;flex-wrap:wrap}
  .sectionTitle h1{font-size:42px}
  .sectionTitle .textlink{font-size:13px;gap:4px}

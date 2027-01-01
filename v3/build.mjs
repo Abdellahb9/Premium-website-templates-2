@@ -3,7 +3,7 @@ import path from 'node:path'
 import {pathToFileURL} from 'node:url'
 import {sites,buildSite as generate,config as original,folder} from '../v2/build.mjs'
 import {render as base,langs,pages} from '../v2/render.mjs'
-import {screen,services} from './screen.mjs'
+import {screen,services,backgrounds} from './screen.mjs'
 export {sites}
 export const featured=[22,14,8,1,11]
 export const modern=id=>[0,1,2,4].includes(id)
@@ -57,7 +57,27 @@ export function render(c,l,p,art){
  .replace('<body class="','<body class="v3 '+(c.motion===false?'still ':'')+(c.compact?'compact ':''))
  .replace('style="--override:',`style="--gap:${c.gap||84}px;--mobile-gap:${c.mobileGap||48}px;${c.radius!=null?'--radius:'+c.radius+'px;':''}--override:`)
 }
-export function scene(n){
+// Cache the original credited photos at presentation size in the static bundle.
+const photoIds={22:1366919,14:7679720,8:417273,1:566566,11:120049}
+async function cacheBackground(n){
+ const dest='v3/backgrounds/show'+n+'.webp'
+ if(!photoIds[n]||fs.existsSync(dest))return
+ const id=photoIds[n]
+ const url='https://images.pexels.com/photos/'+id+'/pexels-photo-'+id+'.jpeg?auto=compress&cs=tinysrgb&w=2880&quality=89&fm=webp'
+ try{
+  const response=await fetch(url,{signal:AbortSignal.timeout(20000)})
+  if(!response.ok)throw Error('HTTP '+response.status)
+  const bytes=Buffer.from(await response.arrayBuffer())
+  if(bytes.toString('ascii',8,12)!=='WEBP'||bytes.length<50000)throw Error('Invalid image')
+  fs.mkdirSync('v3/backgrounds',{recursive:true})
+  fs.writeFileSync(dest,bytes)
+  console.log('Cached background',n,bytes.length)
+ }catch(error){
+  console.warn('Using bundled fallback for background',n,error.message)
+ }
+}
+export function scene(n,small=false){
+ if(backgrounds[n]&&!small&&fs.existsSync('v3/backgrounds/show'+n+'.webp'))return 'v3/backgrounds/show'+n+'.webp'
  const src=({22:'2.webp',8:'1.webp',14:'3.webp'})[n]||config(n).photos[0]
  return (fs.existsSync(folder(n)+'/'+src)?folder(n):sites[n].slug+'/public')+'/'+src
 }
@@ -70,8 +90,10 @@ export async function buildSite(c,out,media){
  fs.appendFileSync(file('app.js'),'\n;'+fs.readFileSync('v3/client.js','utf8'))
  for(const l of langs)for(const p of pages(c))if(stable(c,p)!==p)fs.copyFileSync(file(l+'-'+p+'.html'),file(l+'-'+stable(c,p)+'.html'))
  if(!c.id){
+  await Promise.all(c.featured.map(cacheBackground))
   for(const n of c.featured){
    fs.copyFileSync(scene(n),file('show'+n+'.webp'))
+   if(backgrounds[n])fs.copyFileSync(scene(n,true),file('show'+n+'-small.webp'))
   }
   for(const n of [1,2,4])for(const k of ['shot','mini']){
    const src='v3/shots/'+k+n+'.webp'

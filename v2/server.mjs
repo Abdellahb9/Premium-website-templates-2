@@ -82,7 +82,8 @@ if(a!=='api'){
 if(!a||a==='studio')return sendFile(res,studio+(b==='ui.js'||b==='studio.css'?b:'index.html'))
 if((a==='draft'||next&&a==='delivery')&&uid(b)&&f){
  const c=validate(read(dir('Clients',b,'project.json')))
- if(next&&!c.id&&/^show\d+\.webp$/.test(f)&&c.featured.includes(+f.slice(4,-5)))return sendFile(res,scene(+f.slice(4,-5)))
+ const hero=next&&!c.id&&/^show(\d+)(-small)?\.webp$/.exec(f)
+ if(hero&&c.featured.includes(+hero[1]))return sendFile(res,scene(+hero[1],!!hero[2]))
  if(media(f)&&attachments(c).includes(f))return sendFile(res,dir('Clients',b,'media',f))
  if(/^[\w-]+\.(js|css|woff2|webp|txt)$/.test(f))return sendFile(res,path.join(output,c.slug,f))
  const route=/^(en|fr|ar)-([a-zA-Z0-9-]+)\.html$/.exec(f)

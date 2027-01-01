@@ -8,6 +8,13 @@ const mark=[
  '<svg viewBox="0 0 54 36" fill="currentColor" aria-hidden="true"><path d="M0 36 15 0H25L10 36ZM15 36 30 0H40L25 36ZM30 36 45 0H54L39 36Z"/></svg>'
 ]
 const pad=n=>String(n).padStart(2,'0')
+export const backgrounds={22:[950,2000],14:[950,2880],8:[950,2880],1:[1300,2880],11:[1300,2880]}
+function sources(n){
+ const sizes=backgrounds[n]
+ if(!sizes)return ''
+ const height=n===22?60:n===11?160:135
+ return `srcset="show${n}-small.webp ${sizes[0]}w, show${n}.webp ${sizes[1]}w" sizes="max(100vw, ${height}svh)"`
+}
 export function screen(x){
  const {c,l,p,go,link,words,label,sector,name,list,act,title,intro,t,e,icon,arrow,more,fav,cta,home,idx,it,img,money,custom,styleNames}=x
  const {id,items}=c
@@ -43,12 +50,12 @@ export function screen(x){
  if(home&&agency){
   const titleText=t(c.title)
   main=`<section class="stage">
-  ${c.featured.map((n,k)=>`<div class="scene3" data-scene="${k}" aria-hidden="${!!k}"><img src="show${n}.webp" fetchpriority="${k?'low':'high'}" alt="${e(items[n-1].name)}"></div>`).join('')}
+  ${c.featured.map((n,k)=>`<div class="scene3" data-scene="${k}" aria-hidden="${!!k}"><img src="show${n}.webp" ${sources(n)} fetchpriority="${k?'low':'high'}" alt="${e(items[n-1].name)}"></div>`).join('')}
   <div class="headline"><h1>${titleText}<sup>✳</sup></h1>
   <div class="pitch"><p>${intro}</p>${go('list',t('Explore work/Explorer les projets/استكشف أعمالنا')+arrow,'pill')}</div></div>
   <div class="reel"><div class="filmNames">${c.featured.map((n,k)=>`<a data-caption="${k}" ${k?'hidden':''} href="${link('item'+(n-1))}"><small>${t('Featured project/Projet en vedette/مشروع مميز')}</small><strong>${e(items[n-1].name)} ${more}</strong></a>`).join('')}</div>
   <div class="timeline"><span id="current">01</span><div>${c.featured.map((n,k)=>`<button data-position="${k}" aria-pressed="${!k}" aria-label="${e(items[n-1].name)}"></button>`).join('')}</div>05</div>
-  <div class="step"><button id="rotation" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path/></svg></button><button data-shift="-1" aria-label="${t('Previous/Précédent/السابق')}">${icon('left')}</button><button data-shift="1" aria-label="${t('Next/Suivant/التالي')}">${arrow}</button></div></div></section>`+collection+journal
+  </div></section>`+collection+journal
  }else if(home){
   const text=`<div class="statement"><small data-edit="sector">${sector}</small><h1 data-edit="title">${title}</h1><p data-edit="description">${intro}</p><div class="actions">${meal?cta:go('demo',act+arrow,'pill')+go('list',list,'textlink')}</div></div>`
   const image=`<div class="cover" data-edit="photo0">${img(0,sector,'fetchpriority="high"')}</div>`
