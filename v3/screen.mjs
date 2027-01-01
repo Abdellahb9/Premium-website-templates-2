@@ -43,12 +43,12 @@ export function screen(x){
  if(home&&agency){
   const titleText=t(c.title)
   main=`<section class="stage">
-  ${c.featured.map((n,k)=>`<div class="scene3" data-scene="${k}" ${k?'hidden':''}><img src="show${n}.webp" fetchpriority="${k?'low':'high'}" alt="${e(items[n-1].name)}"></div>`).join('')}
+  ${c.featured.map((n,k)=>`<div class="scene3" data-scene="${k}" aria-hidden="${!!k}"><img src="show${n}.webp" fetchpriority="${k?'low':'high'}" alt="${e(items[n-1].name)}"></div>`).join('')}
   <div class="headline"><h1>${titleText}<sup>✳</sup></h1>
   <div class="pitch"><p>${intro}</p>${go('list',t('Explore work/Explorer les projets/استكشف أعمالنا')+arrow,'pill')}</div></div>
   <div class="reel"><div class="filmNames">${c.featured.map((n,k)=>`<a data-caption="${k}" ${k?'hidden':''} href="${link('item'+(n-1))}"><small>${t('Featured project/Projet en vedette/مشروع مميز')}</small><strong>${e(items[n-1].name)} ${more}</strong></a>`).join('')}</div>
   <div class="timeline"><span id="current">01</span><div>${c.featured.map((n,k)=>`<button data-position="${k}" aria-pressed="${!k}" aria-label="${e(items[n-1].name)}"></button>`).join('')}</div>05</div>
-  <div class="step"><button data-shift="-1" aria-label="${t('Previous/Précédent/السابق')}">${icon('left')}</button><button data-shift="1" aria-label="${t('Next/Suivant/التالي')}">${arrow}</button></div></div></section>`+collection+journal
+  <div class="step"><button id="rotation" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path/></svg></button><button data-shift="-1" aria-label="${t('Previous/Précédent/السابق')}">${icon('left')}</button><button data-shift="1" aria-label="${t('Next/Suivant/التالي')}">${arrow}</button></div></div></section>`+collection+journal
  }else if(home){
   const text=`<div class="statement"><small data-edit="sector">${sector}</small><h1 data-edit="title">${title}</h1><p data-edit="description">${intro}</p><div class="actions">${meal?cta:go('demo',act+arrow,'pill')+go('list',list,'textlink')}</div></div>`
   const image=`<div class="cover" data-edit="photo0">${img(0,sector,'fetchpriority="high"')}</div>`

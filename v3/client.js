@@ -2,20 +2,42 @@
  const $=s=>document.querySelector(s),each=(s,f)=>document.querySelectorAll(s).forEach(f)
  const {c,l,p}=JSON.parse($('#data').textContent)
  const tr=s=>s.split('/')[['en','fr','ar'].indexOf(l)]||s.split('/')[0]
- let pos=0
- function slide(index){
-  pos=(index+5)%5
-  each('[data-scene]',(el,i)=>el.hidden=i!==pos)
-  each('[data-caption]',(el,i)=>el.hidden=i!==pos)
-  each('[data-position]',(el,i)=>el.setAttribute('aria-pressed',String(i===pos)))
-  $('#current').textContent='0'+(pos+1)
- }
- each('[data-shift]',b=>b.onclick=()=>slide(pos+Number(b.dataset.shift)))
- each('[data-position]',b=>b.onclick=()=>slide(+b.dataset.position))
- if($('.stage')){
-  let start=0
-  $('.stage').addEventListener('touchstart',e=>start=e.touches[0].clientX,{passive:true})
-  $('.stage').addEventListener('touchend',e=>{let d=start-e.changedTouches[0].clientX;if(Math.abs(d)>70)slide(pos+Math.sign(d))},{passive:true})
+ const stage=$('.stage')
+ if(stage){
+  const toggle=$('#rotation'), captions=$('.filmNames')
+  const count=stage.querySelectorAll('[data-scene]').length
+  const motion=matchMedia('(prefers-reduced-motion: reduce)')
+  let pos=0,timer,paused=false,start
+  function schedule(){
+   clearTimeout(timer)
+   if(paused||toggle.hidden||document.hidden||captions.matches(':focus-within,:hover'))return
+   timer=setTimeout(()=>slide(pos+1),6000)
+  }
+  function playback(){
+   toggle.hidden=motion.matches||document.body.classList.contains('still')||count<2
+   const label=tr(paused?'Play slideshow/Lancer le diaporama/تشغيل العرض':'Pause slideshow/Suspendre le diaporama/إيقاف العرض مؤقتًا')
+   toggle.title=label
+   toggle.setAttribute('aria-label',label)
+   toggle.querySelector('path').setAttribute('d',paused?'M7 4v16l13-8z':'M6 5h4v14H6zM14 5h4v14h-4z')
+   schedule()
+  }
+  function slide(index){
+   pos=(index+count)%count
+   each('[data-scene]',(el,i)=>el.setAttribute('aria-hidden',String(i!==pos)))
+   each('[data-caption]',(el,i)=>el.hidden=i!==pos)
+   each('[data-position]',(el,i)=>el.setAttribute('aria-pressed',String(i===pos)))
+   $('#current').textContent=String(pos+1).padStart(2,'0')
+   schedule()
+  }
+  toggle.onclick=()=>{paused=!paused;playback()}
+  each('[data-shift]',b=>b.onclick=()=>slide(pos+Number(b.dataset.shift)))
+  each('[data-position]',b=>b.onclick=()=>slide(+b.dataset.position))
+  stage.addEventListener('touchstart',e=>start=e.touches[0].clientX,{passive:true})
+  stage.addEventListener('touchend',e=>{let d=start-e.changedTouches[0].clientX;if(Math.abs(d)>70)slide(pos+Math.sign(d))},{passive:true})
+  for(const event of ['mouseenter','mouseleave','focusin','focusout'])captions.addEventListener(event,schedule)
+  document.addEventListener('visibilitychange',schedule)
+  motion.addEventListener('change',playback)
+  playback()
  }
  if(location.pathname.includes('/draft/')&&new URLSearchParams(location.search).has('delivery')){
   each('a[href]',a=>{const url=new URL(a.href);if(url.pathname.includes('/draft/')){url.searchParams.set('delivery','1');a.href=url.href}})
